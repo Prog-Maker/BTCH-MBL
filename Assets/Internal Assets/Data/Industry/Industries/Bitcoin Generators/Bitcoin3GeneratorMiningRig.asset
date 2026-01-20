@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4b05f699565c4946a08577eefcc2162, type: 3}
+  m_Name: Bitcoin3GeneratorMiningRig
+  m_EditorClassIdentifier: 
+  id: BitcoinMiningRig
+  icon: {fileID: 21300000, guid: 1fa49f3320ba50541b58662603123ab0, type: 3}
+  unlockRank: 2
+  resourceName: 6
+  generateResourceName: 5
+  buyCosts:
+  - currency: 1
+    cost:
+      _value: 20c4c245c57262d11340e83fa5a1c8e9
+  - currency: 14
+    cost:
+      _value: 17570066eba76a049741f38aaf57dd85
+  - currency: 5
+    cost:
+      _value: 86b25f2adc441bb0d719e6c3da9255fe
+  productionCount: 3
+  productionTime: 8
+  card: {fileID: 11400000, guid: 1fd631a9e07a5144e9866f18bd91a7a6, type: 2}
+  unlockResources:
+  - currency: 5
+    count:
+      _value: 86b25f2adc441bb0d719e6c3da9255fe

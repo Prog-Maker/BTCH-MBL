@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86292188d961f694582141223a6ad849, type: 3}
+  m_Name: imp_63_17_CollectLitecoin MissionData
+  m_EditorClassIdentifier: 
+  id: 63_17_CollectResource
+  industryCurrency: 2
+  missionType: 3
+  industry:
+    industry: {fileID: 0}
+  trade:
+    dealCounts: 0
+  collectResource:
+    resource: 2
+    amount:
+      _value: 0771ae3f9d1cc23813d258463b88e85c8cc9211a4ae3e9482d3f4939a05758169fc53f9e48bb43ed5bb655c4f684681f873fb922f69c346c524eda80071530f4
+  ownResource:
+    resource: 0
+    amount:
+      _value: 
+  card:
+    count: 0
+  collectResearchPoints:
+    amount:
+      _value: 
+  spendResearchPoints:
+    amount:
+      _value: 
+  cardUpgrade:
+    count: 0
+  reward:
+    chestType: 1
+    currencies: []

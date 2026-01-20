@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 86292188d961f694582141223a6ad849, type: 3}
+  m_Name: imp_96_11_CollectDogecoinMissionData
+  m_EditorClassIdentifier: 
+  id: 96_11_CollectResource
+  industryCurrency: 3
+  missionType: 3
+  industry:
+    industry: {fileID: 0}
+  trade:
+    dealCounts: 0
+  collectResource:
+    resource: 3
+    amount:
+      _value: 0771ae3f9d1cc23813d258463b88e85c3e2ac8558a5175ef463438ddfd3274579c739fcc2aafea1fa2b7ad9c4b6e7ba3e864c6cd19e699562da28748729871ac
+  ownResource:
+    resource: 0
+    amount:
+      _value: 
+  card:
+    count: 0
+  collectResearchPoints:
+    amount:
+      _value: 
+  spendResearchPoints:
+    amount:
+      _value: 
+  cardUpgrade:
+    count: 0
+  reward:
+    chestType: 1
+    currencies: []

@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 91779efa8bc52554fabeff680f08a93f, type: 3}
+  m_Name: CalculationsLibrary
+  m_EditorClassIdentifier: 
+  cardProgressions:
+  - {fileID: 11400000, guid: a4f37dc6f1afc1e45a3cdbfbeda3ea41, type: 2}
+  - {fileID: 11400000, guid: 8d7fdd2aebdbe8c4da8f204e5fff9d7f, type: 2}
+  - {fileID: 11400000, guid: 0185ea4240b8d8b458dddbd1f3a21974, type: 2}
+  bonusProgressions:
+  - {fileID: 11400000, guid: cae441e5500492a4799c114176fa0dce, type: 2}
+  - {fileID: 11400000, guid: 5a3d06be83aea3f4ba8dffe553c32493, type: 2}
+  - {fileID: 11400000, guid: 0995f42a933643345bd51bcf04481619, type: 2}
+  - {fileID: 11400000, guid: 11be1e23e5230eb46a9483468fd7086c, type: 2}
+  - {fileID: 11400000, guid: ada77dcf3be61d2438b54d6723fceb0d, type: 2}
+  - {fileID: 11400000, guid: ea50da761cd108d46b9795a6de0c4587, type: 2}
+  - {fileID: 11400000, guid: e158f305496044f42ae2c50d11de41b3, type: 2}
+  - {fileID: 11400000, guid: 2e2e26f7c7246b6479c60070a126e530, type: 2}
+  energyProgressionData: {fileID: 11400000, guid: 6b6c8f6dcf4c43c49bd9e4bd8c62d62b, type: 2}
+  researchPointsData: {fileID: 11400000, guid: 237d6cf35e6399f4f95b997546630c1a, type: 2}
+  tradeProgressionData: {fileID: 11400000, guid: c5320790c8a05e642b7cb16752ce3d47, type: 2}
+  chestProgressionData: {fileID: 11400000, guid: b7741ec21cc3e8c41ac8c1fade424883, type: 2}
+  metafarmProgressionData: {fileID: 11400000, guid: d6f5ebc9a8ed2ad47aca3814b33efb1c, type: 2}
+  cardMaxLevels:
+  - CardRarity: 0
+    MaxCardLevel: 13
+  - CardRarity: 1
+    MaxCardLevel: 11
+  - CardRarity: 2
+    MaxCardLevel: 8

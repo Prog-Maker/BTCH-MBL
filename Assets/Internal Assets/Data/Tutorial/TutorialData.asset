@@ -1,0 +1,107 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0435a6f253ba8364da0c5b0d0195b087, type: 3}
+  m_Name: TutorialData
+  m_EditorClassIdentifier: 
+  showTutorial: 1
+  tutorialSteps:
+  - tutorialType: 1
+    spriteTerm:
+      mTerm: Tutorial/Step01Sprite
+      mRTL_IgnoreArabicFix: 0
+      mRTL_MaxLineLength: 0
+      mRTL_ConvertNumbers: 0
+      m_DontLocalizeParameters: 0
+    backgroundTerm:
+      mTerm: Tutorial/Step01Back
+      mRTL_IgnoreArabicFix: 0
+      mRTL_MaxLineLength: 0
+      mRTL_ConvertNumbers: 0
+      m_DontLocalizeParameters: 0
+    titleId: MineCryptoTitle
+    descriptionId: 
+  - tutorialType: 2
+    spriteTerm:
+      mTerm: Tutorial/Step02Sprite
+      mRTL_IgnoreArabicFix: 0
+      mRTL_MaxLineLength: 0
+      mRTL_ConvertNumbers: 0
+      m_DontLocalizeParameters: 0
+    backgroundTerm:
+      mTerm: Tutorial/Step02Back
+      mRTL_IgnoreArabicFix: 0
+      mRTL_MaxLineLength: 0
+      mRTL_ConvertNumbers: 0
+      m_DontLocalizeParameters: 0
+    titleId: DevelopChainsTitle
+    descriptionId: ToMineFaster
+  - tutorialType: 3
+    spriteTerm:
+      mTerm: Tutorial/Step03Sprite
+      mRTL_IgnoreArabicFix: 0
+      mRTL_MaxLineLength: 0
+      mRTL_ConvertNumbers: 0
+      m_DontLocalizeParameters: 0
+    backgroundTerm:
+      mTerm: Tutorial/Step03Back
+      mRTL_IgnoreArabicFix: 0
+      mRTL_MaxLineLength: 0
+      mRTL_ConvertNumbers: 0
+      m_DontLocalizeParameters: 0
+    titleId: CompleteMissionsTitle
+    descriptionId: ToRankUpTitle
+  - tutorialType: 4
+    spriteTerm:
+      mTerm: Tutorial/Step04Sprite
+      mRTL_IgnoreArabicFix: 0
+      mRTL_MaxLineLength: 0
+      mRTL_ConvertNumbers: 0
+      m_DontLocalizeParameters: 0
+    backgroundTerm:
+      mTerm: Tutorial/Step04Back
+      mRTL_IgnoreArabicFix: 0
+      mRTL_MaxLineLength: 0
+      mRTL_ConvertNumbers: 0
+      m_DontLocalizeParameters: 0
+    titleId: GetCoolRewardsAndVaultsTitle
+    descriptionId: YouCanGetTitle
+  - tutorialType: 5
+    spriteTerm:
+      mTerm: Tutorial/Step05Sprite
+      mRTL_IgnoreArabicFix: 0
+      mRTL_MaxLineLength: 0
+      mRTL_ConvertNumbers: 0
+      m_DontLocalizeParameters: 0
+    backgroundTerm:
+      mTerm: Tutorial/Step05Back
+      mRTL_IgnoreArabicFix: 0
+      mRTL_MaxLineLength: 0
+      mRTL_ConvertNumbers: 0
+      m_DontLocalizeParameters: 0
+    titleId: UseHansterCardTitle
+    descriptionId: ToBoostYourTitel
+  - tutorialType: 7
+    spriteTerm:
+      mTerm: Tutorial/Step06Sprite
+      mRTL_IgnoreArabicFix: 0
+      mRTL_MaxLineLength: 0
+      mRTL_ConvertNumbers: 0
+      m_DontLocalizeParameters: 0
+    backgroundTerm:
+      mTerm: Tutorial/Step06Back
+      mRTL_IgnoreArabicFix: 0
+      mRTL_MaxLineLength: 0
+      mRTL_ConvertNumbers: 0
+      m_DontLocalizeParameters: 0
+    titleId: GrabPromoCodesTitle
+    descriptionId: ForTheOriginalHamsterCombatTitle
+  currentTutorialType: 1

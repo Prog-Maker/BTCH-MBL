@@ -1,0 +1,307 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 52a92895446587248a9ca93151b57c88, type: 3}
+  m_Name: GameWalletData
+  m_EditorClassIdentifier: 
+  currencies:
+  - currencyName: 1
+    currencyVariableType: 2
+    currencyVariableI: {fileID: 0}
+    currencyVariableL: {fileID: 0}
+    currencyVariableB: {fileID: 11400000, guid: c63172c64d785b04bb026a7de1a44631, type: 2}
+    pickUpSound: 
+    tmpIconIndex: 0
+    currencyIcon: {fileID: 21300000, guid: f47b5f8924ff9794e87d65139827ad07, type: 3}
+  - currencyName: 2
+    currencyVariableType: 2
+    currencyVariableI: {fileID: 0}
+    currencyVariableL: {fileID: 0}
+    currencyVariableB: {fileID: 11400000, guid: 5c2affaeb2fd6454cbe950f3d1dad72c, type: 2}
+    pickUpSound: 
+    tmpIconIndex: 1
+    currencyIcon: {fileID: 21300000, guid: 415a8fcacb4169847989a787f2523623, type: 3}
+  - currencyName: 3
+    currencyVariableType: 2
+    currencyVariableI: {fileID: 0}
+    currencyVariableL: {fileID: 0}
+    currencyVariableB: {fileID: 11400000, guid: 148e9e916fa193741ab5505b881dad58, type: 2}
+    pickUpSound: 
+    tmpIconIndex: 2
+    currencyIcon: {fileID: 21300000, guid: d3a4d25cff008cf468abd46ef8938646, type: 3}
+  resources:
+  - currencyName: 14
+    currencyVariableType: 2
+    currencyVariableI: {fileID: 0}
+    currencyVariableL: {fileID: 0}
+    currencyVariableB: {fileID: 11400000, guid: a74fdea6d8e9dad41a203041dfcdc385, type: 2}
+    pickUpSound: 
+    tmpIconIndex: 3
+    currencyIcon: {fileID: 21300000, guid: 8882db4c712f2164faf9dd1ab96f374c, type: 3}
+  - currencyName: 15
+    currencyVariableType: 2
+    currencyVariableI: {fileID: 0}
+    currencyVariableL: {fileID: 0}
+    currencyVariableB: {fileID: 11400000, guid: 05d61939fdb65374faa10b25aa825626, type: 2}
+    pickUpSound: 
+    tmpIconIndex: 4
+    currencyIcon: {fileID: 21300000, guid: 7a0e3a3b7dfc93b449ff0ef2b0290d1b, type: 3}
+  - currencyName: 4
+    currencyVariableType: 2
+    currencyVariableI: {fileID: 0}
+    currencyVariableL: {fileID: 0}
+    currencyVariableB: {fileID: 11400000, guid: 86fce47e1d403a5428b301cedd1bcc72, type: 2}
+    pickUpSound: coin
+    tmpIconIndex: 5
+    currencyIcon: {fileID: 21300000, guid: fa2504f0510428342a2f9cb5590e9f0f, type: 3}
+  - currencyName: 5
+    currencyVariableType: 2
+    currencyVariableI: {fileID: 0}
+    currencyVariableL: {fileID: 0}
+    currencyVariableB: {fileID: 11400000, guid: 128915daef7dba7429b77cf6edb89b8b, type: 2}
+    pickUpSound: 
+    tmpIconIndex: 6
+    currencyIcon: {fileID: 21300000, guid: 287b39c70c684c34cb1cfcd5551faa80, type: 3}
+  - currencyName: 6
+    currencyVariableType: 2
+    currencyVariableI: {fileID: 0}
+    currencyVariableL: {fileID: 0}
+    currencyVariableB: {fileID: 11400000, guid: e0e0b0c54e8da42469923f1cdc34bc94, type: 2}
+    pickUpSound: 
+    tmpIconIndex: 7
+    currencyIcon: {fileID: 21300000, guid: 1fa49f3320ba50541b58662603123ab0, type: 3}
+  - currencyName: 7
+    currencyVariableType: 2
+    currencyVariableI: {fileID: 0}
+    currencyVariableL: {fileID: 0}
+    currencyVariableB: {fileID: 11400000, guid: a95c8f7c2860efb41b2704c53be6dc44, type: 2}
+    pickUpSound: 
+    tmpIconIndex: 8
+    currencyIcon: {fileID: 21300000, guid: 5f6a37f02d8b82a48a63cc361fb218cc, type: 3}
+  - currencyName: 8
+    currencyVariableType: 2
+    currencyVariableI: {fileID: 0}
+    currencyVariableL: {fileID: 0}
+    currencyVariableB: {fileID: 11400000, guid: 2dded36b3905e4444b5628ef8b0b648f, type: 2}
+    pickUpSound: 
+    tmpIconIndex: 9
+    currencyIcon: {fileID: 21300000, guid: df3e93cfad69d2a4db78c84e9bd430eb, type: 3}
+  - currencyName: 9
+    currencyVariableType: 2
+    currencyVariableI: {fileID: 0}
+    currencyVariableL: {fileID: 0}
+    currencyVariableB: {fileID: 11400000, guid: 4892ab8af32124941861bc812877ccc6, type: 2}
+    pickUpSound: 
+    tmpIconIndex: 10
+    currencyIcon: {fileID: 21300000, guid: b7367e96542558340af66839d1e0c470, type: 3}
+  - currencyName: 10
+    currencyVariableType: 2
+    currencyVariableI: {fileID: 0}
+    currencyVariableL: {fileID: 0}
+    currencyVariableB: {fileID: 11400000, guid: 49aa89241f72df847a2001e5870ca180, type: 2}
+    pickUpSound: 
+    tmpIconIndex: 11
+    currencyIcon: {fileID: 21300000, guid: fe990fb4ac3940d4688c3087ec0c087a, type: 3}
+  - currencyName: 11
+    currencyVariableType: 2
+    currencyVariableI: {fileID: 0}
+    currencyVariableL: {fileID: 0}
+    currencyVariableB: {fileID: 11400000, guid: 8fa21ecabf9c16c41be5d865c2bc6d7a, type: 2}
+    pickUpSound: 
+    tmpIconIndex: 12
+    currencyIcon: {fileID: 21300000, guid: c5ad40088f2a9684b86967fb08ce9b96, type: 3}
+  - currencyName: 12
+    currencyVariableType: 2
+    currencyVariableI: {fileID: 0}
+    currencyVariableL: {fileID: 0}
+    currencyVariableB: {fileID: 11400000, guid: 4d260326223557c43a33ff64e89b79fe, type: 2}
+    pickUpSound: 
+    tmpIconIndex: 13
+    currencyIcon: {fileID: 21300000, guid: e319e40758edc574bb8ed5f38f4a6456, type: 3}
+  - currencyName: 13
+    currencyVariableType: 2
+    currencyVariableI: {fileID: 0}
+    currencyVariableL: {fileID: 0}
+    currencyVariableB: {fileID: 11400000, guid: 683830ce9d0e0b645bc2498f4ad7580b, type: 2}
+    pickUpSound: 
+    tmpIconIndex: 14
+    currencyIcon: {fileID: 21300000, guid: 0f6cc6534a5db794bb124e954e5517da, type: 3}
+  - currencyName: 104
+    currencyVariableType: 2
+    currencyVariableI: {fileID: 0}
+    currencyVariableL: {fileID: 0}
+    currencyVariableB: {fileID: 11400000, guid: aa5e7ea6893e73c43b29623c31ba922f, type: 2}
+    pickUpSound: 
+    tmpIconIndex: 5
+    currencyIcon: {fileID: 21300000, guid: fa2504f0510428342a2f9cb5590e9f0f, type: 3}
+  - currencyName: 105
+    currencyVariableType: 2
+    currencyVariableI: {fileID: 0}
+    currencyVariableL: {fileID: 0}
+    currencyVariableB: {fileID: 11400000, guid: 7fc7633597f5a6446b0a600347e47747, type: 2}
+    pickUpSound: 
+    tmpIconIndex: 6
+    currencyIcon: {fileID: 21300000, guid: 287b39c70c684c34cb1cfcd5551faa80, type: 3}
+  - currencyName: 106
+    currencyVariableType: 2
+    currencyVariableI: {fileID: 0}
+    currencyVariableL: {fileID: 0}
+    currencyVariableB: {fileID: 11400000, guid: 4f1f33c8fecea9f49ac7e6a3585081e0, type: 2}
+    pickUpSound: 
+    tmpIconIndex: 7
+    currencyIcon: {fileID: 21300000, guid: 1fa49f3320ba50541b58662603123ab0, type: 3}
+  - currencyName: 107
+    currencyVariableType: 2
+    currencyVariableI: {fileID: 0}
+    currencyVariableL: {fileID: 0}
+    currencyVariableB: {fileID: 11400000, guid: ae36ddc69a209df4b837b99c4cd879e5, type: 2}
+    pickUpSound: 
+    tmpIconIndex: 8
+    currencyIcon: {fileID: 21300000, guid: 5f6a37f02d8b82a48a63cc361fb218cc, type: 3}
+  - currencyName: 108
+    currencyVariableType: 2
+    currencyVariableI: {fileID: 0}
+    currencyVariableL: {fileID: 0}
+    currencyVariableB: {fileID: 11400000, guid: 79b60619d6d7b3243a1bb01475a6c746, type: 2}
+    pickUpSound: 
+    tmpIconIndex: 9
+    currencyIcon: {fileID: 21300000, guid: df3e93cfad69d2a4db78c84e9bd430eb, type: 3}
+  - currencyName: 109
+    currencyVariableType: 2
+    currencyVariableI: {fileID: 0}
+    currencyVariableL: {fileID: 0}
+    currencyVariableB: {fileID: 11400000, guid: 9289183700a22e541a6f4880e7dcdb5a, type: 2}
+    pickUpSound: 
+    tmpIconIndex: 10
+    currencyIcon: {fileID: 21300000, guid: b7367e96542558340af66839d1e0c470, type: 3}
+  - currencyName: 110
+    currencyVariableType: 2
+    currencyVariableI: {fileID: 0}
+    currencyVariableL: {fileID: 0}
+    currencyVariableB: {fileID: 11400000, guid: f47a1e20d310290499fa7d427dd2cd19, type: 2}
+    pickUpSound: 
+    tmpIconIndex: 11
+    currencyIcon: {fileID: 21300000, guid: fe990fb4ac3940d4688c3087ec0c087a, type: 3}
+  - currencyName: 111
+    currencyVariableType: 2
+    currencyVariableI: {fileID: 0}
+    currencyVariableL: {fileID: 0}
+    currencyVariableB: {fileID: 11400000, guid: c101349979d9c9e46b495c6327b4891d, type: 2}
+    pickUpSound: 
+    tmpIconIndex: 12
+    currencyIcon: {fileID: 21300000, guid: c5ad40088f2a9684b86967fb08ce9b96, type: 3}
+  - currencyName: 112
+    currencyVariableType: 2
+    currencyVariableI: {fileID: 0}
+    currencyVariableL: {fileID: 0}
+    currencyVariableB: {fileID: 11400000, guid: 71c5e5feb2555a04c893b589ac1dcdc1, type: 2}
+    pickUpSound: 
+    tmpIconIndex: 13
+    currencyIcon: {fileID: 21300000, guid: e319e40758edc574bb8ed5f38f4a6456, type: 3}
+  - currencyName: 113
+    currencyVariableType: 2
+    currencyVariableI: {fileID: 0}
+    currencyVariableL: {fileID: 0}
+    currencyVariableB: {fileID: 11400000, guid: f0fb103d89fda464a86999e78160e3a1, type: 2}
+    pickUpSound: 
+    tmpIconIndex: 14
+    currencyIcon: {fileID: 21300000, guid: 0f6cc6534a5db794bb124e954e5517da, type: 3}
+  - currencyName: 204
+    currencyVariableType: 2
+    currencyVariableI: {fileID: 0}
+    currencyVariableL: {fileID: 0}
+    currencyVariableB: {fileID: 11400000, guid: 424aa4a21326bc34085d493f4043e62b, type: 2}
+    pickUpSound: 
+    tmpIconIndex: 5
+    currencyIcon: {fileID: 21300000, guid: fa2504f0510428342a2f9cb5590e9f0f, type: 3}
+  - currencyName: 205
+    currencyVariableType: 2
+    currencyVariableI: {fileID: 0}
+    currencyVariableL: {fileID: 0}
+    currencyVariableB: {fileID: 11400000, guid: 43f83cad84100e4448e044bc9c37df67, type: 2}
+    pickUpSound: 
+    tmpIconIndex: 6
+    currencyIcon: {fileID: 21300000, guid: 287b39c70c684c34cb1cfcd5551faa80, type: 3}
+  - currencyName: 206
+    currencyVariableType: 2
+    currencyVariableI: {fileID: 0}
+    currencyVariableL: {fileID: 0}
+    currencyVariableB: {fileID: 11400000, guid: a907376eabf96574cbc37c233d1c2027, type: 2}
+    pickUpSound: 
+    tmpIconIndex: 7
+    currencyIcon: {fileID: 21300000, guid: 1fa49f3320ba50541b58662603123ab0, type: 3}
+  - currencyName: 207
+    currencyVariableType: 2
+    currencyVariableI: {fileID: 0}
+    currencyVariableL: {fileID: 0}
+    currencyVariableB: {fileID: 11400000, guid: 71b03327baa266a4eac14cb0d3c12dcf, type: 2}
+    pickUpSound: 
+    tmpIconIndex: 8
+    currencyIcon: {fileID: 21300000, guid: 5f6a37f02d8b82a48a63cc361fb218cc, type: 3}
+  - currencyName: 208
+    currencyVariableType: 2
+    currencyVariableI: {fileID: 0}
+    currencyVariableL: {fileID: 0}
+    currencyVariableB: {fileID: 11400000, guid: c57081595b04e644daeec6cb9f2bbee0, type: 2}
+    pickUpSound: 
+    tmpIconIndex: 9
+    currencyIcon: {fileID: 21300000, guid: df3e93cfad69d2a4db78c84e9bd430eb, type: 3}
+  - currencyName: 209
+    currencyVariableType: 2
+    currencyVariableI: {fileID: 0}
+    currencyVariableL: {fileID: 0}
+    currencyVariableB: {fileID: 11400000, guid: bc57a488e1b345e4aa62fa5469b80be6, type: 2}
+    pickUpSound: 
+    tmpIconIndex: 10
+    currencyIcon: {fileID: 21300000, guid: b7367e96542558340af66839d1e0c470, type: 3}
+  - currencyName: 210
+    currencyVariableType: 2
+    currencyVariableI: {fileID: 0}
+    currencyVariableL: {fileID: 0}
+    currencyVariableB: {fileID: 11400000, guid: 265065f83b06b4d438f34612d6d06b68, type: 2}
+    pickUpSound: 
+    tmpIconIndex: 11
+    currencyIcon: {fileID: 21300000, guid: fe990fb4ac3940d4688c3087ec0c087a, type: 3}
+  - currencyName: 211
+    currencyVariableType: 2
+    currencyVariableI: {fileID: 0}
+    currencyVariableL: {fileID: 0}
+    currencyVariableB: {fileID: 11400000, guid: beb3b59840cf4c342bc74855d36c9825, type: 2}
+    pickUpSound: 
+    tmpIconIndex: 12
+    currencyIcon: {fileID: 21300000, guid: c5ad40088f2a9684b86967fb08ce9b96, type: 3}
+  - currencyName: 212
+    currencyVariableType: 2
+    currencyVariableI: {fileID: 0}
+    currencyVariableL: {fileID: 0}
+    currencyVariableB: {fileID: 11400000, guid: 175e2b0b96d4f484d931da913acb8644, type: 2}
+    pickUpSound: 
+    tmpIconIndex: 13
+    currencyIcon: {fileID: 21300000, guid: e319e40758edc574bb8ed5f38f4a6456, type: 3}
+  - currencyName: 213
+    currencyVariableType: 2
+    currencyVariableI: {fileID: 0}
+    currencyVariableL: {fileID: 0}
+    currencyVariableB: {fileID: 11400000, guid: 4f7eebc23f88a2a488aceb6621340a4a, type: 2}
+    pickUpSound: 
+    tmpIconIndex: 14
+    currencyIcon: {fileID: 21300000, guid: 0f6cc6534a5db794bb124e954e5517da, type: 3}
+  - currencyName: 300
+    currencyVariableType: 2
+    currencyVariableI: {fileID: 0}
+    currencyVariableL: {fileID: 0}
+    currencyVariableB: {fileID: 11400000, guid: b9e15d7cb8d5aa54f8593e14fd944bcd, type: 2}
+    pickUpSound: 
+    tmpIconIndex: 16
+    currencyIcon: {fileID: 21300000, guid: 17a57250076b4d04ea9478f17cca2268, type: 3}
+  tempStorage: []
+  priceStringFormat: <sprite={0}>{1}
+  priceNoCurrencyStringFormat: <sprite={0}><color=red>{1}</color>

@@ -1,0 +1,102 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 39b5194ca3cfe99408e06328188fe0b9, type: 3}
+  m_Name: BattleTextNikkeStyle
+  m_EditorClassIdentifier: 
+  frontSortLayerIndex: 12
+  backSortLayerIndex: 11
+  spawnOffset: 0
+  spawnAngle: 40
+  alpha: 0.7
+  vibrato: 7
+  smallScale: {x: 90, y: 135, z: 90}
+  bigScale: {x: 120, y: 180, z: 120}
+  firstMove:
+    delay: 0
+    useFloatValue: 1
+    value: {x: 0, y: 0, z: 0}
+    floatValue: 20
+    duration: 0.2
+    useLoop: 0
+    loopType: 0
+    loopsCount: -1
+    isJump: 0
+    jumpsCount: 0
+    jumpPower: 0
+    useAnimationCurve: 0
+    ease: 12
+    curve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+  firstScale:
+    delay: 0
+    useFloatValue: 0
+    value: {x: 0, y: 0, z: 0}
+    floatValue: 0
+    duration: 0
+    useLoop: 0
+    loopType: 0
+    loopsCount: -1
+    isJump: 0
+    jumpsCount: 0
+    jumpPower: 0
+    useAnimationCurve: 0
+    ease: 2
+    curve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+  shake:
+    delay: 0
+    useFloatValue: 1
+    value: {x: 0, y: 0, z: 0}
+    floatValue: 4
+    duration: 0.5
+    useLoop: 0
+    loopType: 0
+    loopsCount: -1
+    isJump: 0
+    jumpsCount: 0
+    jumpPower: 0
+    useAnimationCurve: 0
+    ease: 1
+    curve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+  secondMove:
+    delay: 0
+    useFloatValue: 1
+    value: {x: 0, y: 0, z: 0}
+    floatValue: 50
+    duration: 0.4
+    useLoop: 0
+    loopType: 0
+    loopsCount: -1
+    isJump: 0
+    jumpsCount: 0
+    jumpPower: 0
+    useAnimationCurve: 0
+    ease: 11
+    curve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4

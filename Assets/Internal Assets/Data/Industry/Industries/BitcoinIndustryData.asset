@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0be1f75458592d74dbdc1df832285ca3, type: 3}
+  m_Name: BitcoinIndustryData
+  m_EditorClassIdentifier: 
+  id: BitcoinIndustry
+  industryCurrency: 1
+  generators:
+  - {fileID: 11400000, guid: bdb2638f31180a84bb99a56ebe69c907, type: 2}
+  - {fileID: 11400000, guid: bd6e4e38b9b236b4498ef1148956e273, type: 2}
+  - {fileID: 11400000, guid: f48e130641f04b44a9352361a98efd74, type: 2}
+  - {fileID: 11400000, guid: be0dd1574dec3634aa6e70b108216a33, type: 2}
+  - {fileID: 11400000, guid: ed5e1f5968e57854ba176bd02014ba13, type: 2}
+  - {fileID: 11400000, guid: 5bd8588818e82324fa8c15e68beede3e, type: 2}
+  - {fileID: 11400000, guid: 48fb7311a6a5c1b48966da74161a6ebe, type: 2}
+  - {fileID: 11400000, guid: 31a8a3c660e0db04488a2c214815af03, type: 2}
+  - {fileID: 11400000, guid: c1b0f2c37f89e1842992cc643c9f59f8, type: 2}
+  - {fileID: 11400000, guid: 30a2b10c99d880040829bfc19c6d742e, type: 2}

@@ -1,0 +1,121 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d39d3406733be4f489041bc9033c919a, type: 3}
+  m_Name: AudioLibrary
+  m_EditorClassIdentifier: 
+  sounds:
+  - audioClipName: button_click
+    lifeTime: 0
+    audioClipReference:
+      m_AssetGUID: da3ae1f191d8ce247af5ccdc61e17fa6
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_EditorAssetChanged: 0
+  - audioClipName: window_switch
+    lifeTime: 0
+    audioClipReference:
+      m_AssetGUID: 2afdc0eb993b2a742a9c2945722cc012
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_EditorAssetChanged: 0
+  - audioClipName: coin
+    lifeTime: 0
+    audioClipReference:
+      m_AssetGUID: 3d4b2cf15f3a8924999178cd589e3c3a
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_EditorAssetChanged: 0
+  - audioClipName: chest_1
+    lifeTime: 0
+    audioClipReference:
+      m_AssetGUID: 60d796111005fb743a8b0f5a608a9a66
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_EditorAssetChanged: 0
+  - audioClipName: chest_2
+    lifeTime: 0
+    audioClipReference:
+      m_AssetGUID: 223f69f0635e6004e84daa25719f0564
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_EditorAssetChanged: 0
+  - audioClipName: chest_3
+    lifeTime: 0
+    audioClipReference:
+      m_AssetGUID: 89feb966ce6e10e4bb93c2910029dcf2
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_EditorAssetChanged: 0
+  - audioClipName: switch_1
+    lifeTime: 0
+    audioClipReference:
+      m_AssetGUID: 4eb113b64c1b28041845a9f58762ea6e
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_EditorAssetChanged: 0
+  - audioClipName: switch_2
+    lifeTime: 0
+    audioClipReference:
+      m_AssetGUID: 86b9de3ba9d05364c8e9f35927fe28b6
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_EditorAssetChanged: 0
+  - audioClipName: switch_3
+    lifeTime: 0
+    audioClipReference:
+      m_AssetGUID: 46c38843a02365f42a50445c348c0d0d
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_EditorAssetChanged: 0
+  - audioClipName: switch_4
+    lifeTime: 0
+    audioClipReference:
+      m_AssetGUID: 6f5f27d2293cc5442b5f4957699b5e18
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_EditorAssetChanged: 0
+  - audioClipName: switch_5
+    lifeTime: 0
+    audioClipReference:
+      m_AssetGUID: 224ada2a7f096eb489f04074bccb9261
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_EditorAssetChanged: 0
+  - audioClipName: rank_up
+    lifeTime: 0
+    audioClipReference:
+      m_AssetGUID: 7a6cffe1572dad14f871cc1667abb0a7
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_EditorAssetChanged: 0
+  - audioClipName: collect_reward
+    lifeTime: 0
+    audioClipReference:
+      m_AssetGUID: 8ebdcad018a203b46b4cf44c8ec9d7ad
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_EditorAssetChanged: 0
+  music:
+  - audioClipName: main_theme
+    lifeTime: 0
+    audioClipReference:
+      m_AssetGUID: 3c3e0bf9c31b8e94295964ec9c80d06b
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_EditorAssetChanged: 0
+  - audioClipName: meta_theme
+    lifeTime: 0
+    audioClipReference:
+      m_AssetGUID: 1300fba25eaede34dba298a09f01037a
+      m_SubObjectName: 
+      m_SubObjectType: 
+      m_EditorAssetChanged: 0

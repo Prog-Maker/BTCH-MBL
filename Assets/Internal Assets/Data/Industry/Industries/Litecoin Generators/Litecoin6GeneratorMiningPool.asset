@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4b05f699565c4946a08577eefcc2162, type: 3}
+  m_Name: Litecoin6GeneratorMiningPool
+  m_EditorClassIdentifier: 
+  id: LitecoinMiningPool
+  icon: {fileID: 21300000, guid: b7367e96542558340af66839d1e0c470, type: 3}
+  unlockRank: 19
+  resourceName: 109
+  generateResourceName: 108
+  buyCosts:
+  - currency: 14
+    cost:
+      _value: 5f6c9cb3480e11841bc152501b73119c
+  - currency: 2
+    cost:
+      _value: 1e0e92f8b9728f56a21d5e3200859711a2d583648457a812f734ea0c6a12b8a6
+  - currency: 108
+    cost:
+      _value: 1d3da895dd6c249d5b9aeaceab778d6e
+  productionCount: 7
+  productionTime: 96
+  card: {fileID: 11400000, guid: 52b256ef79d098642921472f22c574db, type: 2}
+  unlockResources:
+  - currency: 108
+    count:
+      _value: 1d3da895dd6c249d5b9aeaceab778d6e

@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 32d47a95439116344af5b442a7ab45e0, type: 3}
+  m_Name: PowerX9Progressions
+  m_EditorClassIdentifier: 
+  defaultBonus: 0
+  bonusType: 4
+  modifierType: 1
+  multiplicationProgressions:
+  - Level: 1
+    Value: 9
+  - Level: 2
+    Value: 18
+  - Level: 3
+    Value: 36
+  - Level: 4
+    Value: 72
+  - Level: 5
+    Value: 144
+  - Level: 6
+    Value: 288
+  - Level: 7
+    Value: 576
+  - Level: 8
+    Value: 1152
+  - Level: 9
+    Value: 2304
+  - Level: 10
+    Value: 4608
+  - Level: 11
+    Value: 9216
+  percentsProgressions: []

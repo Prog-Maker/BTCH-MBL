@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4b05f699565c4946a08577eefcc2162, type: 3}
+  m_Name: Bitcoin2GeneratorAsic
+  m_EditorClassIdentifier: 
+  id: BitcoinAsic
+  icon: {fileID: 21300000, guid: 287b39c70c684c34cb1cfcd5551faa80, type: 3}
+  unlockRank: 1
+  resourceName: 5
+  generateResourceName: 4
+  buyCosts:
+  - currency: 1
+    cost:
+      _value: ad79834c9098298e1f3e3c41e9da62c3
+  - currency: 14
+    cost:
+      _value: 17570066eba76a049741f38aaf57dd85
+  - currency: 4
+    cost:
+      _value: 3b73090aec4dac895d007450d02bcf2c
+  productionCount: 2
+  productionTime: 4
+  card: {fileID: 11400000, guid: d3fc8171c31e1224d8689abf6acc68fa, type: 2}
+  unlockResources:
+  - currency: 4
+    count:
+      _value: 8792e8c6942b326a85e1e7195bf595f6

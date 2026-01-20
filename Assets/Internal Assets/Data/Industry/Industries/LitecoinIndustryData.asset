@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0be1f75458592d74dbdc1df832285ca3, type: 3}
+  m_Name: LitecoinIndustryData
+  m_EditorClassIdentifier: 
+  id: LitecoinIndustry
+  industryCurrency: 2
+  generators:
+  - {fileID: 11400000, guid: 35fdab265f1c9324f9f3b17ac3cb6c9e, type: 2}
+  - {fileID: 11400000, guid: 4e9be5043cd7ec0499ceac7b544a1ad5, type: 2}
+  - {fileID: 11400000, guid: dad92d2c756c3b442a8a367a7ffe042c, type: 2}
+  - {fileID: 11400000, guid: 1717986b42b3dc541ac1cc0dcb89fe53, type: 2}
+  - {fileID: 11400000, guid: 3375fd3088b630749a52f1e59b96d86d, type: 2}
+  - {fileID: 11400000, guid: 10bdaede662f561499cf9064ec0fbdcb, type: 2}
+  - {fileID: 11400000, guid: ceb9c221fbdf9f14b998ba98b7a1dcec, type: 2}
+  - {fileID: 11400000, guid: da2a00453353f9e4f851ae25bd644ad6, type: 2}
+  - {fileID: 11400000, guid: e75da13d63bd49a4fa09a10292ed2d20, type: 2}
+  - {fileID: 11400000, guid: 9bcc34dd79a867848b0206599ec50c8b, type: 2}

@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4b05f699565c4946a08577eefcc2162, type: 3}
+  m_Name: Litecoin2GeneratorAsic
+  m_EditorClassIdentifier: 
+  id: LitecoinAsic
+  icon: {fileID: 21300000, guid: 287b39c70c684c34cb1cfcd5551faa80, type: 3}
+  unlockRank: 3
+  resourceName: 105
+  generateResourceName: 104
+  buyCosts:
+  - currency: 14
+    cost:
+      _value: 5f6c9cb3480e11841bc152501b73119c
+  - currency: 2
+    cost:
+      _value: 4df1e67a3b152119486e5cb7e2a0b2b7
+  - currency: 104
+    cost:
+      _value: 3b73090aec4dac895d007450d02bcf2c
+  productionCount: 3
+  productionTime: 6
+  card: {fileID: 11400000, guid: 15b358c2521a51440a248e7d28669a7c, type: 2}
+  unlockResources:
+  - currency: 104
+    count:
+      _value: 8792e8c6942b326a85e1e7195bf595f6

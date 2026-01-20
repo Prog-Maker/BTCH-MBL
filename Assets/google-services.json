@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "274068027282",
+    "project_id": "hamster-kombat-93679",
+    "storage_bucket": "hamster-kombat-93679.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:274068027282:android:a0aa72cb95dcfce97f734b",
+        "android_client_info": {
+          "package_name": "com.lostlevels.btch"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDf2kjXXPnrpvYEVieSnPl-NM7xofQy65U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

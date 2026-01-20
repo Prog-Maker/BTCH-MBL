@@ -1,0 +1,99 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5855c8a2709954844aec6fda7e3a3a91, type: 3}
+  m_Name: MoveScaleFadeCollectJobData
+  m_EditorClassIdentifier: 
+  animations:
+  - isEnabled: 0
+    animationType: 1
+    tween:
+      delay: 0
+      useFloatValue: 0
+      value: {x: 0, y: 0, z: 0}
+      floatValue: 0
+      duration: 1
+      useLoop: 0
+      loopType: 0
+      loopsCount: 0
+      useAnimationCurve: 0
+      ease: 26
+      curve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 0
+        m_PostInfinity: 0
+        m_RotationOrder: 0
+    numJumps: 0
+    jumpPower: 0
+  - isEnabled: 1
+    animationType: 2
+    tween:
+      delay: 0
+      useFloatValue: 0
+      value: {x: 0, y: 0, z: 0}
+      floatValue: 0
+      duration: 1
+      useLoop: 0
+      loopType: 0
+      loopsCount: 0
+      useAnimationCurve: 0
+      ease: 26
+      curve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 0
+        m_PostInfinity: 0
+        m_RotationOrder: 0
+    numJumps: 1
+    jumpPower: 50
+  - isEnabled: 1
+    animationType: 3
+    tween:
+      delay: 0.5
+      useFloatValue: 0
+      value: {x: 0.4, y: 0.4, z: 0.4}
+      floatValue: 0
+      duration: 0.5
+      useLoop: 0
+      loopType: 0
+      loopsCount: 0
+      useAnimationCurve: 0
+      ease: 2
+      curve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 0
+        m_PostInfinity: 0
+        m_RotationOrder: 0
+    numJumps: 1
+    jumpPower: 50
+  - isEnabled: 1
+    animationType: 5
+    tween:
+      delay: 0.5
+      useFloatValue: 1
+      value: {x: 0, y: 0, z: 0}
+      floatValue: 0
+      duration: 0.5
+      useLoop: 0
+      loopType: 0
+      loopsCount: 0
+      useAnimationCurve: 0
+      ease: 8
+      curve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 0
+        m_PostInfinity: 0
+        m_RotationOrder: 0
+    numJumps: 1
+    jumpPower: 50

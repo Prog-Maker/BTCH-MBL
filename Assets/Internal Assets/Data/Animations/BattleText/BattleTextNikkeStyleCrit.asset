@@ -1,0 +1,90 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 39b5194ca3cfe99408e06328188fe0b9, type: 3}
+  m_Name: BattleTextNikkeStyleCrit
+  m_EditorClassIdentifier: 
+  frontSortLayerIndex: 12
+  backSortLayerIndex: 11
+  spawnOffset: 60
+  spawnAngle: 40
+  alpha: 0.8
+  vibrato: 9
+  smallScale: {x: 117, y: 175.5, z: 117}
+  bigScale: {x: 180, y: 270, z: 180}
+  firstMove:
+    delay: 0
+    useFloatValue: 1
+    value: {x: 0, y: 0, z: 0}
+    floatValue: 120
+    duration: 0.2
+    useLoop: 0
+    LoopType: 1
+    loopsCount: -1
+    useAnimationCurve: 0
+    ease: 12
+    curve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+  firstScale:
+    delay: 0
+    useFloatValue: 0
+    value: {x: 0, y: 0, z: 0}
+    floatValue: 0
+    duration: 0
+    useLoop: 0
+    LoopType: 1
+    loopsCount: -1
+    useAnimationCurve: 0
+    ease: 2
+    curve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+  shake:
+    delay: 0
+    useFloatValue: 1
+    value: {x: 0, y: 0, z: 0}
+    floatValue: 10
+    duration: 0.7
+    useLoop: 0
+    LoopType: 1
+    loopsCount: -1
+    useAnimationCurve: 0
+    ease: 1
+    curve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+  secondMove:
+    delay: 0
+    useFloatValue: 1
+    value: {x: 0, y: 0, z: 0}
+    floatValue: 200
+    duration: 0.4
+    useLoop: 0
+    LoopType: 1
+    loopsCount: -1
+    useAnimationCurve: 0
+    ease: 11
+    curve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4

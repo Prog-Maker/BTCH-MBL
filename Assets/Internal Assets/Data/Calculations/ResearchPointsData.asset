@@ -1,0 +1,322 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0207977b54ba3e4887bfe3396a33aca, type: 3}
+  m_Name: ResearchPointsData
+  m_EditorClassIdentifier: 
+  industryResearchPoints:
+  - industryId: BitcoinIndustry
+    generationPerStep: 1
+  - industryId: LitecoinIndustry
+    generationPerStep: 2
+  - industryId: DogeIndustry
+    generationPerStep: 3
+  researchPointProgressions:
+  - step: 1
+    stepProgression:
+      _value: 411c0ad13c1bb61d19199a4166f7206c
+  - step: 2
+    stepProgression:
+      _value: ec1779957e7a087619eb0ade7477f8f6
+  - step: 3
+    stepProgression:
+      _value: 6598e1c228d70b52d68da22c3409d2a7
+  - step: 4
+    stepProgression:
+      _value: 65f67db9260e659d9fbeea0776e32ea9
+  - step: 5
+    stepProgression:
+      _value: 3dca03cd2e7cfd4d1d41b9fac3d96114
+  - step: 6
+    stepProgression:
+      _value: 424cb1000c299825467e8b8b12800ef8
+  - step: 7
+    stepProgression:
+      _value: 1be2c242eb94dbeeaa7906946e0383cb
+  - step: 8
+    stepProgression:
+      _value: 282033e2d69775996ef817f92e18467f
+  - step: 9
+    stepProgression:
+      _value: 25a1dd036b440f65b5f47f71574d4767
+  - step: 10
+    stepProgression:
+      _value: 0f628cf40a220199072fe8de416c53c1
+  - step: 11
+    stepProgression:
+      _value: 06a9063794b6dbb3d8f9c8f161cbf7f0
+  - step: 12
+    stepProgression:
+      _value: b4b772ac54cac49a331bb2bb09728a0f
+  - step: 13
+    stepProgression:
+      _value: 24dfb37e99eb69d303d167b1688be091
+  - step: 14
+    stepProgression:
+      _value: d218ee13b9e97d8109dbad82132807c4
+  - step: 15
+    stepProgression:
+      _value: 3fc225b69c5a80b58e5747fff367f750
+  - step: 16
+    stepProgression:
+      _value: 54ebb6a49c696e8d6ca73bc8188a31e3
+  - step: 17
+    stepProgression:
+      _value: 90eed7d03ade40462e9a8a40c08cfde7
+  - step: 18
+    stepProgression:
+      _value: eef919d0bab8d1adbe59d3072f9c13ba
+  - step: 19
+    stepProgression:
+      _value: 1230f1cb884acfc809d93bbcd86a9bdf
+  - step: 20
+    stepProgression:
+      _value: 05f427595431e0a0e7e66025a6eec23c
+  - step: 21
+    stepProgression:
+      _value: aa25beb2bf9891571eb2b766827eb995
+  - step: 22
+    stepProgression:
+      _value: 7b9aeaa07b50355533666613ad644bb9
+  - step: 23
+    stepProgression:
+      _value: cf69012793753db7ba394ab766c101d1
+  - step: 24
+    stepProgression:
+      _value: e642e2f78deaa40e3e5d72fbd183f7cb
+  - step: 25
+    stepProgression:
+      _value: 49ef800c2b9dfc480dfd5bb7a616f5e8
+  - step: 26
+    stepProgression:
+      _value: b9a7a4994dcbed819b550493eda6c4dc
+  - step: 27
+    stepProgression:
+      _value: 8ad341afa733f523c24d750b5ee397f9
+  - step: 28
+    stepProgression:
+      _value: deadec39db5e97c1f5bc640893aec61b
+  - step: 29
+    stepProgression:
+      _value: 0fce3ce11d88d62ea9d18045794d8137
+  - step: 30
+    stepProgression:
+      _value: cdc1375c326e95b7a984aa93d76600cc
+  - step: 31
+    stepProgression:
+      _value: 86b501bcb78658dec20a30cb1f662858
+  - step: 32
+    stepProgression:
+      _value: 5302c05f57e8e23280d2fa30561c8620
+  - step: 33
+    stepProgression:
+      _value: cd6dfa5dc0af006d60acd9e403cb6234
+  - step: 34
+    stepProgression:
+      _value: 59bf132a2e2630580876fee9ff14461b
+  - step: 35
+    stepProgression:
+      _value: 7a027f4f85b4c6e79c8bc7aaa890ca31
+  - step: 36
+    stepProgression:
+      _value: a8fe5d6064a944defcb92839eef619fd70d1fb5267bb9245e39631119197f938
+  - step: 37
+    stepProgression:
+      _value: 30fe370f37c68ea809ee139404d28224c0665c5b2b0791a9899b7452855e8edf
+  - step: 38
+    stepProgression:
+      _value: 7b4084f26b1bc1b8ebbe6fca712cfab408ef8db9896c2e600759e675065c2938
+  - step: 39
+    stepProgression:
+      _value: f29d0e681853f38d0fd5effa844f86388d14200962327cfd90564b7048740d62
+  - step: 40
+    stepProgression:
+      _value: 4c616976a69d04a84215eea594b5c2e24db04121a807aea905baee3d0b398dbd
+  - step: 41
+    stepProgression:
+      _value: 9064ce8dee37be3a8c5e550a333e04f771a4f53b7bb0cdd940f8ef561200e5e4
+  - step: 42
+    stepProgression:
+      _value: 6a57809922478d7e6018865de259139d3de357fc6711643cd22560df37f166ec
+  - step: 43
+    stepProgression:
+      _value: 6ce99b38d6c1874c24d6061107b1ce4300dfec91794717cbcc274e79b52af567
+  - step: 44
+    stepProgression:
+      _value: 9d73358f21bc252d2a5dce7923118fca14d25e96401b2b11eb19c9a5e424e066
+  - step: 45
+    stepProgression:
+      _value: 2758da2f779c86a958572ecc22c7041c17e91b83ff566bca490bab132cc870a8
+  - step: 46
+    stepProgression:
+      _value: 46f3ccb1937ad32bbf8c187715897028e2b2c347978f755afc9bcaeb5f3a62bc
+  - step: 47
+    stepProgression:
+      _value: 9af9c85152e8ccaadfe0cc704ece77534da91632a35a344ae79d56ed3d92439f
+  - step: 48
+    stepProgression:
+      _value: 5783098e5864e7700e6fa446ffdfa957fb3ce5423ff62adade3542937db63407
+  - step: 49
+    stepProgression:
+      _value: 09e91ccc94fe9fd7cb9c7213e914ff98f6e8ec28e3110d043011f35b18010d5b
+  - step: 50
+    stepProgression:
+      _value: 3892350ddd73883758e1ec04b324babfda6bc5756cabf611a6d55d25763e6f90
+  - step: 51
+    stepProgression:
+      _value: ad969f4c8005202510f517ba76e1b966841803f931a0ad31c56dd2b6f5181406
+  - step: 52
+    stepProgression:
+      _value: 5c9728f026e82d6a76395fe785807f358bd21561f8aa737928c6841653a77179
+  - step: 53
+    stepProgression:
+      _value: 887e19533ad9920c60e3c30a42a11652cf5314eb6b6e0f00c0efd096d150c250
+  - step: 54
+    stepProgression:
+      _value: 8bf1dd9fb889c8fd5bcc627192b82f82a2371ad3ae9e2e7e23e480b9615efd92
+  - step: 55
+    stepProgression:
+      _value: e9402ac37cb337d8a274664df34dfd68d336c28357e67c4ba0af3d12e0a1ee08
+  - step: 56
+    stepProgression:
+      _value: 725525d0ac1c11355b88573a714cc0de599d0b66093db708f555e43be0bd194e
+  - step: 57
+    stepProgression:
+      _value: 336713a2672809bcea8e1c9faac638159d6f86999c5e5683961581af05e223b1
+  - step: 58
+    stepProgression:
+      _value: 07c976c43216333ebec52bdf5236960474b65158cb077bd30d1f4644eb1b6855
+  - step: 59
+    stepProgression:
+      _value: ce5560bce2cbf7ed9d3071ee4bacb3299834cba2293606bdc14ce5da637ab2a3
+  - step: 60
+    stepProgression:
+      _value: 61acee45f4191e11c59719661fdcd4aff855610fc58d7fc0bfa32ac9239964a5
+  - step: 61
+    stepProgression:
+      _value: 98ef26b6e6d144a72aa8b131393ddac350a5eab7d769a6afd70a4690d36f9931
+  - step: 62
+    stepProgression:
+      _value: d651910db934710479c413035aaa3971450488eabdb457dd40281632715c8f25
+  - step: 63
+    stepProgression:
+      _value: 3448966dad56bcad2fcfe726562f1a98dc70bb1e2253ad45466b20478306de9d
+  - step: 64
+    stepProgression:
+      _value: 63830f7e99c8977e859ddaec871d265700a1916f9e8a8e377defc01639475d70
+  - step: 65
+    stepProgression:
+      _value: 8ecb470c0588a4841de8d77c567f469373d362d15cd09b34dda802ea863fcd04
+  - step: 66
+    stepProgression:
+      _value: 97dbf251210adac4f6966a05625fb34e5918f8e75ca5468beb8a374241dc7ad8
+  - step: 67
+    stepProgression:
+      _value: 953ef5641f94c32de2ffbcb4272c7d6200d95432c5713dddbba198d79421b8dd
+  - step: 68
+    stepProgression:
+      _value: b6a75de5f03935ffa1bff3172f79a7eee162ced111cb2beced3c664e0d134351
+  - step: 69
+    stepProgression:
+      _value: a29d308f966be1f5e1d16f698099ea2a0d9b19050049461a625a531a03a606ba
+  - step: 70
+    stepProgression:
+      _value: 6b2ee84a284ce8c4e401bc83d355d8f804cec260a911c12ab608578e23eed57f
+  - step: 71
+    stepProgression:
+      _value: 59ca21710b8696bdb78792c5b00245c8b72e20550a3a23ae40b3aabe74eea7a1
+  - step: 72
+    stepProgression:
+      _value: 0ec1a7cdaf3c12d47ba18d30757eec05d99318b1c7d6e218c87c27b5500ef6b2
+  - step: 73
+    stepProgression:
+      _value: 91c60d20efbbfc76a4f86ff4b7364abd27aaac0dbe6532b457a1d52483e116ea
+  - step: 74
+    stepProgression:
+      _value: 91edbd647ddf79586cc04b3b3f86f6d67b1f63597fc50a61bef73adb8ca3551b
+  - step: 75
+    stepProgression:
+      _value: 0a80d0dc7bde664a87e7caef6491b1a91b8908751e114d51997f57c78bab546d40e65dfb27a5d29fd77bfcb60213dcc0
+  - step: 76
+    stepProgression:
+      _value: 3ffd884c92f7407842d28f8c9b52ae13db43e3c53c8cfaf5d7116df023a68601d062e6f6f8147ee6d2337e3f5a4e0613
+  - step: 77
+    stepProgression:
+      _value: e01e55ae9578f59bf04cefa93f874ec0fd6ec3cf9ce198316450a87c42c2ed2901ca78c4b1175071271e6e77c611ac50
+  - step: 78
+    stepProgression:
+      _value: 5b6e7a303328eaf9500d1d53c8e130253710c5639c52e9f00e4187d738bb827c2196cb2c7e9b15dbe4b471509f107e1c
+  - step: 79
+    stepProgression:
+      _value: 13f6faea460f2b17f3fdd0f09cd727ae4f2f44181af7e30b651111dddb93f81c7e98485ac3efa9980e5325e252334dc2
+  - step: 80
+    stepProgression:
+      _value: 11e54147808d3e681b5841d722618fdc2c79b49212052cde1304ddc43d5a464e655ce71c028ca4b1e5621a2d93f01041
+  - step: 81
+    stepProgression:
+      _value: 791c11aeb55aca297f642c8956f4aa82d17e11eb3875cb9948e2a64950c4ef641b1858341e3a5041d5d3a1c71abaca3f
+  - step: 82
+    stepProgression:
+      _value: 18a1bfdc5404276e8030e17d42b9bea7b0b1e83bfafb5135d4a781124d61fcac679b121ac1955329795dc696aa73bcdf
+  - step: 83
+    stepProgression:
+      _value: 51539f25b9564e90aea6c6a945956f3990e1213f1f56f4f99e5d03f7de102183438d90726b31d9d6e128e3ad6f3fd811
+  - step: 84
+    stepProgression:
+      _value: 1e2a84bc1859ee3b0a02ce5175ace92c05d0da919a1af6c5574d53a0edad51ac40032a60fe600a3d8982ff035a424c9d
+  - step: 85
+    stepProgression:
+      _value: 4bf1f237f933e79ec259c0280ad7321149e76430fd3cc4375ed8dc5cafeba6796c773c5378f819f201be9ee9ce1f2906
+  - step: 86
+    stepProgression:
+      _value: 9933c3721eb304800d59f187de5e8bbbc0467449156b27dfce13c68aa4543bfe38f72e948cf50b81e0cbfa0cbc62401a
+  - step: 87
+    stepProgression:
+      _value: 2e003d9ee6881006293e5427b9d278ebbd7805dfc38ebc03cdc3fbf81dbb41dd59de52601ffa0a580aa4020a7921f21b
+  - step: 88
+    stepProgression:
+      _value: 1faaf92f4277f9621909ed544d608ba01056409911976a32200cbaec21ed0cbcd82abff035cde415d01c0850c28797be
+  - step: 89
+    stepProgression:
+      _value: 6efb71a22086f601907dd00b0a42fa6ea97c3ea991d100cd43ddb0751d6844251dbfbfc9d39aeb6547aada07163128b5
+  - step: 90
+    stepProgression:
+      _value: 9335f93b66be5f85346a5076c060f008ee28b087aa6cc77d3ae0adf61337602f5d483490c14352105309d926e247db9e
+  - step: 91
+    stepProgression:
+      _value: 13c0e5db42cf28d1285679296572076112dbee9d963f00f4fb39bd19dbe840666ce2e076fb366468c4eb0e44338d88bf
+  - step: 92
+    stepProgression:
+      _value: fca0ca9c82241531ddd9b1a91b9f9a3329a01adaa3c3f37acb6ba04857002474565d29130a7f4a744b74eac0ce19291f
+  - step: 93
+    stepProgression:
+      _value: db2bc8b869cb744c6191c5ce66c8ed50ecff7cfd98703c6b64d52c03160f60657d7bb0fbf63391f3e5d405668b705663
+  - step: 94
+    stepProgression:
+      _value: ab05dc045d8bf4719b17a0b21f05262a1f4d5c90c8532b9dd1753759ef0f635d8c861336bd73572c6bc12b0160c26b43
+  - step: 95
+    stepProgression:
+      _value: fbbced2e7e44bb20514e855030179b16117dc87bf879880a42a5ade9f9f8480b604a5c24a9342c768ae9990767531598
+  - step: 96
+    stepProgression:
+      _value: 11c44e20c0428e3909a0af5dd42ca8203c42d374aa3311b6b01cd84cee2c86a7bbd772eb04ef0701f5a5310aec049982
+  - step: 97
+    stepProgression:
+      _value: f5f952284da754ecdaf934758b843bfef430c755c496995bd8963b365d80e4b837136a4af53ab8f78a26dfe7ab6c0204
+  - step: 98
+    stepProgression:
+      _value: 6d548fe712b0982d729a9540a008dcfd77a1fce4638415bcd655f63ca988c0f2d5636da03b4b0c2537e44ba47013cbfd
+  - step: 99
+    stepProgression:
+      _value: f53ae3c509c792024f609c5c0f51513f531b1748631f8d86bc138d0101bbf671e9bcce83fe7af53b1eb1cca91e8f85d5
+  - step: 100
+    stepProgression:
+      _value: 85d48e52907348157a2978123a2c72fcb7e4bec5351cfd85f00ab787229734031e74354230c9ee807757ab526b1510e2

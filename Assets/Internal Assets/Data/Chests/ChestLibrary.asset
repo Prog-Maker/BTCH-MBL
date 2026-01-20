@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0364a64867bd9b145974561b62a8883f, type: 3}
+  m_Name: ChestLibrary
+  m_EditorClassIdentifier: 
+  chestSprites:
+  - chestType: 1
+    chest: {fileID: 21300000, guid: 327c96eaf0c1e2c4292e11a852965148, type: 3}
+    glow: {fileID: 21300000, guid: 23ffef77dccde394faac54d310812872, type: 3}
+  - chestType: 2
+    chest: {fileID: 21300000, guid: cbe6afad700d64847875374f1ff6127c, type: 3}
+    glow: {fileID: 21300000, guid: e9871412ece5296489fb120551471208, type: 3}
+  - chestType: 3
+    chest: {fileID: 21300000, guid: 89d3cc65861cf5a40b9c15b25448159e, type: 3}
+    glow: {fileID: 21300000, guid: 754247df2e7b8c54d84356df7c9ad572, type: 3}
+  - chestType: 4
+    chest: {fileID: 21300000, guid: 8e3e714957ea60447a93b62b4e170fdd, type: 3}
+    glow: {fileID: 21300000, guid: 3a851d59ebdd3184f97448c50ce71ed1, type: 3}
+  - chestType: 5
+    chest: {fileID: 21300000, guid: b99abf33921b9244c944ee883a8b5971, type: 3}
+    glow: {fileID: 21300000, guid: bc645a2dc7f2c564fb2f32c02d3cda96, type: 3}
+  chests:
+  - {fileID: 11400000, guid: 7e0a03f6c03ac424db37cd7443389eeb, type: 2}
+  - {fileID: 11400000, guid: 623ae23759c85d34cbe22c5b9f58e1d2, type: 2}
+  - {fileID: 11400000, guid: 5b976f19756a20f438963c9ddf7fd21c, type: 2}
+  - {fileID: 11400000, guid: e2749e2a782e4044da4c2442181d7f0d, type: 2}
+  - {fileID: 11400000, guid: f6b89bf132d4cb248989c219151878d0, type: 2}

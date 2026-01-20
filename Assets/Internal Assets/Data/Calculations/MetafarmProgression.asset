@@ -1,0 +1,915 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c1ad44f6d769cf74c8124fbc0bb00ab4, type: 3}
+  m_Name: MetafarmProgression
+  m_EditorClassIdentifier: 
+  miningRanks:
+  - rank: 1
+    hksCoinsCount: 2800
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 2a13089a9d6fefc4ee66c193c2d1f439
+    - chestType: 3
+      price:
+        _value: b1e960640295135731068f585b9a02ec
+  - rank: 2
+    hksCoinsCount: 3200
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: d5dad5954f27eff72073a128a40e7e98
+    - chestType: 3
+      price:
+        _value: 4d5915e9dbac3dd30bfd0328d9f175dc
+  - rank: 3
+    hksCoinsCount: 4000
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 82b2c5839b1f4ba3c036fd8d7fb9fc44
+    - chestType: 3
+      price:
+        _value: bb63f0ce538e2ec02698ff4e9f1a9ffa
+  - rank: 4
+    hksCoinsCount: 4500
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 23e61f2867bb8cba4077c01450f69325
+    - chestType: 3
+      price:
+        _value: d1426c1ad761145d3d2a91054b8d0ae8
+  - rank: 5
+    hksCoinsCount: 6000
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: dff05e07667873894010ff18d0c7fe18
+    - chestType: 3
+      price:
+        _value: f8eaf61d3807d2c3c6d75000d19c6d87
+  - rank: 6
+    hksCoinsCount: 8000
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: bb63f0ce538e2ec02698ff4e9f1a9ffa
+    - chestType: 3
+      price:
+        _value: 5b221ead1ff726aa0a3a87566fc3b9b8
+  - rank: 7
+    hksCoinsCount: 12000
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: f8eaf61d3807d2c3c6d75000d19c6d87
+    - chestType: 3
+      price:
+        _value: 679735985ddae7d0e613ec9e5c96502b
+  - rank: 8
+    hksCoinsCount: 17000
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 2f8d38498cab95813a6a939bb8a33967
+    - chestType: 3
+      price:
+        _value: c446970476cec1687c6751b0e4b36867
+  - rank: 9
+    hksCoinsCount: 22000
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 78f0cc5f96857023b00fd887f2a47958
+    - chestType: 3
+      price:
+        _value: b83715f7a7fed3533254619f637b26e8
+  - rank: 10
+    hksCoinsCount: 28500
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: b56eeca69d1f8514b74c9056ccfed151
+    - chestType: 3
+      price:
+        _value: f08cf63da79ef7ff6e604c7728395b0e
+  - rank: 11
+    hksCoinsCount: 59600
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: de4dd8a64cfdf59738c93ee83eb2781b
+    - chestType: 3
+      price:
+        _value: f3b503764747832f5b335492e1efdd49
+  - rank: 12
+    hksCoinsCount: 95700
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 46904627ab6bf6aa2ebbe90ad1ff8a8c
+    - chestType: 3
+      price:
+        _value: 1eb259cd2ba0c84849c139c566d7b3c0
+  - rank: 13
+    hksCoinsCount: 136900
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: edc737afd6c41692f957d89aff25fe2c
+    - chestType: 3
+      price:
+        _value: 390a9cfa2c27fa9e97510d08d7c06e19
+  - rank: 14
+    hksCoinsCount: 183000
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 5ca31d8c7ab57263137aa4f7d0c6d132
+    - chestType: 3
+      price:
+        _value: a99bd494db37415bf666fe2eed9ed9e0
+  - rank: 15
+    hksCoinsCount: 233800
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 6e2a9e011fdbfc4c2be9f2d5a18e2378
+    - chestType: 3
+      price:
+        _value: c39dc11f003cd626d7cf2e63dee4cac2
+  - rank: 16
+    hksCoinsCount: 289200
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: fe3cd5607a69d5e7b0c23feceb9e29fe
+    - chestType: 3
+      price:
+        _value: 918b55f2cf3364eaf3c89639e552bc97
+  - rank: 17
+    hksCoinsCount: 349200
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 350d28f1ba745da11ffe776cac741dcc
+    - chestType: 3
+      price:
+        _value: e2e3f2b92f0bc73c39bcea455cd7678d
+  - rank: 18
+    hksCoinsCount: 413400
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: e6a146af238eb49feda4562a223a3efd
+    - chestType: 3
+      price:
+        _value: 26a7f433b92e9e765adeb8aff82eb906
+  - rank: 19
+    hksCoinsCount: 482000
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: cd80898fc28d53aaadae8432fa7d8f16
+    - chestType: 3
+      price:
+        _value: 92cc6166bd93fa7579c21a44996cf640
+  - rank: 20
+    hksCoinsCount: 554500
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 3554c96b9281f024f73c762362ee7de3
+    - chestType: 3
+      price:
+        _value: e12ef66dd2e0d16bf8b5ae17de5176b5
+  - rank: 21
+    hksCoinsCount: 631100
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 1d6f014a8802f0cba6606ab267cb7554
+    - chestType: 3
+      price:
+        _value: 7674cf75f524c1dcb08710170ebc04e6
+  - rank: 22
+    hksCoinsCount: 711500
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: d3b725b80ad4b2b709f97ece96e2cd6b
+    - chestType: 3
+      price:
+        _value: 92720ba126b3758234b78b10fdc3b4fb
+  - rank: 23
+    hksCoinsCount: 795600
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: d10e8b113256c0472a1837c8f09fa01b
+    - chestType: 3
+      price:
+        _value: ad7769a890ef1abc4e4312c794de39b0
+  - rank: 24
+    hksCoinsCount: 883200
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: df531205f5aaccee8004dae533052c78
+    - chestType: 3
+      price:
+        _value: 068942d02b58de5339cd069c3e61018c
+  - rank: 25
+    hksCoinsCount: 974300
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 85d9fa39e8d204cbda6c499904c2748c
+    - chestType: 3
+      price:
+        _value: 42f0e6a89488de3751b235eba31b27ad
+  - rank: 26
+    hksCoinsCount: 1068700
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: fafd1a19831fcdbd332be3e74770198a
+    - chestType: 3
+      price:
+        _value: 5c9dfea8de4733a75ac22f8aa3bc4796
+  - rank: 27
+    hksCoinsCount: 1166200
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 5fe4f3a2a0000fb85419cc6ea2676da3
+    - chestType: 3
+      price:
+        _value: ae817389feb999ca2d4fd3e45547f3f4
+  - rank: 28
+    hksCoinsCount: 1266800
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 3fa492213cd9fc7877be4417d741126b
+    - chestType: 3
+      price:
+        _value: 8c11276cdeece16dd72ac3abafcbde66
+  - rank: 29
+    hksCoinsCount: 1370300
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 6ad4a6463c3995c652db0ec61a11e41b
+    - chestType: 3
+      price:
+        _value: e98d6febf3b2a42cff3d6ec4736000f3
+  - rank: 30
+    hksCoinsCount: 1476500
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 5f523b2f9b4655c4cc2a41ba4a0dddb1
+    - chestType: 3
+      price:
+        _value: dbd9d390c8a7cd35a202574d370bfd04
+  - rank: 31
+    hksCoinsCount: 1585400
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 03b13d816d174cc04262f1f7b4660553
+    - chestType: 3
+      price:
+        _value: 91c752e59b3db1389c5cac994420722d
+  - rank: 32
+    hksCoinsCount: 1696900
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 5ca859d8031dbc5a8d566b6a452bab60
+    - chestType: 3
+      price:
+        _value: d28dad14affb1cfb5c63dd922a7fa3cb
+  - rank: 33
+    hksCoinsCount: 1810600
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 9e3bf9209cebdb4640c275b3fa7987de
+    - chestType: 3
+      price:
+        _value: 8a0ddd2d0882b9b50f5eb613828c608a
+  - rank: 34
+    hksCoinsCount: 1926700
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 734493f1338dc9e2af0df5fd47d3c659
+    - chestType: 3
+      price:
+        _value: 01549c73f71bce8513f0ec215c782f2e
+  - rank: 35
+    hksCoinsCount: 2044800
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: ed344cee236d48d8fd607715854d174b
+    - chestType: 3
+      price:
+        _value: 001f7f81ad433b002d9353fc2dea933b
+  - rank: 36
+    hksCoinsCount: 2164900
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: efb30970ec2075d54c79434f9d019f96
+    - chestType: 3
+      price:
+        _value: f324ca73cd257878bc350e9e0f80e38e
+  - rank: 37
+    hksCoinsCount: 2286900
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 2c682fb1a4b5d1685672fdbc5ebaf97c
+    - chestType: 3
+      price:
+        _value: 9ee31e8117fa4a9994e1b4b9924c5dda
+  - rank: 38
+    hksCoinsCount: 2410600
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 1e616dbf8057325dec6317645a7eed66
+    - chestType: 3
+      price:
+        _value: d00f92250aefdfcafe5380857fd722e5
+  - rank: 39
+    hksCoinsCount: 2535800
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: cdade3205f8abfe1af0bc1772d3a6458
+    - chestType: 3
+      price:
+        _value: 987298f82ace9312be2e02937f583658
+  - rank: 40
+    hksCoinsCount: 2662500
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: f6149a49a9900506b6c46b2a987713cf
+    - chestType: 3
+      price:
+        _value: 4aea2dc6ddccc494ade25d8255bface3
+  - rank: 41
+    hksCoinsCount: 2790600
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 8d22271fb219be658d54217c4b682298
+    - chestType: 3
+      price:
+        _value: b1f53a8c8119213a767c312cbbffaa53
+  - rank: 42
+    hksCoinsCount: 2919800
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: d2e77d4b0c55fea4a621a759ad658058
+    - chestType: 3
+      price:
+        _value: 3bccf93b507f3a903509201817722cb5
+  - rank: 43
+    hksCoinsCount: 3050100
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 80ff6ad048e1dfc73c7ff1acc06a2ec9
+    - chestType: 3
+      price:
+        _value: 8cd43a370dfcd77554889a6aba557485
+  - rank: 44
+    hksCoinsCount: 3181300
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 6b4f5684b923a7d681751f3a3faedc78
+    - chestType: 3
+      price:
+        _value: 8f2fb890f5b81f8189be431a09ea8ec7
+  - rank: 45
+    hksCoinsCount: 3313300
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 8c4eb647c8ed4d9a638640d84950f074
+    - chestType: 3
+      price:
+        _value: dbd25126f75a59db74d9427a0979a9e8
+  - rank: 46
+    hksCoinsCount: 3446000
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: fe24519eb8f4fd236c110ffe69d6ac55
+    - chestType: 3
+      price:
+        _value: abc4f457d5410a2a74ca945eec232365
+  - rank: 47
+    hksCoinsCount: 3579100
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 3f2015c75b7c9f9cbb3a6e98e1c100fe
+    - chestType: 3
+      price:
+        _value: 787a5f27468ad718d166e9ccbc756bfb
+  - rank: 48
+    hksCoinsCount: 3712700
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 359eaded3dd52a6bc7f7d75124c71821
+    - chestType: 3
+      price:
+        _value: 98581ba72af66d78c2e6240c90a76b41
+  - rank: 49
+    hksCoinsCount: 3846600
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 60a6efd22bd04b5d00a30fc760566840
+    - chestType: 3
+      price:
+        _value: 8fc24fd80c433f424bdee2f2e0f231c2
+  - rank: 50
+    hksCoinsCount: 3980500
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 9f015a993e93d07cbc486bb9ad36bd78
+    - chestType: 3
+      price:
+        _value: 0581ae5a4b8f5ec6cb3dd2a16297d9ab
+  - rank: 51
+    hksCoinsCount: 4114500
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: e9e8fa984e2a952a8bfd8318f2b93462
+    - chestType: 3
+      price:
+        _value: c157d883704268c05c5ad692dd2dd94a
+  - rank: 52
+    hksCoinsCount: 4248400
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 451bcf37d4f747bda5b7a14a9c1063d6
+    - chestType: 3
+      price:
+        _value: b4d3f924e170b071b8bca080c78bc2e8
+  - rank: 53
+    hksCoinsCount: 4382000
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: f586adbfd3484f6ee85625731fcfda44
+    - chestType: 3
+      price:
+        _value: 403cec98d756e5f02cea0ffbc7b01b3c
+  - rank: 54
+    hksCoinsCount: 4515100
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: c8e437c63eddc63c62bb2e67166680be
+    - chestType: 3
+      price:
+        _value: b6122461d459966ad61eda64fb1948ea
+  - rank: 55
+    hksCoinsCount: 4647800
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: da1be3b698cf8606699c615844ff3bd3
+    - chestType: 3
+      price:
+        _value: 40bbbef95a5ba8beeb7439b9660832b2
+  - rank: 56
+    hksCoinsCount: 4779800
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: cd8960b692f2481073357c72c4eb9907
+    - chestType: 3
+      price:
+        _value: 4c791418755e59b3b561d66cc0ba67d5
+  - rank: 57
+    hksCoinsCount: 4911000
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: ca3357d77030efa12864102785b3d954
+    - chestType: 3
+      price:
+        _value: 834430a8d89ef45d9dad07649d38b87d
+  - rank: 58
+    hksCoinsCount: 5041300
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 8237ac7077a7bf341406364c95113e01
+    - chestType: 3
+      price:
+        _value: 4e452e24679040abb03efee7a7e38cea
+  - rank: 59
+    hksCoinsCount: 5170500
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 5efdc5bc12d6d4963a4d9dfebde68c25
+    - chestType: 3
+      price:
+        _value: c1ddc5913d9112fa3f97d918b73e0974
+  - rank: 60
+    hksCoinsCount: 5298500
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 7c3157f0aeadff97b762b9aa0b8f982f
+    - chestType: 3
+      price:
+        _value: 6934f380d452821ab696efeaf9f1b0ac
+  - rank: 61
+    hksCoinsCount: 5425300
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 0f34769673206e0c713fe966889cc87a
+    - chestType: 3
+      price:
+        _value: 2602e16d71c248c38093f9ea2198abf8
+  - rank: 62
+    hksCoinsCount: 5550500
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 5c5c6df1fe155a0e3a22ee922e5f02fa
+    - chestType: 3
+      price:
+        _value: fefe7a79aa8f3bb2686aeff1a788f2ce
+  - rank: 63
+    hksCoinsCount: 5674200
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: f8a03eaeb7f78b0b007975ad88abfd7d
+    - chestType: 3
+      price:
+        _value: c0547e6f35432522442b10ed4af40559
+  - rank: 64
+    hksCoinsCount: 5796200
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 7ecf3304d1b05ef680fdcaef25844da9
+    - chestType: 3
+      price:
+        _value: be3eb41aae776ed2e69e0f8efdac0ae4
+  - rank: 65
+    hksCoinsCount: 5916300
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 792752b75218fc0c8cd3bf1b174d57a4
+    - chestType: 3
+      price:
+        _value: c8be863782c8bd4d6291d713f42538f1
+  - rank: 66
+    hksCoinsCount: 6034400
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: e505721e1818686c39fc9b53ca90e79a
+    - chestType: 3
+      price:
+        _value: 33a9a9dedd9798b25487f4a53735e7f7
+  - rank: 67
+    hksCoinsCount: 6150500
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 9ad13895fee455a97d4b68c3c2eca04e
+    - chestType: 3
+      price:
+        _value: aab25b67f4325fe2c0b70b61c12eccf5
+  - rank: 68
+    hksCoinsCount: 6264200
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: fd3c5e143fbe98726631012f67883b2b
+    - chestType: 3
+      price:
+        _value: d4d1acd50037c4f84addc414b673a9e0
+  - rank: 69
+    hksCoinsCount: 6375700
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: c6f6bd985b0201db9fedffbe0d33f6b4
+    - chestType: 3
+      price:
+        _value: 1f2b83d034362bc56cdacae636ad9cc2
+  - rank: 70
+    hksCoinsCount: 6484500
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: c2f5eb20c50f4b45019a6e0b06528ebf
+    - chestType: 3
+      price:
+        _value: 25989d2d45293b53b158ffc642dd4d6e
+  - rank: 71
+    hksCoinsCount: 6590800
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 047c4be0aa4d88ace8aaca155a34d55c
+    - chestType: 3
+      price:
+        _value: bc340cb59ab81fae9be7563a5b775fe0
+  - rank: 72
+    hksCoinsCount: 6694300
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: dfeac6e03e92785254914af47f43cf67
+    - chestType: 3
+      price:
+        _value: 9f76bb39779391315c36ef2858544dd7
+  - rank: 73
+    hksCoinsCount: 6794900
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 9b90c1c7b1ed0ab8adc82ac02824a92c
+    - chestType: 3
+      price:
+        _value: abfd7ffbe589020cbd98420fb6dfd2cd
+  - rank: 74
+    hksCoinsCount: 6892400
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: fb1ccf22be70f2c0322b6eaf3b4083cd
+    - chestType: 3
+      price:
+        _value: fb1ccf22be70f2c0322b6eaf3b4083cd
+  - rank: 75
+    hksCoinsCount: 6986800
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: c25cb04926357f513705d8a3c1fdec97
+    - chestType: 3
+      price:
+        _value: 03bbeba2f1aea1bc44838b725b6936d0
+  - rank: 76
+    hksCoinsCount: 7077900
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: b369216c7d5af3c267061ae9ab5507c0
+    - chestType: 3
+      price:
+        _value: ed616f396bae75d7ff98f584a7f0fb2f
+  - rank: 77
+    hksCoinsCount: 7165500
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: f9d6cfc901ceb4b51cbe3e660cf35cfc
+    - chestType: 3
+      price:
+        _value: b0186c12c868d3e27b39a83c4b117718
+  - rank: 78
+    hksCoinsCount: 7249600
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: b702fea329c30d4b4ae495b59ab34770
+    - chestType: 3
+      price:
+        _value: b702fea329c30d4b4ae495b59ab34770
+  - rank: 79
+    hksCoinsCount: 7330000
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 9830ed53ca06e504f8e567837ad3627a
+    - chestType: 3
+      price:
+        _value: e8e56b0f85db33dbcab4508e509e95f9
+  - rank: 80
+    hksCoinsCount: 7406500
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 8cd891f70c63e3fde21ce5d398b9571c
+    - chestType: 3
+      price:
+        _value: 817520d9d5d496786390233d8267596c
+  - rank: 81
+    hksCoinsCount: 7479100
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: b0137c5d74e52e1c3910d499ff67cdc0
+    - chestType: 3
+      price:
+        _value: 113dda64d8496909f685a51a1526b649
+  - rank: 82
+    hksCoinsCount: 7547700
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 3fc3cd0eb228113c22d51ec94c77b576
+    - chestType: 3
+      price:
+        _value: 0d52a72b68f9a4340d27d0897642db1b
+  - rank: 83
+    hksCoinsCount: 7611900
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: dbfd2f9971163d2bd3947fce5e95767f
+    - chestType: 3
+      price:
+        _value: fd7809fb9299ca493f07f33158968c5b
+  - rank: 84
+    hksCoinsCount: 7671900
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 163188e34a87d98e7f7410015b412047
+    - chestType: 3
+      price:
+        _value: ffa163ee397f386c84c3bcd397d086cd
+  - rank: 85
+    hksCoinsCount: 7727300
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 8b043c406da3aa8978b0348b3797ee6f
+    - chestType: 3
+      price:
+        _value: d3fbe9185afa039ef42b873674bfe379
+  - rank: 86
+    hksCoinsCount: 7778100
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 6e5ed2cbab25db4b9a012e6c316de0df
+    - chestType: 3
+      price:
+        _value: 967585ae7104e065eed8ac1d32081916
+  - rank: 87
+    hksCoinsCount: 7824200
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: d20be912e26d18f48442fdf5ebb0b9f6
+    - chestType: 3
+      price:
+        _value: cccd332fc3964260cdd42aaf81f1f487
+  - rank: 88
+    hksCoinsCount: 7865400
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: cfbd56519c1ba3419a717dde68908bed
+    - chestType: 3
+      price:
+        _value: 2f809e2114e14b65dbb98cc4b24b509c
+  - rank: 89
+    hksCoinsCount: 7901500
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 9d3942b9246a54167df546bfd47d593a
+    - chestType: 3
+      price:
+        _value: 9426c57056d25e8bd39284bde24d38e9
+  - rank: 90
+    hksCoinsCount: 7932500
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 5a7c90582a2733096e7695db79282c5c
+    - chestType: 3
+      price:
+        _value: 5f119f1930997766f48820c80057f004
+  - rank: 91
+    hksCoinsCount: 7958300
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 38d8ff6978413fc45943fe6579df85d9
+    - chestType: 3
+      price:
+        _value: f0834ddec596bae41fecda1abd233d9a
+  - rank: 92
+    hksCoinsCount: 7978600
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 9210c54ddd70413272a80fa375d02a75
+    - chestType: 3
+      price:
+        _value: c9c9e645604becfe87acf80c92b20e17
+  - rank: 93
+    hksCoinsCount: 7993400
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: b4bd99bd92504c484ed8183bc314afdb
+    - chestType: 3
+      price:
+        _value: bcf4b291af139561d9f7e9a95ecf37f4
+  - rank: 94
+    hksCoinsCount: 8005000
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: e5112e16df48010fa9bb38cd99b51d67
+    - chestType: 3
+      price:
+        _value: 2cdf57368420424a1f3c7e6953b23d91
+  - rank: 95
+    hksCoinsCount: 8012000
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: a4c41c45fcd9189f4b8dcb7b25850cbe
+    - chestType: 3
+      price:
+        _value: 6ba7f4765ecef2805611615f045c37be
+  - rank: 96
+    hksCoinsCount: 8020000
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: af76ba71e5cabc31513a9cdcb1ad1ed7
+    - chestType: 3
+      price:
+        _value: bfc6761cc704d608bf9805af9a70a652
+  - rank: 97
+    hksCoinsCount: 8050000
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: a1456c343d0d46f7925f0e48f9a68409
+    - chestType: 3
+      price:
+        _value: bbed761db9a96fe0ba6e5b7ca9012d55
+  - rank: 98
+    hksCoinsCount: 8100000
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: dd6c4752b089a0f20b7a1ac5da401c2c
+    - chestType: 3
+      price:
+        _value: 2de438c2c0c23e8e575a4306538ea154
+  - rank: 99
+    hksCoinsCount: 8170000
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 0a8c9a204db2c62aa261ab027907c440
+    - chestType: 3
+      price:
+        _value: 8df3ed2867f1c9b28c4d0a44dcc7b043
+  - rank: 100
+    hksCoinsCount: 8250000
+    chestPrices:
+    - chestType: 2
+      price:
+        _value: 111212a01d60fc49953dd4f1c9dfea99
+    - chestType: 3
+      price:
+        _value: 2d46b259a638c482d3f97a64c0f0a812

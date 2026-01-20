@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4b05f699565c4946a08577eefcc2162, type: 3}
+  m_Name: Bitcoin4GeneratorMiningFarm
+  m_EditorClassIdentifier: 
+  id: BitcoinMiningFarm
+  icon: {fileID: 21300000, guid: 5f6a37f02d8b82a48a63cc361fb218cc, type: 3}
+  unlockRank: 4
+  resourceName: 7
+  generateResourceName: 6
+  buyCosts:
+  - currency: 1
+    cost:
+      _value: b3f4a8b4321a5085a6bd1011bc01e958
+  - currency: 14
+    cost:
+      _value: 17570066eba76a049741f38aaf57dd85
+  - currency: 6
+    cost:
+      _value: ad79834c9098298e1f3e3c41e9da62c3
+  productionCount: 4
+  productionTime: 16
+  card: {fileID: 11400000, guid: 65142a40483e69e4490fb29591a442c0, type: 2}
+  unlockResources:
+  - currency: 6
+    count:
+      _value: ad79834c9098298e1f3e3c41e9da62c3

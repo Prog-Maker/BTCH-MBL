@@ -1,0 +1,3499 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f0b0c553be8edd4682e9180fdd13e37, type: 3}
+  m_Name: I2Languages
+  m_EditorClassIdentifier: 
+  mSource:
+    UserAgreesToHaveItOnTheScene: 0
+    UserAgreesToHaveItInsideThePluginsFolder: 0
+    GoogleLiveSyncIsUptoDate: 1
+    mTerms:
+    - Term: Buttons/Add
+      TermType: 0
+      Description: 
+      Languages:
+      - Add
+      - "\u0414\u043E\u0431\u0430\u0432\u0438\u0442\u044C"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Buttons/AllCardsCollect
+      TermType: 0
+      Description: 
+      Languages:
+      - All cards have been collected
+      - "\u0412\u0441\u0435 \u043A\u0430\u0440\u0442\u044B \u0441\u043E\u0431\u0440\u0430\u043D\u044B"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Buttons/Buy
+      TermType: 0
+      Description: 
+      Languages:
+      - Buy
+      - "\u041A\u0443\u043F\u0438\u0442\u044C"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Buttons/Cancel
+      TermType: 0
+      Description: 
+      Languages:
+      - Cancel
+      - "\u041E\u0442\u043C\u0435\u043D\u0430"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Buttons/Claim
+      TermType: 0
+      Description: 
+      Languages:
+      - Claim
+      - "\u041F\u043E\u043B\u0443\u0447\u0438\u0442\u044C"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Buttons/Close
+      TermType: 0
+      Description: 
+      Languages:
+      - Close
+      - "\u0417\u0430\u043A\u0440\u044B\u0442\u044C"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Buttons/CollectMoreCards
+      TermType: 0
+      Description: 
+      Languages:
+      - Collect more cards
+      - "\u041D\u0435\u043E\u0431\u0445\u043E\u0434\u0438\u043C\u043E \u0431\u043E\u043B\u044C\u0448\u0435
+        \u043A\u0430\u0440\u0442\u043E\u0447\u0435\u043A"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Buttons/Continue
+      TermType: 0
+      Description: 
+      Languages:
+      - Continue
+      - "\u041F\u0440\u043E\u0434\u043E\u043B\u0436\u0438\u0442\u044C"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Buttons/Copied
+      TermType: 0
+      Description: 
+      Languages:
+      - Copied
+      - "\u0421\u043A\u043E\u043F\u0438\u0440\u043E\u0432\u0430\u043D\u043E"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Buttons/Copy
+      TermType: 0
+      Description: 
+      Languages:
+      - Copy
+      - "\u041A\u043E\u043F\u0438\u0440\u043E\u0432\u0430\u0442\u044C"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Buttons/Display
+      TermType: 0
+      Description: 
+      Languages:
+      - Display Mode
+      - "\u0420\u0435\u0436\u0438\u043C \u043E\u0442\u043E\u0431\u0440\u0430\u0436\u0435\u043D\u0438\u044F"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Buttons/FreeUpgrade
+      TermType: 0
+      Description: 
+      Languages:
+      - Free Upgrade
+      - "\u0411\u0435\u0441\u043F\u043B\u0430\u0442\u043D\u043E\u0435 \u0443\u043B\u0443\u0447\u0448\u0435\u043D\u0438\u0435"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Buttons/Generator
+      TermType: 0
+      Description: 
+      Languages:
+      - Generator
+      - "\u0413\u0435\u043D\u0435\u0440\u0430\u0442\u043E\u0440"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Buttons/Hours
+      TermType: 0
+      Description: 
+      Languages:
+      - Hours
+      - "\u0427\u0430\u0441\u0430"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Buttons/Language
+      TermType: 0
+      Description: 
+      Languages:
+      - English
+      - "\u0420\u0443\u0441\u0441\u043A\u0438\u0439"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Buttons/Maximum_level_ reached
+      TermType: 0
+      Description: 
+      Languages:
+      - Maximum level reached
+      - "\u0414\u043E\u0441\u0442\u0438\u0433\u043D\u0443\u0442 \u043C\u0430\u043A\u0441\u0438\u043C\u0430\u043B\u044C\u043D\u044B\u0439
+        \u0443\u0440\u043E\u0432\u0435\u043D\u044C"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Buttons/Metafarm
+      TermType: 0
+      Description: 
+      Languages:
+      - CLAIM HAM
+      - "\u0417\u0430\u0431\u0440\u0430\u0442\u044C"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Buttons/Mine
+      TermType: 0
+      Description: 
+      Languages:
+      - Mine HKS
+      - "\u041D\u0430\u0447\u0430\u0442\u044C \u0434\u043E\u0431\u044B\u0447\u0443"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Buttons/Next
+      TermType: 0
+      Description: 
+      Languages:
+      - Next
+      - "\u0414\u0430\u043B\u0435\u0435"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Buttons/Ok
+      TermType: 0
+      Description: 
+      Languages:
+      - Ok
+      - "\u041E\u043A"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Buttons/PlayNow
+      TermType: 0
+      Description: 
+      Languages:
+      - Play Now
+      - "\u0418\u0433\u0440\u0430\u0442\u044C"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Buttons/Promo
+      TermType: 0
+      Description: 
+      Languages:
+      - Promo
+      - "\u041F\u0440\u043E\u043C\u043E"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Buttons/Quit
+      TermType: 0
+      Description: 
+      Languages:
+      - Quit
+      - "\u0412\u044B\u0445\u043E\u0434"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Buttons/RankUp
+      TermType: 0
+      Description: 
+      Languages:
+      - Rank Up
+      - "\u041F\u043E\u0432\u044B\u0441\u0438\u0442\u044C \u0440\u0430\u043D\u0433"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Buttons/Rarity
+      TermType: 0
+      Description: 
+      Languages:
+      - Rarity
+      - "\u0420\u0435\u0434\u043A\u043E\u0441\u0442\u044C"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Buttons/ResetAccount
+      TermType: 0
+      Description: 
+      Languages:
+      - Reset account
+      - "\u0421\u0431\u0440\u043E\u0441\u0438\u0442\u044C \u043F\u0440\u043E\u0433\u0440\u0435\u0441\u0441"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Buttons/Resolution
+      TermType: 0
+      Description: 
+      Languages:
+      - Resolution
+      - "\u0420\u0430\u0437\u0440\u0435\u0448\u0435\u043D\u0438\u0435 \u044D\u043A\u0440\u0430\u043D\u0430"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Buttons/Retry
+      TermType: 0
+      Description: 
+      Languages:
+      - Retry
+      - "\u041F\u043E\u0432\u0442\u043E\u0440\u0438\u0442\u044C \u043F\u043E\u043F\u044B\u0442\u043A\u0443"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Buttons/SHOP
+      TermType: 0
+      Description: 
+      Languages:
+      - OPEN VAULT
+      - "\u041E\u0442\u043A\u0440\u044B\u0442\u044C \u041C\u0430\u0433\u0430\u0437\u0438\u043D"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Buttons/Settings
+      TermType: 0
+      Description: 
+      Languages:
+      - Settings
+      - "\u041D\u0430\u0441\u0442\u0440\u043E\u0439\u043A\u0438"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Buttons/Skins
+      TermType: 0
+      Description: 
+      Languages:
+      - Skins
+      - "\u0421\u043A\u0438\u043D\u044B"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Buttons/Skip
+      TermType: 0
+      Description: 
+      Languages:
+      - Skip
+      - "\u041F\u0440\u043E\u043F\u0443\u0441\u0442\u0438\u0442\u044C"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Buttons/Sound level
+      TermType: 0
+      Description: 
+      Languages:
+      - Sound level
+      - "\u0417\u0432\u0443\u043A"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Buttons/Take
+      TermType: 0
+      Description: 
+      Languages:
+      - Take the prize <sprite=17>
+      - "\u0417\u0430\u0431\u0440\u0430\u0442\u044C \u043D\u0430\u0433\u0440\u0430\u0434\u0443
+        <sprite=17>"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Buttons/Unsubscribe
+      TermType: 0
+      Description: 
+      Languages:
+      - Unsubscribe
+      - "\u041E\u0442\u043F\u0438\u0441\u0430\u0442\u044C\u0441\u044F"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Buttons/Update
+      TermType: 0
+      Description: 
+      Languages:
+      - Update
+      - "\u041E\u0431\u043D\u043E\u0432\u0438\u0442\u044C"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Buttons/Upgrade
+      TermType: 0
+      Description: 
+      Languages:
+      - Upgrade
+      - "\u0410\u043F\u0433\u0440\u0435\u0439\u0434"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Buttons/VaultShop
+      TermType: 0
+      Description: 
+      Languages:
+      - OPEN
+      - "\u041E\u0442\u043A\u0440\u044B\u0442\u044C"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Buttons/VipStatusActive
+      TermType: 0
+      Description: 
+      Languages:
+      - VIP STATUS ACTIVE
+      - "VIP \u0421\u0422\u0410\u0422\u0423\u0421 \u0410\u041A\u0422\u0418\u0412\u0415\u041D"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Buttons/WatchAd
+      TermType: 0
+      Description: 
+      Languages:
+      - Watch Ad
+      - "\u0421\u043C\u043E\u0442\u0440\u0435\u0442\u044C \u0440\u0435\u043A\u043B\u0430\u043C\u0443"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Ligues/Bronze
+      TermType: 0
+      Description: 
+      Languages:
+      - Bronze
+      - "\u0411\u0440\u043E\u043D\u0437\u0430"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Ligues/Diamond
+      TermType: 0
+      Description: 
+      Languages:
+      - Diamond
+      - "\u0410\u043B\u043C\u0430\u0437"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Ligues/Epic
+      TermType: 0
+      Description: 
+      Languages:
+      - Epic
+      - "\u042D\u043F\u0438\u0447\u0435\u0441\u043A\u0430\u044F"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Ligues/Gold
+      TermType: 0
+      Description: 
+      Languages:
+      - Gold
+      - "\u0417\u043E\u043B\u043E\u0442\u043E"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Ligues/Grandmaster
+      TermType: 0
+      Description: 
+      Languages:
+      - Grandmaster
+      - "\u0413\u0440\u043E\u0441\u0441\u043C\u0435\u0439\u0441\u0442\u0435\u0440"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Ligues/Legendary
+      TermType: 0
+      Description: 
+      Languages:
+      - Legendary
+      - "\u041B\u0435\u0433\u0435\u043D\u0434\u0430\u0440\u043D\u0430\u044F"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Ligues/Lord
+      TermType: 0
+      Description: 
+      Languages:
+      - Lord
+      - "\u041B\u043E\u0440\u0434"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Ligues/Master
+      TermType: 0
+      Description: 
+      Languages:
+      - Master
+      - "\u041C\u0430\u0441\u0442\u0435\u0440"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Ligues/Platinum
+      TermType: 0
+      Description: 
+      Languages:
+      - Platinum
+      - "\u041F\u043B\u0430\u0442\u0438\u043D\u0430"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Ligues/Silver
+      TermType: 0
+      Description: 
+      Languages:
+      - Silver
+      - "\u0421\u0435\u0440\u0435\u0431\u0440\u043E"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Ligues/Special
+      TermType: 0
+      Description: 
+      Languages:
+      - Special
+      - "\u0421\u043F\u0435\u0446\u0438\u0430\u043B\u044C\u043D\u0430\u044F"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Tutorial/CompleteMissionsTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - COMPLETE MISSIONS
+      - "\u0412\u042B\u041F\u041E\u041B\u041D\u042F\u0419\u0422\u0415 \u041C\u0418\u0421\u0421\u0418\u0418"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Tutorial/DevelopChainsTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Develop your production chains
+      - "\u0412\u042B\u0421\u0422\u0420\u0410\u0418\u0412\u0410\u0419\u0422\u0415
+        \u041F\u0420\u041E\u0418\u0417\u0412\u041E\u0414\u0421\u0422\u0412\u0415\u041D\u041D\u042B\u0415
+        \u0426\u0415\u041F\u041E\u0427\u041A\u0418"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Tutorial/ForTheOriginalHamsterCombatTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - For the original Hamster Kombat!
+      - "\u0414\u043B\u044F \u043E\u0440\u0438\u0433\u0438\u043D\u0430\u043B\u044C\u043D\u043E\u0433\u043E
+        Hamster Kombat!"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Tutorial/GetCoolRewardsAndVaultsTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Get cool rewards from vaults!
+      - "\u041F\u041E\u041B\u0423\u0427\u0410\u0419\u0422\u0415 \u041D\u0410\u0413\u0420\u0410\u0414\u042B
+        \u0418\u0417 \u0421\u0415\u0419\u0424\u041E\u0412!"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Tutorial/GrabPromoCodesTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Grab promo codes
+      - "\u041F\u043E\u043B\u0443\u0447\u0430\u0439\u0442\u0435 \u043F\u0440\u043E\u043C\u043E
+        \u043A\u043E\u0434\u044B"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Tutorial/MineCryptoTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Mine Crypto!
+      - "\u0414\u041E\u0411\u042B\u0412\u0410\u0419\u0422\u0415 \u041A\u0420\u0418\u041F\u0422\u041E\u0412\u0410\u041B\u042E\u0422\u0423!"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Tutorial/RankUpYourMetafarmTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - RANK UP YOUR META FARM
+      - "\u041F\u041E\u0412\u042B\u0428\u0410\u0419\u0422\u0415 \u0423\u0420\u041E\u0412\u0415\u041D\u042C
+        \u0412\u0410\u0428\u0415\u0419 \u041C\u0415\u0422\u0410\u0424\u0415\u0420\u041C\u042B"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Tutorial/Step01Back
+      TermType: 5
+      Description: 
+      Languages:
+      - tutorial_1
+      - tutorial_1_rus
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Tutorial/Step01Sprite
+      TermType: 5
+      Description: 
+      Languages:
+      - tutorial_step_1
+      - tutorial_step_1
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Tutorial/Step02Back
+      TermType: 5
+      Description: 
+      Languages:
+      - tutorial_2
+      - tutorial_2_rus
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Tutorial/Step02Sprite
+      TermType: 5
+      Description: 
+      Languages:
+      - tutorial_step_2
+      - tutorial_step_2
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Tutorial/Step03Back
+      TermType: 5
+      Description: 
+      Languages:
+      - tutorial_3
+      - tutorial_3_rus
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Tutorial/Step03Sprite
+      TermType: 5
+      Description: 
+      Languages:
+      - tutorial_step_3_en
+      - tutorial_step_3_rus
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Tutorial/Step04Back
+      TermType: 5
+      Description: 
+      Languages:
+      - tutorial_4
+      - tutorial_4_rus
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Tutorial/Step04Sprite
+      TermType: 5
+      Description: 
+      Languages:
+      - tutorial_step_4
+      - tutorial_step_4
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Tutorial/Step05Back
+      TermType: 5
+      Description: 
+      Languages:
+      - tutorial_5
+      - tutorial_5_rus
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Tutorial/Step05Sprite
+      TermType: 5
+      Description: 
+      Languages:
+      - tutorial_step_5
+      - tutorial_step_5
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Tutorial/Step06Back
+      TermType: 5
+      Description: 
+      Languages:
+      - tutorial_6
+      - tutorial_6_rus
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Tutorial/Step06Sprite
+      TermType: 5
+      Description: 
+      Languages:
+      - tutorial_step_get_promocode
+      - tutorial_step_get_promocode
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Tutorial/ToBoostYourTitel
+      TermType: 0
+      Description: 
+      Languages:
+      - To boost your crypto production!
+      - "\u0427\u0442\u043E\u0431\u044B \u0443\u0432\u0435\u043B\u0438\u0447\u0438\u0442\u044C
+        \u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u043E
+        \u043A\u0440\u0438\u043F\u0442\u043E\u0432\u0430\u043B\u044E\u0442\u044B!"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Tutorial/ToGetHamsterCoinsTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - To get more Hamster Coins per each cycle
+      - "\u0427\u0442\u043E\u0431\u044B \u043F\u043E\u043B\u0443\u0447\u0430\u0442\u044C
+        \u0431\u043E\u043B\u044C\u0448\u0435 \u0425\u043E\u043C\u044F\u043A\u043E\u0438\u043D\u043E\u0432
+        \u0437\u0430 \u043A\u0430\u0436\u0434\u044B\u0439 \u0446\u0438\u043A\u043B."
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Tutorial/ToMineFaster
+      TermType: 0
+      Description: 
+      Languages:
+      - To mine it much faster!
+      - "\u0427\u0442\u043E\u0431\u044B \u0434\u043E\u0431\u044B\u0432\u0430\u0442\u044C
+        \u0415\u0429\u0401 \u0411\u042B\u0421\u0422\u0420\u0415\u0415!"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Tutorial/ToRankUpTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - To rank up your CEO!
+      - "\u0427\u0442\u043E\u0431\u044B \u043F\u043E\u0432\u044B\u0441\u0438\u0442\u044C
+        \u0443\u0440\u043E\u0432\u0435\u043D\u044C \u0432\u0430\u0448\u0435\u0433\u043E
+        CEO!"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Tutorial/UseHansterCardTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Use the hamster cards
+      - "\u0418\u0421\u041F\u041E\u041B\u042C\u0417\u0423\u0419\u0422\u0415 \u041A\u0410\u0420\u0422\u041E\u0427\u041A\u0418
+        \u0425\u041E\u041C\u042F\u041A\u041E\u0412"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Tutorial/YouCanGetTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - You can even get some for free!
+      - "\u0412\u044B \u0434\u0430\u0436\u0435 \u043C\u043E\u0436\u0435\u0442\u0435
+        \u043F\u043E\u043B\u0443\u0447\u0438\u0442\u044C \u043D\u0435\u043A\u043E\u0442\u043E\u0440\u044B\u0435
+        \u0438\u0437 \u043D\u0438\u0445 \u0431\u0435\u0441\u043F\u043B\u0430\u0442\u043D\u043E"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Chests/Bronze
+      TermType: 0
+      Description: 
+      Languages:
+      - Bronze
+      - "\u0411\u0440\u043E\u043D\u0437\u0430"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Chests/Gold
+      TermType: 0
+      Description: 
+      Languages:
+      - Gold
+      - "\u0417\u043E\u043B\u043E\u0442\u043E"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Chests/Iron
+      TermType: 0
+      Description: 
+      Languages:
+      - Iron
+      - "\u0416\u0435\u043B\u0435\u0437\u043E"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Chests/Platinum
+      TermType: 0
+      Description: 
+      Languages:
+      - Platinum
+      - "\u041F\u043B\u0430\u0442\u0438\u043D\u0430"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Chests/Silver
+      TermType: 0
+      Description: 
+      Languages:
+      - Silver
+      - "\u0421\u0435\u0440\u0435\u0431\u0440\u043E"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Bonuses/Auto
+      TermType: 0
+      Description: 
+      Languages:
+      - 'Automates '
+      - "\u0410\u0432\u0442\u043E\u043C\u0430\u0442\u0438\u0437\u0438\u0440\u0443\u0435\u0442 "
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Bonuses/Bonus
+      TermType: 0
+      Description: 
+      Languages:
+      - Bonus
+      - "\u0411\u043E\u043D\u0443\u0441"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Bonuses/BonusDrop
+      TermType: 0
+      Description: 
+      Languages:
+      - Bonus Drop
+      - "\u0411\u043E\u043D\u0443\u0441"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Bonuses/Cards
+      TermType: 0
+      Description: 
+      Languages:
+      - Cards
+      - "\u041A\u0430\u0440\u0442\u043E\u0447\u043A\u0438"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Bonuses/Copied
+      TermType: 0
+      Description: 
+      Languages:
+      - Copied
+      - "\u0421\u043A\u043E\u043F\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Bonuses/CritChance
+      TermType: 0
+      Description: 
+      Languages:
+      - Crit Chance
+      - "\u0428\u0430\u043D\u0441 \u0434\u043E\u043F.\u0440\u0435\u0441\u0443\u0440\u0441\u043E\u0432"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Bonuses/Discount
+      TermType: 0
+      Description: 
+      Languages:
+      - Discount
+      - "\u0421\u043A\u0438\u0434\u043A\u0430"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Bonuses/GenerationSpeed
+      TermType: 0
+      Description: 
+      Languages:
+      - Speed
+      - "\u0421\u043A\u043E\u0440\u043E\u0441\u0442\u044C"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Bonuses/Power
+      TermType: 0
+      Description: 
+      Languages:
+      - Power
+      - "\u041C\u043E\u0449\u043D\u043E\u0441\u0442\u044C"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Bonuses/PowerX9
+      TermType: 0
+      Description: 
+      Languages:
+      - Power
+      - "\u041C\u043E\u0449\u043D\u043E\u0441\u0442\u044C"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Bonuses/Research
+      TermType: 0
+      Description: 
+      Languages:
+      - Research
+      - "\u0418\u0441\u0441\u043B\u0435\u0434\u043E\u0432\u0430\u043D\u0438\u0435"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Bonuses/Trade
+      TermType: 0
+      Description: 
+      Languages:
+      - Trade
+      - "\u041E\u0431\u043C\u0435\u043D"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Metafarm/EarnUpgrade
+      TermType: 0
+      Description: 
+      Languages:
+      - Earn upgrade
+      - "\u041F\u043E\u0432\u044B\u0448\u0435\u043D\u0438\u0435:"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Metafarm/Earns
+      TermType: 0
+      Description: 
+      Languages:
+      - Earns
+      - "\u0414\u043E\u0445\u043E\u0434:"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Metafarm/HamsterPromocodeTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - HAMSTER KOMBAT PROMOCODE
+      - "HAMSTER KOMBAT \u041F\u0420\u041E\u041C\u041E\u041A\u041E\u0414"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Metafarm/Mining
+      TermType: 0
+      Description: 
+      Languages:
+      - Mining
+      - "\u0414\u043E\u0431\u044B\u0447\u0430"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Metafarm/PromoCodeInfo
+      TermType: 0
+      Description: 
+      Languages:
+      - 'Apply it in the Telegram HAMSTER KOMBAT!
+
+        <br>
+
+        Continue
+        to Rank up to get new promo codes.'
+      - "\u0418\u0441\u043F\u043E\u043B\u044C\u0437\u0443\u0439 \u044D\u0442\u043E
+        \u0432 HAMSTER KOMBAT \u0432 Telegram!\n<br>\n\u041F\u0440\u043E\u0434\u043E\u043B\u0436\u0430\u0439\u0442\u0435
+        \u043F\u043E\u0432\u044B\u0448\u0430\u0442\u044C \u0440\u0430\u043D\u0433,
+        \u0447\u0442\u043E\u0431\u044B \u043F\u043E\u043B\u0443\u0447\u0438\u0442\u044C
+        \u043D\u043E\u0432\u044B\u0435 \u043F\u0440\u043E\u043C\u043E\u043A\u043E\u0434\u044B."
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Metafarm/ReachNewRank
+      TermType: 0
+      Description: 
+      Languages:
+      - "Reach new Ranks to win\r<br>HAMSTER KOMBAT PROMO"
+      - "\u041F\u043E\u043B\u0443\u0447\u0430\u0439\u0442\u0435 \u043D\u043E\u0432\u044B\u0435
+        \u0420\u0430\u043D\u0433\u0438, \u0447\u0442\u043E\u0431\u044B \u0432\u044B\u0438\u0433\u0440\u0430\u0442\u044C\n<br>HAMSTER
+        KOMBAT PROMO"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Metafarm/Reached
+      TermType: 0
+      Description: 
+      Languages:
+      - Reached
+      - "\u0414\u043E\u0441\u0442\u0438\u0433\u043D\u0443\u0442\u043E"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Metafarm/VipMetafarm
+      TermType: 0
+      Description: 
+      Languages:
+      - +20% from VIP STATUS included
+      - "+20% \u043E\u0442 VIP \u0421\u0442\u0430\u0442\u0443\u0441\u0430"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Metafarm/eachlaunch
+      TermType: 0
+      Description: 
+      Languages:
+      - each launch
+      - "\u0437\u0430 \u0440\u0430\u0437"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Dialogs/ResetProgressText
+      TermType: 0
+      Description: 
+      Languages:
+      - All your data, including game progress and purchases, will be permanently
+        reset. This action cannot be undone.
+      - "\u0412\u0441\u0435 \u0432\u0430\u0448\u0438 \u0434\u0430\u043D\u043D\u044B\u0435,
+        \u0432\u043A\u043B\u044E\u0447\u0430\u044F \u043F\u0440\u043E\u0433\u0440\u0435\u0441\u0441
+        \u0438\u0433\u0440\u044B \u0438 \u043F\u043E\u043A\u0443\u043F\u043A\u0438
+        \u0431\u0443\u0434\u0443\u0442 \u043D\u0430\u0432\u0441\u0435\u0433\u0434\u0430
+        \u0441\u0431\u0440\u043E\u0448\u0435\u043D\u044B. \u042D\u0442\u043E \u0434\u0435\u0439\u0441\u0442\u0432\u0438\u0435
+        \u043D\u0435\u043B\u044C\u0437\u044F \u0431\u0443\u0434\u0435\u0442 \u043E\u0442\u043C\u0435\u043D\u0438\u0442\u044C."
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Dialogs/ResetProgressTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Are you sure you want to completely reset your account?
+      - "\u0412\u044B \u0443\u0432\u0435\u0440\u0435\u043D\u044B, \u0447\u0442\u043E
+        \u0445\u043E\u0442\u0438\u0442\u0435 \u043F\u043E\u043B\u043D\u043E\u0441\u0442\u044C\u044E
+        \u0441\u0431\u0440\u043E\u0441\u0438\u0442\u044C \u0441\u0432\u043E\u0439
+        \u0430\u043A\u043A\u0430\u0443\u043D\u0442?"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/AbeFlameTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Abe Flame
+      - "\u042D\u0439\u0431 \u0424\u043B\u0435\u0439\u043C"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/AceFlightTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Ace Flight
+      - "\u0410\u0439\u0441 \u0424\u043B\u0430\u0439\u0442"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/AlanCodeTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Alan Code
+      - "\u0410\u043B\u0430\u043D \u041A\u043E\u0434"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/AmyClerkTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Amy Clerk
+      - "\u042D\u043C\u043C\u0438 \u041A\u043B\u0435\u0440\u043A"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/ArtBrushTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Art Brush
+      - "\u0410\u0440\u0442 \u0411\u0440\u0430\u0448"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/BenPuckTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Ben Puck
+      - "\u0411\u044D\u043D \u041F\u0430\u043A"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/BobHiveTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Bob Hive
+      - "\u0411\u043E\u0431 \u0425\u0430\u0439\u0432"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/BudHarvestTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Bud Harvest
+      - "\u0411\u0430\u0434 \u0425\u0430\u0440\u0432\u0435\u0441\u0442"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/BuzzStarTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Buzz Star
+      - "\u0411\u0430\u0437 \u0421\u0442\u0430\u0440"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/ChuckThrowTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Chuck Throw
+      - "\u0427\u0430\u043A \u0422\u0440\u043E\u0443"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/DanBaseTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Dan Base
+      - "\u0414\u044D\u043D \u0411\u044D\u0439\u0441"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/DanRankTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Dan Rank
+      - "\u0414\u044D\u043D \u0420\u0430\u043D\u043A"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/DanRockTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Dan Rock
+      - "\u0414\u044D\u043D \u0420\u043E\u043A"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/DanTripTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Dan Trip
+      - "\u0414\u044D\u043D \u0422\u0440\u0438\u043F"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/Epic
+      TermType: 0
+      Description: 
+      Languages:
+      - Epic
+      - "\u042D\u043F\u0438\u0447\u0435\u0441\u043A\u0430\u044F"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/EvaBowTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Eva Bow
+      - "\u0415\u0432\u0430 \u0411\u043E\u0443"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/GregSliceTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Greg Slice
+      - "\u0413\u0440\u0435\u0433 \u0421\u043B\u0430\u0439\u0441"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/GusCookTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Gus Cook
+      - "\u0413\u0430\u0441 \u041A\u0443\u043A"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/GusHelmTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Gus Helm
+      - "\u0413\u0430\u0441 \u0425\u044D\u043B\u044C\u043C"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/IvyBloomTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Ivy Bloom
+      - "\u0410\u0439\u0432\u0438 \u0411\u043B\u0443\u043C"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/JackLawmanTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Jack Lawman
+      - "\u0414\u0436\u0435\u043A \u041B\u043E\u0443\u043C\u044D\u043D"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/JayBeatTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Jay Beat
+      - "\u0414\u0436\u0435\u0439 \u0411\u0438\u0442"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/JimBadgeTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Jim Badge
+      - "\u0414\u0436\u0438\u043C \u0411\u044D\u0434\u0436"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/JimGearTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Jim Gear
+      - "\u0414\u0436\u0438\u043C \u0413\u0438\u0440"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/JimLiftTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Jim Lift
+      - "\u0414\u0436\u0438\u043C \u041B\u0438\u0444\u0442"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/JimmyBallTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Jimmy Ball
+      - "\u0414\u0436\u0438\u043C\u043C\u0438 \u0411\u043E\u043B"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/JoeMailTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Joe Mail
+      - "\u0414\u0436\u043E \u041C\u044D\u0439\u043B"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/JoeServerTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Joe Server
+      - "\u0414\u0436\u043E \u0421\u0435\u0440\u0432\u0435\u0440"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/LennyPourTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Lenny Pour
+      - "\u041B\u0435\u043D\u043D\u0438 \u041F\u0443\u0440"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/LeoKickTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Leo Kick
+      - "\u041B\u0435\u043E \u041A\u0438\u043A"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/LiaClipTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Lia Clip
+      - "\u041B\u0438\u044F \u041A\u043B\u0438\u043F"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/LouSaxTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Lou Sax
+      - "\u041B\u0443\u0438 \u0421\u0430\u043A\u0441"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/MadWingTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Mad Wing
+      - "\u041C\u044D\u0434 \u0412\u0438\u043D\u0433"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/MattDashTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Matt Dash
+      - "\u041C\u044D\u0442 \u0414\u0435\u0448"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/MaxCashTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Max Cash
+      - "\u041C\u0430\u043A\u0441 \u041A\u044D\u0448"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/MaxDigTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Max Dig
+      - "\u041C\u0430\u043A\u0441 \u0414\u0438\u0433"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/MegDairyTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Meg Dairy
+      - "\u041C\u044D\u0433 \u0414\u044D\u0440\u0438"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/MiaPopTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Mia Pop
+      - "\u041C\u0438\u0430 \u041F\u043E\u043F"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/MikePunchTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Mike Punch
+      - "\u041C\u0430\u0439\u043A \u041F\u0430\u043D\u0447"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/NatePathTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Nate Path
+      - "\u041D\u044D\u0439\u0442 \u041F\u0430\u0442"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/NedDriveTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Ned Drive
+      - "\u041D\u044D\u0434 \u0414\u0440\u0430\u0439\u0432"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/NedFolkTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Ned Folk
+      - "\u041D\u044D\u0434 \u0424\u043E\u043B\u043A"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/Rare
+      TermType: 0
+      Description: 
+      Languages:
+      - Rare
+      - "\u0420\u0435\u0434\u043A\u0430\u044F"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/RayServeTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Ray Serve
+      - "\u0420\u044D\u0439 \u0421\u0435\u0440\u0432"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/RoyLeadTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Roy Lead
+      - "\u0420\u043E\u0439 \u041B\u0438\u0434"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/SalFishTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Sal Fish
+      - "\u0421\u044D\u043B \u0424\u0438\u0448"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/SamDiveTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Sam Dive
+      - "\u0421\u044D\u043C \u0414\u0435\u0439\u0432"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/SamGuardTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Sam Guard
+      - "\u0421\u044D\u043C \u0413\u0430\u0440\u0434"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/SamLedgerTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Sam Ledger
+      - "\u0421\u044D\u043C \u041B\u044D\u0434\u0436\u0435\u0440"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/TimAxeTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Tim Axe
+      - "\u0422\u0438\u043C \u042D\u043A\u0441"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/TimSweepTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Tim Sweep
+      - "\u0422\u0438\u043C \u0421\u0432\u0438\u043F"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/TomSparkTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Tom Spark
+      - "\u0422\u043E\u043C \u0421\u043F\u0430\u0440\u043A"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/ValRouteTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Val Route
+      - "\u0412\u0430\u043B \u0420\u0443\u0442"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/AbeFlameDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - More cards from Bronze vaults
+      - "\u0411\u043E\u043B\u044C\u0448\u0435 \u043A\u0430\u0440\u0442 \u0438\u0437
+        \u0411\u0440\u043E\u043D\u0437\u043E\u0432\u044B\u0445 \u0441\u0435\u0439\u0444\u043E\u0432"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/AceFlightDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - More NODES from Bronze vaults
+      - "\u0411\u043E\u043B\u044C\u0448\u0435 NODES \u0438\u0437 \u0411\u0440\u043E\u043D\u0437\u043E\u0432\u044B\u0445
+        \u0441\u0435\u0439\u0444\u043E\u0432"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/AlanCodeDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - Automates CPU
+      - "\u0410\u0432\u0442\u043E\u043C\u0430\u0442\u0438\u0437\u0438\u0440\u0443\u0435\u0442
+        CPU"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/AmyClerkDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - Automates CPU
+      - "\u0410\u0432\u0442\u043E\u043C\u0430\u0442\u0438\u0437\u0438\u0440\u0443\u0435\u0442
+        CPU"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/ArtBrushDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - Automates ASIC
+      - "\u0410\u0432\u0442\u043E\u043C\u0430\u0442\u0438\u0437\u0438\u0440\u0443\u0435\u0442
+        ASIC"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/BenPuckDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - Automates POOL
+      - "\u0410\u0432\u0442\u043E\u043C\u0430\u0442\u0438\u0437\u0438\u0440\u0443\u0435\u0442
+        POOL"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/BobHiveDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - More cards from Silver vaults
+      - "\u0411\u043E\u043B\u044C\u0448\u0435 \u043A\u0430\u0440\u0442 \u0438\u0437
+        \u0421\u0435\u0440\u0435\u0431\u0440\u044F\u043D\u044B\u0445 \u0441\u0435\u0439\u0444\u043E\u0432"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/BudHarvestDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - Automates CONTRACTS
+      - "\u0410\u0432\u0442\u043E\u043C\u0430\u0442\u0438\u0437\u0438\u0440\u0443\u0435\u0442
+        CONTRACTS"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/BuzzStarDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - Boosts generators yield
+      - "\u041F\u043E\u0432\u044B\u0448\u0430\u0435\u0442 \u043C\u043E\u0449\u043D\u043E\u0441\u0442\u044C
+        \u0433\u0435\u043D\u0435\u0440\u0430\u0442\u043E\u0440\u043E\u0432"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/ChuckThrowDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - Boosts generators yield
+      - "\u041F\u043E\u0432\u044B\u0448\u0430\u0435\u0442 \u043C\u043E\u0449\u043D\u043E\u0441\u0442\u044C
+        \u0433\u0435\u043D\u0435\u0440\u0430\u0442\u043E\u0440\u043E\u0432"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/DanBaseDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - Automates ASIC
+      - "\u0410\u0432\u0442\u043E\u043C\u0430\u0442\u0438\u0437\u0438\u0440\u0443\u0435\u0442
+        ASIC"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/DanRankDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - Automates STRATEGIES
+      - "\u0410\u0432\u0442\u043E\u043C\u0430\u0442\u0438\u0437\u0438\u0440\u0443\u0435\u0442
+        STRATEGIES"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/DanRockDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - Automates EXCHANGE
+      - "\u0410\u0432\u0442\u043E\u043C\u0430\u0442\u0438\u0437\u0438\u0440\u0443\u0435\u0442
+        EXCHANGE"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/DanTripDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - Automates BOTS
+      - "\u0410\u0432\u0442\u043E\u043C\u0430\u0442\u0438\u0437\u0438\u0440\u0443\u0435\u0442
+        BOTS"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/EvaBowDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - Automates CONTRACTS
+      - "\u0410\u0432\u0442\u043E\u043C\u0430\u0442\u0438\u0437\u0438\u0440\u0443\u0435\u0442
+        CONTRACTS"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/GregSliceDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - Automates POOL
+      - "\u0410\u0432\u0442\u043E\u043C\u0430\u0442\u0438\u0437\u0438\u0440\u0443\u0435\u0442
+        POOL"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/GusCookDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - Automates CLOUD
+      - "\u0410\u0432\u0442\u043E\u043C\u0430\u0442\u0438\u0437\u0438\u0440\u0443\u0435\u0442
+        CLOUD"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/GusHelmDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - Automates EXCHANGE
+      - "\u0410\u0432\u0442\u043E\u043C\u0430\u0442\u0438\u0437\u0438\u0440\u0443\u0435\u0442
+        EXCHANGE"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/IvyBloomDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - Automates RIGS
+      - "\u0410\u0432\u0442\u043E\u043C\u0430\u0442\u0438\u0437\u0438\u0440\u0443\u0435\u0442
+        RIGS"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/JackLawmanDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - Automates STRATEGIES
+      - "\u0410\u0432\u0442\u043E\u043C\u0430\u0442\u0438\u0437\u0438\u0440\u0443\u0435\u0442
+        STRATEGIES"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/JayBeatDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - Automates POOL
+      - "\u0410\u0432\u0442\u043E\u043C\u0430\u0442\u0438\u0437\u0438\u0440\u0443\u0435\u0442
+        POOL"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/JimBadgeDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - Chance for generators' extra yield
+      - "\u0428\u0430\u043D\u0441 \u043F\u0440\u043E\u0438\u0437\u0432\u0435\u0441\u0442\u0438
+        \u0434\u043E\u043F.\u0440\u0435\u0441\u0443\u0440\u0441\u044B"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/JimGearDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - Chance for generators' extra yield
+      - "\u0428\u0430\u043D\u0441 \u043F\u0440\u043E\u0438\u0437\u0432\u0435\u0441\u0442\u0438
+        \u0434\u043E\u043F.\u0440\u0435\u0441\u0443\u0440\u0441\u044B"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/JimLiftDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - Automates RIGS
+      - "\u0410\u0432\u0442\u043E\u043C\u0430\u0442\u0438\u0437\u0438\u0440\u0443\u0435\u0442
+        RIGS"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/JimmyBallDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - CPU yield bonus boost
+      - "\u0411\u043E\u043B\u044C\u0448\u0435 \u043C\u043E\u0449\u043D\u043E\u0441\u0442\u0438
+        \u0434\u043B\u044F CPU"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/JoeMailDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - Bonus of extra yield volume
+      - "\u0411\u043E\u043D\u0443\u0441 \u043A \u043A\u043E\u043B\u0438\u0447\u0435\u0441\u0442\u0432\u0443
+        \u0434\u043E\u043F.\u0440\u0435\u0441\u0443\u0440\u0441\u043E\u0432"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/JoeServerDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - 'Automates CPU '
+      - "\u0410\u0432\u0442\u043E\u043C\u0430\u0442\u0438\u0437\u0438\u0440\u0443\u0435\u0442
+        CPU"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/LennyPourDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - Bonus of extra yield volume
+      - "\u0411\u043E\u043D\u0443\u0441 \u043A \u043A\u043E\u043B\u0438\u0447\u0435\u0441\u0442\u0432\u0443
+        \u0434\u043E\u043F.\u0440\u0435\u0441\u0443\u0440\u0441\u043E\u0432"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/LeoKickDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - Discount on DOGE generators
+      - "\u0421\u043A\u0438\u0434\u043A\u0430 \u043D\u0430 \u0433\u0435\u043D\u0435\u0440\u0430\u0442\u043E\u0440\u044B
+        DOGE"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/LiaClipDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - Automates CLOUD
+      - "\u0410\u0432\u0442\u043E\u043C\u0430\u0442\u0438\u0437\u0438\u0440\u0443\u0435\u0442
+        CLOUD"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/LouSaxDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - CPU yield bonus boost
+      - "\u0411\u043E\u043B\u044C\u0448\u0435 \u043C\u043E\u0449\u043D\u043E\u0441\u0442\u0438
+        \u0434\u043B\u044F CPU"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/MadWingDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - 'Automates BOTS '
+      - "\u0410\u0432\u0442\u043E\u043C\u0430\u0442\u0438\u0437\u0438\u0440\u0443\u0435\u0442
+        BOTS"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/MattDashDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - Discount on LTC generators
+      - "\u0421\u043A\u0438\u0434\u043A\u0430 \u043D\u0430 \u0433\u0435\u043D\u0435\u0440\u0430\u0442\u043E\u0440\u044B
+        LTC"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/MaxCashDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - Boosts generators yield
+      - "\u041F\u043E\u0432\u044B\u0448\u0430\u0435\u0442 \u043C\u043E\u0449\u043D\u043E\u0441\u0442\u044C
+        \u0433\u0435\u043D\u0435\u0440\u0430\u0442\u043E\u0440\u043E\u0432"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/MaxDigDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - More NODES from Iron vaults
+      - "\u0411\u043E\u043B\u044C\u0448\u0435 NODES \u0438\u0437 \u0416\u0435\u043B\u0435\u0437\u043D\u044B\u0445
+        \u0441\u0435\u0439\u0444\u043E\u0432"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/MegDairyDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - 'Automates EXCHANGE '
+      - "\u0410\u0432\u0442\u043E\u043C\u0430\u0442\u0438\u0437\u0438\u0440\u0443\u0435\u0442
+        EXCHANGE"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/MiaPopDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - More cards from Iron vaults
+      - "\u0411\u043E\u043B\u044C\u0448\u0435 \u043A\u0430\u0440\u0442 \u0438\u0437
+        \u0416\u0435\u043B\u0435\u0437\u043D\u044B\u0445 \u0441\u0435\u0439\u0444\u043E\u0432"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/MikePunchDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - 'Automates FARM '
+      - "\u0410\u0432\u0442\u043E\u043C\u0430\u0442\u0438\u0437\u0438\u0440\u0443\u0435\u0442
+        FARM"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/NatePathDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - CPU yield bonus boost
+      - "\u0411\u043E\u043B\u044C\u0448\u0435 \u043C\u043E\u0449\u043D\u043E\u0441\u0442\u0438
+        \u0434\u043B\u044F CPU"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/NedDriveDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - 'Automates CLOUD '
+      - "\u0410\u0432\u0442\u043E\u043C\u0430\u0442\u0438\u0437\u0438\u0440\u0443\u0435\u0442
+        CLOUD"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/NedFolkDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - Chance for generators' extra yield
+      - "\u0428\u0430\u043D\u0441 \u043F\u0440\u043E\u0438\u0437\u0432\u0435\u0441\u0442\u0438
+        \u0434\u043E\u043F.\u0440\u0435\u0441\u0443\u0440\u0441\u044B"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/RayServeDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - Automates FARM generator
+      - "\u0410\u0432\u0442\u043E\u043C\u0430\u0442\u0438\u0437\u0438\u0440\u0443\u0435\u0442
+        FARM"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/RoyLeadDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - 'Automates CONTRACTS '
+      - "\u0410\u0432\u0442\u043E\u043C\u0430\u0442\u0438\u0437\u0438\u0440\u0443\u0435\u0442
+        CONTRACTS"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/SalFishDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - Automates ASIC generator
+      - "\u0410\u0432\u0442\u043E\u043C\u0430\u0442\u0438\u0437\u0438\u0440\u0443\u0435\u0442
+        ASIC"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/SamDiveDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - Bonus of extra yield volume
+      - "\u0411\u043E\u043D\u0443\u0441 \u043A \u043A\u043E\u043B\u0438\u0447\u0435\u0441\u0442\u0432\u0443
+        \u0434\u043E\u043F.\u0440\u0435\u0441\u0443\u0440\u0441\u043E\u0432"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/SamGuardDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - 'Automates RIGS '
+      - "\u0410\u0432\u0442\u043E\u043C\u0430\u0442\u0438\u0437\u0438\u0440\u0443\u0435\u0442
+        RIGS"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/SamLedgerDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - 'Automates BOTS '
+      - "\u0410\u0432\u0442\u043E\u043C\u0430\u0442\u0438\u0437\u0438\u0440\u0443\u0435\u0442
+        BOTS"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/TimAxeDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - More NODES from Silver vaults
+      - "\u0411\u043E\u043B\u044C\u0448\u0435 NODES \u0438\u0437 \u0421\u0435\u0440\u0435\u0431\u0440\u044F\u043D\u044B\u0445
+        \u0441\u0435\u0439\u0444\u043E\u0432"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/TimSweepDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - Discount on BTC generators
+      - "\u0421\u043A\u0438\u0434\u043A\u0430 \u043D\u0430 \u0433\u0435\u043D\u0435\u0440\u0430\u0442\u043E\u0440\u044B
+        BTC"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/TomSparkDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - 'Automates STRATEGIES '
+      - "\u0410\u0432\u0442\u043E\u043C\u0430\u0442\u0438\u0437\u0438\u0440\u0443\u0435\u0442 
+        STRATEGIES"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Cards/ValRouteDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - 'Automates FARM '
+      - "\u0410\u0432\u0442\u043E\u043C\u0430\u0442\u0438\u0437\u0438\u0440\u0443\u0435\u0442
+        FARM"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Currencies/BtcAsicMinerTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - ASIC
+      - ASIC
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Currencies/BtcCloudMiningTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - CLOUD
+      - CLOUD
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Currencies/BtcCpuTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - CPU
+      - CPU
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Currencies/BtcCryptoExchangeTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - EXCHANGE
+      - EXCHANGE
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Currencies/BtcFuturesContractsTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - CONTRACTS
+      - CONTRACTS
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Currencies/BtcMiningFarmTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - FARM
+      - FARM
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Currencies/BtcMiningPoolTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - POOL
+      - POOL
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Currencies/BtcMiningRigTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - RIGS
+      - RIGS
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Currencies/BtcTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - BTC
+      - BTC
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Currencies/BtcTradingBotsTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - BOTS
+      - BOTS
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Currencies/BtcTradingStrategiesTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - STRATEGIES
+      - STRATEGIES
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Currencies/DogeAsicMinerTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - ASIC
+      - ASIC
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Currencies/DogeCloudMiningTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - CLOUD
+      - CLOUD
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Currencies/DogeCpuTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - CPU
+      - CPU
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Currencies/DogeCryptoExchangeTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - EXCHANGE
+      - EXCHANGE
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Currencies/DogeFuturesContractsTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - CONTRACTS
+      - CONTRACTS
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Currencies/DogeMiningFarmTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - FARM
+      - FARM
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Currencies/DogeMiningPoolTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - POOL
+      - POOL
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Currencies/DogeMiningRigTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - RIGS
+      - RIGS
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Currencies/DogeTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - DOGE
+      - DOGE
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Currencies/DogeTradingBotsTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - BOTS
+      - BOTS
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Currencies/DogeTradingStrategiesTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - STRATEGIES
+      - STRATEGIES
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Currencies/LtcAsicMinerTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - ASIC
+      - ASIC
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Currencies/LtcCloudMiningTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - CLOUD
+      - CLOUD
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Currencies/LtcCpuTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - CPU
+      - CPU
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Currencies/LtcCryptoExchangeTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - EXCHANGE
+      - EXCHANGE
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Currencies/LtcFuturesContractsTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - CONTRACTS
+      - CONTRACTS
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Currencies/LtcMiningFarmTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - FARM
+      - FARM
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Currencies/LtcMiningPoolTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - POOL
+      - POOL
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Currencies/LtcMiningRigTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - RIGS
+      - RIGS
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Currencies/LtcTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - LTC
+      - LTC
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Currencies/LtcTradingBotsTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - BOTS
+      - BOTS
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Currencies/LtcTradingStrategiesTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - STRATEGIES
+      - STRATEGIES
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Fonts/MainFontBold
+      TermType: 9
+      Description: 
+      Languages:
+      - '[i2s_Android]Roboto-Bold SDF[i2s_IOS]ARIAL SDF'
+      - '[i2s_Android]Roboto-Bold SDF[i2s_IOS]ARIAL SDF'
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Fonts/MainFontRegular
+      TermType: 9
+      Description: 
+      Languages:
+      - Roboto-Regular SDF[i2s_Android]Roboto-Regular SDF[i2s_IOS]ARIAL SDF
+      - '[i2s_Android]Roboto-Regular SDF[i2s_IOS]ARIAL SDF'
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Generators/BitcoinAsicTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - ASIC
+      - ASIC
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Generators/BitcoinCloudMiningTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - CLOUD
+      - CLOUD
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Generators/BitcoinCpuTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - CPU
+      - CPU
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Generators/BitcoinCryptoExchangeTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - EXCHANGE
+      - EXCHANGE
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Generators/BitcoinFuturesContractsTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - CONTRACTS
+      - CONTRACTS
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Generators/BitcoinMiningFarmTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - FARM
+      - FARM
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Generators/BitcoinMiningPoolTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - POOL
+      - POOL
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Generators/BitcoinMiningRigTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - RIGS
+      - RIGS
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Generators/BitcoinTrading BotsTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - BOTS
+      - BOTS
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Generators/BitcoinTradingStrategiesTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - STRATEGIES
+      - STRATEGIES
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Generators/DogeAsicTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - ASIC
+      - ASIC
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Generators/DogeCloudMiningTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - CLOUD
+      - CLOUD
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Generators/DogeCpuTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - CPU
+      - CPU
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Generators/DogeCryptoExchangeTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - EXCHANGE
+      - EXCHANGE
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Generators/DogeFuturesContractsTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - CONTRACTS
+      - CONTRACTS
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Generators/DogeMiningFarmTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - FARM
+      - FARM
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Generators/DogeMiningPoolTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - POOL
+      - POOL
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Generators/DogeMiningRigTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - RIGS
+      - RIGS
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Generators/DogeTrading BotsTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - BOTS
+      - BOTS
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Generators/DogeTradingStrategiesTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - STRATEGIES
+      - STRATEGIES
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Generators/LitecoinAsicTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - ASIC
+      - ASIC
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Generators/LitecoinCloudMiningTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - CLOUD
+      - CLOUD
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Generators/LitecoinCpuTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - CPU
+      - CPU
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Generators/LitecoinCryptoExchangeTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - EXCHANGE
+      - EXCHANGE
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Generators/LitecoinFuturesContractsTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - CONTRACTS
+      - CONTRACTS
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Generators/LitecoinMiningFarmTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - FARM
+      - FARM
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Generators/LitecoinMiningPoolTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - POOL
+      - POOL
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Generators/LitecoinMiningRigTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - RIGS
+      - RIGS
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Generators/LitecoinTrading BotsTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - BOTS
+      - BOTS
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Generators/LitecoinTradingStrategiesTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - STRATEGIES
+      - STRATEGIES
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/AccumulatedTime
+      TermType: 0
+      Description: 
+      Languages:
+      - Accumulated time
+      - "\u041D\u0430\u043A\u043E\u043F\u043B\u0435\u043D\u043D\u043E\u0435 \u0432\u0440\u0435\u043C\u044F"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/AccumulatedTimeSoon
+      TermType: 0
+      Description: 
+      Languages:
+      - Accumulated time will be shown here
+      - "\u041D\u0430\u043A\u043E\u043F\u043B\u0435\u043D\u043D\u043E\u0435 \u0432\u0440\u0435\u043C\u044F
+        \u0431\u0443\u0434\u0435\u0442 \u043F\u043E\u043A\u0430\u0437\u0430\u043D\u043E
+        \u0437\u0434\u0435\u0441\u044C"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/Active
+      TermType: 0
+      Description: 
+      Languages:
+      - Active
+      - "\u0410\u043A\u0442\u0438\u0432\u043D\u043E"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/AdsNotReady
+      TermType: 0
+      Description: 
+      Languages:
+      - Ad Not Ready
+      - "\u0420\u0435\u043A\u043B\u0430\u043C\u0430 \u043D\u0435 \u0433\u043E\u0442\u043E\u0432\u0430"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/AllTheProductionSpeedsUp
+      TermType: 0
+      Description: 
+      Languages:
+      - All the production speeds up {0}x2{1}
+      - "\u0412\u0441\u0435 \u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u0430
+        \u0443\u0441\u043A\u043E\u0440\u0435\u043D\u044B \u043D\u0430 {0}x2{1}"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/AtLast
+      TermType: 0
+      Description: 
+      Languages:
+      - At least
+      - "\u041A\u0430\u043A \u043C\u0438\u043D\u0438\u043C\u0443\u043C"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/Bonuses
+      TermType: 0
+      Description: 
+      Languages:
+      - Bonuses
+      - "\u0411\u043E\u043D\u0443\u0441\u044B"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/Boost
+      TermType: 0
+      Description: 
+      Languages:
+      - Boost
+      - "\u0411\u0443\u0441\u0442"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/BoostDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - 'All the production speeds up {0} for {1} each activation '
+      - "\u0412\u0441\u0435 \u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432\u043E
+        \u0443\u0441\u043A\u043E\u0440\u044F\u0435\u0442\u0441\u044F \u043D\u0430
+        {0} \u0437\u0430 {1} \u043A\u0430\u0436\u0434\u043E\u0435 \u0443\u043B\u0443\u0447\u0448\u0435\u043D\u0438\u0435"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/Buy
+      TermType: 0
+      Description: 
+      Languages:
+      - Buy
+      - "\u041A\u0443\u043F\u0438\u0442\u044C"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/CardLvl
+      TermType: 0
+      Description: 
+      Languages:
+      - lvl
+      - "\u0423\u0440\u043E\u0432\u0435\u043D\u044C"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/Cards
+      TermType: 0
+      Description: 
+      Languages:
+      - Cards
+      - "\u041A\u0430\u0440\u0442\u043E\u0447\u043A\u0438"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/ClaimReward
+      TermType: 0
+      Description: 
+      Languages:
+      - Claim Reward
+      - "\u0417\u0430\u0431\u0440\u0430\u0442\u044C \u043D\u0430\u0433\u0440\u0430\u0434\u0443"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/Collect
+      TermType: 0
+      Description: 
+      Languages:
+      - Collect
+      - "\u0421\u043E\u0431\u0440\u0430\u0442\u044C"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/CollectAllNodes
+      TermType: 0
+      Description: 
+      Languages:
+      - 'Collect All Nodes:'
+      - "\u0421\u043E\u0431\u0440\u0430\u0442\u044C \u0432\u0441\u0435 Nodes:"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/CollectMoreCards
+      TermType: 0
+      Description: 
+      Languages:
+      - Collect More Cards
+      - "\u0421\u043E\u0431\u0435\u0440\u0438\u0442\u0435 \u0431\u043E\u043B\u044C\u0448\u0435
+        \u043A\u0430\u0440\u0442\u043E\u0447\u0435\u043A"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/Cost
+      TermType: 0
+      Description: 
+      Languages:
+      - Cost
+      - "\u0421\u0442\u043E\u0438\u043C\u043E\u0441\u0442\u044C"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/CurrentRank
+      TermType: 0
+      Description: 
+      Languages:
+      - Current Rank
+      - "\u0422\u0435\u043A\u0443\u0449\u0438\u0439 \u0420\u0430\u043D\u0433"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/DayShort
+      TermType: 0
+      Description: 
+      Languages:
+      - d
+      - "\u0434"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/Effects
+      TermType: 0
+      Description: 
+      Languages:
+      - Effects
+      - "\u042D\u0444\u0444\u0435\u043A\u0442\u044B"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/EnergyTrading
+      TermType: 0
+      Description: 
+      Languages:
+      - Energy trading
+      - "\u0423\u0441\u043A\u043E\u0440\u0435\u043D\u0438\u0435 \u044D\u043D\u0435\u0440\u0433\u0438\u0438"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/Generator
+      TermType: 0
+      Description: 
+      Languages:
+      - Generator
+      - "\u0413\u0435\u043D\u0435\u0440\u0430\u0442\u043E\u0440"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/HourShort
+      TermType: 0
+      Description: 
+      Languages:
+      - h
+      - "\u0447"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/Hours
+      TermType: 0
+      Description: 
+      Languages:
+      - hours
+      - "\u0447\u0430\u0441\u0430"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/Industry
+      TermType: 0
+      Description: 
+      Languages:
+      - Industry
+      - "\u0418\u043D\u0434\u0443\u0441\u0442\u0440\u0438\u044F"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/JoinUs
+      TermType: 0
+      Description: 
+      Languages:
+      - 'Join us on:'
+      - "\u041F\u0440\u0438\u0441\u043E\u0435\u0434\u0438\u043D\u044F\u0439\u0442\u0435\u0441\u044C:"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/Level
+      TermType: 0
+      Description: 
+      Languages:
+      - Level
+      - "\u0423\u0440\u043E\u0432\u0435\u043D\u044C"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/Loading
+      TermType: 0
+      Description: 
+      Languages:
+      - Loading...
+      - "\u0417\u0430\u0433\u0440\u0443\u0437\u043A\u0430..."
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/Locked
+      TermType: 0
+      Description: 
+      Languages:
+      - Locked
+      - "\u041D\u0435\u0434\u043E\u0441\u0442\u0443\u043F\u043D\u043E"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/LockedByRank
+      TermType: 0
+      Description: 
+      Languages:
+      - Rank {0} needed
+      - "\u041D\u0435\u043E\u0431\u0445\u043E\u0434\u0438\u043C {0} \u0440\u0430\u043D\u0433"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/MaxRank
+      TermType: 0
+      Description: 
+      Languages:
+      - Maximum Rank 100 reached!
+      - "\u041F\u043E\u043B\u0443\u0447\u0435\u043D \u043C\u0430\u043A\u0441\u0438\u043C\u0430\u043B\u044C\u043D\u044B\u0439
+        100 \u0440\u0430\u043D\u0433"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/MaxReached
+      TermType: 0
+      Description: 
+      Languages:
+      - Maximum reached
+      - "\u041C\u0430\u043A\u0441\u0438\u043C\u0443\u043C \u0434\u043E\u0441\u0442\u0438\u0433\u043D\u0443\u0442"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/Maximum
+      TermType: 0
+      Description: 
+      Languages:
+      - Maximum
+      - "\u043C\u0430\u043A\u0441\u0438\u043C\u0430\u043B\u044C\u043D\u044B\u0439"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/Metafarm
+      TermType: 0
+      Description: 
+      Languages:
+      - Metafarm
+      - "\u041C\u0435\u0442\u0430\u0444\u0435\u0440\u043C\u0430"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/MiningDone
+      TermType: 0
+      Description: 
+      Languages:
+      - MINING DONE
+      - "\u0413\u043E\u0442\u043E\u0432\u043E"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/MinuteShort
+      TermType: 0
+      Description: 
+      Languages:
+      - m
+      - "\u043C"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/MissionsDone
+      TermType: 0
+      Description: 
+      Languages:
+      - 'Missions done:'
+      - "\u041C\u0438\u0441\u0441\u0438\u0439 \u0432\u044B\u043F\u043E\u043B\u043D\u0435\u043D\u043E:"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/Music
+      TermType: 0
+      Description: 
+      Languages:
+      - Music
+      - "\u041C\u0443\u0437\u044B\u043A\u0430"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/NoInternetDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - Game need internet connection to start
+      - "\u041D\u0435\u043E\u0431\u0445\u043E\u0434\u0438\u043C\u043E \u043F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435
+        \u043A \u0438\u043D\u0442\u0435\u0440\u043D\u0435\u0442\u0443"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/NoInternetTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Connection
+      - "\u041F\u043E\u0434\u043A\u043B\u044E\u0447\u0435\u043D\u0438\u0435"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/Nodes
+      TermType: 0
+      Description: 
+      Languages:
+      - Nodes
+      - Nodes
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/Open
+      TermType: 0
+      Description: 
+      Languages:
+      - Open
+      - "\u041E\u0442\u043A\u0440\u044B\u0442\u044C"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/PacksTabTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Packs
+      - "\u041D\u0430\u0431\u043E\u0440\u044B"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/PerWeek
+      TermType: 0
+      Description: 
+      Languages:
+      - per week
+      - "\u0432 \u043D\u0435\u0434\u0435\u043B\u044E"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/PossibleRewards
+      TermType: 0
+      Description: 
+      Languages:
+      - 'Possible rewards:'
+      - "\u0412\u043E\u0437\u043C\u043E\u0436\u043D\u044B\u0435 \u043D\u0430\u0433\u0440\u0430\u0434\u044B:"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/Produces
+      TermType: 0
+      Description: 
+      Languages:
+      - Produces
+      - "\u041F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0438\u0442"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/PromoCodes
+      TermType: 0
+      Description: 
+      Languages:
+      - Promo Codes
+      - "\u041F\u0440\u043E\u043C\u043E\u043A\u043E\u0434\u044B"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/Rank
+      TermType: 0
+      Description: 
+      Languages:
+      - Rank
+      - "\u0420\u0430\u043D\u0433"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/RankReached
+      TermType: 0
+      Description: 
+      Languages:
+      - Rank {0} reached
+      - "\u0420\u0430\u043D\u0433 {0} \u043F\u043E\u043B\u0443\u0447\u0435\u043D"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/RankUp
+      TermType: 0
+      Description: 
+      Languages:
+      - Rank Up
+      - "\u041D\u043E\u0432\u044B\u0439 \u0440\u0430\u043D\u0433"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/RankUpForNewMissions
+      TermType: 0
+      Description: 
+      Languages:
+      - RANK UP your CEO to obtain new missions
+      - "\u041F\u043E\u0432\u044B\u0441\u044C\u0442\u0435  \u0441\u0432\u043E\u0435\u0433\u043E
+        CEO, \u0447\u0442\u043E\u0431\u044B \u043F\u043E\u043B\u0443\u0447\u0438\u0442\u044C
+        \u043D\u043E\u0432\u044B\u0435 \u043C\u0438\u0441\u0441\u0438\u0438"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/Rarity
+      TermType: 0
+      Description: 
+      Languages:
+      - Rarity
+      - "\u0420\u0435\u0434\u043A\u043E\u0441\u0442\u044C"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/ReachRank
+      TermType: 0
+      Description: 
+      Languages:
+      - Reach Rank
+      - "\u041F\u043E\u043B\u0443\u0447\u0438\u0442\u044C \u0440\u0430\u043D\u0433"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/Reached
+      TermType: 0
+      Description: 
+      Languages:
+      - Reached
+      - "\u041F\u043E\u043B\u0443\u0447\u0435\u043D"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/ResetProgress
+      TermType: 0
+      Description: 
+      Languages:
+      - Reset progress
+      - "\u0421\u0431\u0440\u043E\u0441\u0438\u0442\u044C \u043F\u0440\u043E\u0433\u0440\u0435\u0441\u0441"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/Save
+      TermType: 0
+      Description: 
+      Languages:
+      - Save
+      - "\u041E\u0431\u043C\u0435\u043D"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/SecondShort
+      TermType: 0
+      Description: 
+      Languages:
+      - sec
+      - "\u0441\u0435\u043A"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/SecondShortWoDot
+      TermType: 0
+      Description: 
+      Languages:
+      - s
+      - "\u0441"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/SecondsShort
+      TermType: 0
+      Description: 
+      Languages:
+      - s.
+      - "\u0441."
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/SelecLanguage
+      TermType: 0
+      Description: 
+      Languages:
+      - Select language
+      - "\u0412\u044B\u0431\u0435\u0440\u0438\u0442\u0435 \u044F\u0437\u044B\u043A"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/Shards
+      TermType: 0
+      Description: 
+      Languages:
+      - ShardsShards
+      - "\u041E\u0441\u043A\u043E\u043B\u043A\u0438"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/Shop
+      TermType: 0
+      Description: 
+      Languages:
+      - Shop
+      - "\u041C\u0430\u0433\u0430\u0437\u0438\u043D"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/Sound
+      TermType: 0
+      Description: 
+      Languages:
+      - Sound
+      - "\u0417\u0432\u0443\u043A"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/Special
+      TermType: 0
+      Description: 
+      Languages:
+      - Special
+      - "\u0421\u043F\u0435\u0446\u0438\u0430\u043B\u044C\u043D\u044B\u0439"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/Success
+      TermType: 0
+      Description: 
+      Languages:
+      - Success
+      - "\u0423\u0441\u043F\u0435\u0448\u043D\u043E"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/Total
+      TermType: 0
+      Description: 
+      Languages:
+      - 'TOTAL:'
+      - "\u0412\u0441\u0435\u0433\u043E:"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/TotalCards
+      TermType: 0
+      Description: 
+      Languages:
+      - 'Total:'
+      - "\u0412\u0441\u0435\u0433\u043E:"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/UnlimitedTime
+      TermType: 0
+      Description: 
+      Languages:
+      - Unlimited time
+      - "\u0411\u0435\u0437\u043B\u0438\u043C\u0438\u0442\u043D\u043E\u0435 \u0432\u0440\u0435\u043C\u044F"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/Unlock
+      TermType: 0
+      Description: 
+      Languages:
+      - Unlock
+      - "\u0420\u0430\u0437\u0431\u043B\u043E\u043A\u0438\u0440\u043E\u0432\u0430\u0442\u044C"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/Unlock ASIC Miner
+      TermType: 0
+      Description: 
+      Languages:
+      - Unlock ASIC
+      - "\u0420\u0430\u0437\u0431\u043B\u043E\u043A\u0438\u0440\u043E\u0432\u0430\u0442\u044C
+        ASIC"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/Unlock BOTS Miner
+      TermType: 0
+      Description: 
+      Languages:
+      - Unlock BOTS
+      - "\u0420\u0430\u0437\u0431\u043B\u043E\u043A\u0438\u0440\u043E\u0432\u0430\u0442\u044C
+        BOTS"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/Unlock CLOUD Miner
+      TermType: 0
+      Description: 
+      Languages:
+      - Unlock CLOUD
+      - "\u0420\u0430\u0437\u0431\u043B\u043E\u043A\u0438\u0440\u043E\u0432\u0430\u0442\u044C
+        CLOUD"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/Unlock CONTRACTS Miner
+      TermType: 0
+      Description: 
+      Languages:
+      - Unlock CONTRACTS
+      - "\u0420\u0430\u0437\u0431\u043B\u043E\u043A\u0438\u0440\u043E\u0432\u0430\u0442\u044C
+        CONTRACTS"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/Unlock CPU Miner
+      TermType: 0
+      Description: 
+      Languages:
+      - Unlock CPU
+      - "\u0420\u0430\u0437\u0431\u043B\u043E\u043A\u0438\u0440\u043E\u0432\u0430\u0442\u044C
+        CPU"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/Unlock EXCHANGE Miner
+      TermType: 0
+      Description: 
+      Languages:
+      - Unlock EXCHANGE
+      - "\u0420\u0430\u0437\u0431\u043B\u043E\u043A\u0438\u0440\u043E\u0432\u0430\u0442\u044C
+        EXCHANGE"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/Unlock FARM Miner
+      TermType: 0
+      Description: 
+      Languages:
+      - Unlock FARM
+      - "\u0420\u0430\u0437\u0431\u043B\u043E\u043A\u0438\u0440\u043E\u0432\u0430\u0442\u044C
+        FARM"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/Unlock POOL Miner
+      TermType: 0
+      Description: 
+      Languages:
+      - Unlock POOL
+      - "\u0420\u0430\u0437\u0431\u043B\u043E\u043A\u0438\u0440\u043E\u0432\u0430\u0442\u044C
+        POOL"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/Unlock RIGS Miner
+      TermType: 0
+      Description: 
+      Languages:
+      - Unlock RIGS
+      - "\u0420\u0430\u0437\u0431\u043B\u043E\u043A\u0438\u0440\u043E\u0432\u0430\u0442\u044C
+        RIGS"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/Unlock STRATEGIC Miner
+      TermType: 0
+      Description: 
+      Languages:
+      - Unlock STRATEGIES
+      - "\u0420\u0430\u0437\u0431\u043B\u043E\u043A\u0438\u0440\u043E\u0432\u0430\u0442\u044C
+        STRATEGIES"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/Upgrade
+      TermType: 0
+      Description: 
+      Languages:
+      - Upgrade
+      - "\u0423\u043B\u0443\u0447\u0448\u0438\u0442\u044C"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/VaultShop
+      TermType: 0
+      Description: 
+      Languages:
+      - VAULTS
+      - "\u041C\u0430\u0433\u0430\u0437\u0438\u043D"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/VaultsTabTitle
+      TermType: 0
+      Description: 
+      Languages:
+      - Vaults
+      - "\u0421\u0435\u0439\u0444\u044B"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/VipStatus
+      TermType: 0
+      Description: 
+      Languages:
+      - VIP Status
+      - "VIP \u0421\u0442\u0430\u0442\u0443\u0441"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/YouRewards
+      TermType: 0
+      Description: 
+      Languages:
+      - 'Your rewards are:'
+      - "\u0412\u044B \u043F\u043E\u043B\u0443\u0447\u0438\u043B\u0438:"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/boostDescription
+      TermType: 0
+      Description: 
+      Languages:
+      - All the production speeds {0}x2{1} up for {2} hours{3} each activation
+      - "\u0421\u043A\u043E\u0440\u043E\u0441\u0442\u044C \u0432\u0441\u0435\u0445
+        \u043F\u0440\u043E\u0438\u0437\u0432\u043E\u0434\u0441\u0442\u0432 {0}x2{1}
+        \u0443\u0432\u0435\u043B\u0438\u0447\u0435\u043D\u0430 \u043D\u0430 {2} \u0447\u0430\u0441\u0430{3}
+        \u043E\u0441\u0442\u0430\u043B\u043E\u0441\u044C \u0430\u043A\u0442\u0438\u0432\u0430\u0446\u0438\u0439"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/hoursShort
+      TermType: 0
+      Description: 
+      Languages:
+      - h
+      - "\u0447"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Labels/minutesShort
+      TermType: 0
+      Description: 
+      Languages:
+      - m
+      - "\u043C"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Missions/Collect
+      TermType: 0
+      Description: 
+      Languages:
+      - Collect
+      - "\u0421\u043E\u0431\u0440\u0430\u0442\u044C"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Missions/CollectASIC
+      TermType: 0
+      Description: 
+      Languages:
+      - Collect ASIC
+      - "\u0421\u043E\u0431\u0440\u0430\u0442\u044C ASIC"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Missions/CollectBOTS
+      TermType: 0
+      Description: 
+      Languages:
+      - Collect BOTS
+      - "\u0421\u043E\u0431\u0440\u0430\u0442\u044C BOTS"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Missions/CollectBitcoin
+      TermType: 0
+      Description: 
+      Languages:
+      - Collect BTC
+      - "\u0421\u043E\u0431\u0440\u0430\u0442\u044C BTC"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Missions/CollectCLOUD
+      TermType: 0
+      Description: 
+      Languages:
+      - Collect CLOUD
+      - "\u0421\u043E\u0431\u0440\u0430\u0442\u044C CLOUD"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Missions/CollectCONTRACTS
+      TermType: 0
+      Description: 
+      Languages:
+      - Collect CONTRACTS
+      - "\u0421\u043E\u0431\u0440\u0430\u0442\u044C CONTRACTS"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Missions/CollectCPU
+      TermType: 0
+      Description: 
+      Languages:
+      - Collect CPU
+      - "\u0421\u043E\u0431\u0440\u0430\u0442\u044C CPU"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Missions/CollectCards
+      TermType: 0
+      Description: 
+      Languages:
+      - Collect CARDS
+      - "\u0421\u043E\u0431\u0440\u0430\u0442\u044C \u041A\u0430\u0440\u0442\u043E\u0447\u043A\u0438"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Missions/CollectDogCoin
+      TermType: 0
+      Description: 
+      Languages:
+      - Collect  DOGE
+      - "\u0421\u043E\u0431\u0440\u0430\u0442\u044C  DOGE"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Missions/CollectEXCHANGE
+      TermType: 0
+      Description: 
+      Languages:
+      - Collect EXCHANGE
+      - "\u0421\u043E\u0431\u0440\u0430\u0442\u044C EXCHANGE"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Missions/CollectFARM
+      TermType: 0
+      Description: 
+      Languages:
+      - Collect FARM
+      - "\u0421\u043E\u0431\u0440\u0430\u0442\u044C FARM"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Missions/CollectLiteCoin
+      TermType: 0
+      Description: 
+      Languages:
+      - Collect LTC
+      - "\u0421\u043E\u0431\u0440\u0430\u0442\u044C LTC"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Missions/CollectPOOL
+      TermType: 0
+      Description: 
+      Languages:
+      - Collect POOL
+      - "\u0421\u043E\u0431\u0440\u0430\u0442\u044C POOL"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Missions/CollectRIGS
+      TermType: 0
+      Description: 
+      Languages:
+      - Collect RIGS
+      - "\u0421\u043E\u0431\u0440\u0430\u0442\u044C RIGS"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Missions/CollectResearchPoints
+      TermType: 0
+      Description: 
+      Languages:
+      - Collect NODES
+      - "\u0421\u043E\u0431\u0440\u0430\u0442\u044C NODES"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Missions/CollectSTRATEGIC
+      TermType: 0
+      Description: 
+      Languages:
+      - Collect STRATEGIS
+      - "\u0421\u043E\u0431\u0440\u0430\u0442\u044C STRATEGIES"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Missions/Own
+      TermType: 0
+      Description: 
+      Languages:
+      - Own
+      - "\u041F\u0440\u0438\u043E\u0431\u0440\u0435\u0441\u0442\u0438"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Missions/OwnASIC
+      TermType: 0
+      Description: 
+      Languages:
+      - Own ASIC
+      - "\u041F\u0440\u0438\u043E\u0431\u0440\u0435\u0441\u0442\u0438 ASIC"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Missions/OwnBOTS
+      TermType: 0
+      Description: 
+      Languages:
+      - Own BOTS
+      - "\u041F\u0440\u0438\u043E\u0431\u0440\u0435\u0441\u0442\u0438 BOTS"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Missions/OwnCLOUD
+      TermType: 0
+      Description: 
+      Languages:
+      - Own CLOUD
+      - "\u041F\u0440\u0438\u043E\u0431\u0440\u0435\u0441\u0442\u0438 CLOUD"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Missions/OwnCONTRACTS
+      TermType: 0
+      Description: 
+      Languages:
+      - Own CONTRACTS
+      - "\u041F\u0440\u0438\u043E\u0431\u0440\u0435\u0441\u0442\u0438 CONTRACTS"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Missions/OwnCPU
+      TermType: 0
+      Description: 
+      Languages:
+      - Own CPU
+      - "\u041F\u0440\u0438\u043E\u0431\u0440\u0435\u0441\u0442\u0438 CPU"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Missions/OwnEXCHANGE
+      TermType: 0
+      Description: 
+      Languages:
+      - Own EXCHANGE
+      - "\u041F\u0440\u0438\u043E\u0431\u0440\u0435\u0441\u0442\u0438 EXCHANGE"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Missions/OwnFARM
+      TermType: 0
+      Description: 
+      Languages:
+      - Own FARM
+      - "\u041F\u0440\u0438\u043E\u0431\u0440\u0435\u0441\u0442\u0438 FARM"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Missions/OwnPOOL
+      TermType: 0
+      Description: 
+      Languages:
+      - Own POOL
+      - "\u041F\u0440\u0438\u043E\u0431\u0440\u0435\u0441\u0442\u0438 POOL"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Missions/OwnRIGS
+      TermType: 0
+      Description: 
+      Languages:
+      - Own RIGS
+      - "\u041F\u0440\u0438\u043E\u0431\u0440\u0435\u0441\u0442\u0438 RIGS"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Missions/OwnSTRATEGIC
+      TermType: 0
+      Description: 
+      Languages:
+      - Own STRATEGIC
+      - "\u041F\u0440\u0438\u043E\u0431\u0440\u0435\u0441\u0442\u0438 STRATEGIC"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Missions/SpendResearchPoints
+      TermType: 0
+      Description: 
+      Languages:
+      - Spend NODES
+      - "\u041F\u043E\u0442\u0440\u0430\u0442\u0438\u0442\u044C NODES"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Missions/TradeEnergy
+      TermType: 0
+      Description: 
+      Languages:
+      - Trade ENERGY
+      - "\u0423\u0441\u043A\u043E\u0440\u0438\u0442\u044C \u044D\u043D\u0435\u0440\u0433\u0438\u044E"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Missions/UnlockIndustry
+      TermType: 0
+      Description: 
+      Languages:
+      - Unlock Industry
+      - "\u041E\u0442\u043A\u0440\u044B\u0442\u044C \u0418\u043D\u0434\u0443\u0441\u0442\u0440\u0438\u044E"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Missions/UpgradeCards
+      TermType: 0
+      Description: 
+      Languages:
+      - Upgrade CARDS
+      - "\u0423\u043B\u0443\u0447\u0448\u0438\u0442\u044C \u041A\u0430\u0440\u0442\u043E\u0447\u043A\u0438"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Navigation/Cards
+      TermType: 0
+      Description: 
+      Languages:
+      - Cards
+      - "\u041A\u0430\u0440\u0442\u044B"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Navigation/Hamster
+      TermType: 0
+      Description: 
+      Languages:
+      - CEO
+      - CEO
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Navigation/Metafarm
+      TermType: 0
+      Description: 
+      Languages:
+      - Metafarm
+      - "\u041C\u0435\u0442\u0430\u0444\u0435\u0440\u043C\u0430"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Navigation/Mine
+      TermType: 0
+      Description: 
+      Languages:
+      - Mine
+      - "\u041C\u0430\u0439\u043D\u0438\u043D\u0433"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Navigation/Vaults
+      TermType: 0
+      Description: 
+      Languages:
+      - Vaults
+      - "\u0421\u0435\u0439\u0444\u044B"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Store/CategoryTitleGems
+      TermType: 0
+      Description: 
+      Languages:
+      - Gems
+      - "\u041E\u0441\u043A\u043E\u043B\u043A\u0438"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Store/CategoryTitleGold
+      TermType: 0
+      Description: 
+      Languages:
+      - Gold
+      - "\u0417\u043E\u043B\u043E\u0442\u043E"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Store/CategoryTitlePacks
+      TermType: 0
+      Description: 
+      Languages:
+      - Packs
+      - "\u041D\u0430\u0431\u043E\u0440\u044B"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Store/CategoryTitleRemoveAd
+      TermType: 0
+      Description: 
+      Languages:
+      - Remove Ads
+      - "\u0423\u0431\u0440\u0430\u0442\u044C \u0440\u0435\u043A\u043B\u0430\u043C\u0443"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Store/ChestTimerInfo
+      TermType: 0
+      Description: 
+      Languages:
+      - <color=#5BD267>Free {0} Vault is available every two hours.
+      - "<color=#5BD267>\u0411\u0435\u0441\u043F\u043B\u0430\u0442\u043D\u044B\u0439
+        {0} \u0441\u0435\u0439\u0444 \u0434\u043E\u0441\u0442\u0443\u043F\u043D\u0435\u043D
+        \u043A\u0430\u0436\u0434\u044B\u0435 2 \u0447\u0430\u0441\u0430"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Store/ChestTimerInfo2
+      TermType: 0
+      Description: 
+      Languages:
+      - '</color>{color=#494FFF}Accumulation limit: {0} Vaults.</color>'
+      - "</color>{color=#494FFF}\u041B\u0438\u043C\u0438\u0442 \u043D\u0430\u043A\u043E\u043F\u043B\u0435\u043D\u0438\u044F:
+        {0} Vaults.</color>"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Store/Failed
+      TermType: 0
+      Description: 
+      Languages:
+      - Purchase failed There was a problem processing your request. If this continues,
+        please contact support.
+      - "\u041F\u043E\u043A\u0443\u043F\u043A\u0430 \u043D\u0435 \u0441\u043E\u0441\u0442\u043E\u044F\u043B\u0430\u0441\u044C.
+        \u0412\u043E\u0437\u043D\u0438\u043A\u043B\u0430 \u043F\u0440\u043E\u0431\u043B\u0435\u043C\u0430
+        \u0441 \u043E\u0431\u0440\u0430\u0431\u043E\u0442\u043A\u043E\u0439 \u0437\u0430\u043F\u0440\u043E\u0441\u0430.
+        \u0415\u0441\u043B\u0438 \u043E\u043D\u0430 \u0441\u043E\u0445\u0440\u0430\u043D\u0438\u0442\u0441\u044F,
+        \u0441\u0432\u044F\u0436\u0438\u0442\u0435\u0441\u044C \u0441 \u043F\u043E\u0434\u0434\u0435\u0440\u0436\u043A\u043E\u0439."
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Store/ForOneMonth
+      TermType: 0
+      Description: 
+      Languages:
+      - Fot 1 month
+      - "\u041D\u0430 1 \u043C\u0435\u0441\u044F\u0446"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Store/ItemTitleChestBronze
+      TermType: 0
+      Description: 
+      Languages:
+      - Bronze
+      - "\u0411\u0440\u043E\u043D\u0437\u043E\u0432\u044B\u0439 \u0441\u0435\u0439\u0444"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Store/ItemTitleChestForAds
+      TermType: 0
+      Description: 
+      Languages:
+      - Bronze
+      - "\u0411\u0440\u043E\u043D\u0437\u043E\u0432\u044B\u0439 \u0441\u0435\u0439\u0444"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Store/ItemTitleChestSilver
+      TermType: 0
+      Description: 
+      Languages:
+      - Silver
+      - "\u0421\u0435\u0440\u0435\u0431\u0440\u044F\u043D\u043D\u044B\u0439 \u0441\u0435\u0439\u0444"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Store/ItemTitleFreeIronChest
+      TermType: 0
+      Description: 
+      Languages:
+      - Free iron vault
+      - "\u0411\u0435\u0441\u043F\u043B\u0430\u0442\u043D\u044B\u0439 \u0441\u0435\u0439\u0444"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Store/ItemTitleNoAds
+      TermType: 0
+      Description: 
+      Languages:
+      - Remove ads
+      - "\u0423\u0431\u0440\u0430\u0442\u044C \u0440\u0435\u043A\u043B\u0430\u043C\u0443"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Store/ItemTitlePack01
+      TermType: 0
+      Description: 
+      Languages:
+      - Pack 01
+      - "\u041D\u0430\u0431\u043E\u044001"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Store/ItemTitlePack02
+      TermType: 0
+      Description: 
+      Languages:
+      - Pack02
+      - "\u041D\u0430\u0431\u043E\u044002"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Store/ItemTitlePack03
+      TermType: 0
+      Description: 
+      Languages:
+      - Pack03
+      - "\u041D\u0430\u0431\u043E\u044003"
+      Flags: 0000
+      Languages_Touch: []
+    - Term: Store/SubscriptionReward
+      TermType: 0
+      Description: 
+      Languages:
+      - "\u2022 Boost+ is always active\n\u2022 Free Nodes Pack drops - no ads\n\u2022
+        Free Bronze Vault drops - no ads"
+      - "\u2022 \u0411\u0443\u0441\u0442+ \u0432\u0441\u0435\u0433\u0434\u0430 \u0430\u043A\u0442\u0438\u0432\u0435\u043D\n\u2022
+        \u0411\u0435\u0441\u043F\u043B\u0430\u0442\u043D\u044B\u0435 Nodes - \u0431\u0435\u0437
+        \u0440\u0435\u043A\u043B\u0430\u043C\u044B\n\u2022 \u0411\u0435\u0441\u043F\u043B\u0430\u0442\u043D\u043E\u0435
+        \u0431\u0440\u043E\u043D\u0437\u043E\u0432\u043E\u0435 \u0445\u0440\u0430\u043D\u0438\u043B\u0438\u0449\u0435
+        - \u0431\u0435\u0437 \u0440\u0435\u043A\u043B\u0430\u043C\u044B"
+      Flags: 0000
+      Languages_Touch: []
+    CaseInsensitiveTerms: 0
+    OnMissingTranslation: 1
+    mTerm_AppName: 
+    mLanguages:
+    - Name: English
+      Code: en
+      Flags: 0
+    - Name: Russian
+      Code: ru
+      Flags: 0
+    IgnoreDeviceLanguage: 1
+    _AllowUnloadingLanguages: 0
+    Google_WebServiceURL: https://script.google.com/macros/s/AKfycbwGYoAaNtoANCd0wWshkGkiNJVKwPnLsJemKZftlAE9xDDWxdzAy1vq6xoEnGuC2Pjo/exec
+    Google_SpreadsheetKey: 12waYGzVQSQxE-MBDeIXw0pMH39ZlJ805VsK4rt5VJmc
+    Google_SpreadsheetName: I2Loc BTCH-MBL Localization
+    Google_LastUpdatedVersion: 1724677264982
+    Google_Password: change_this
+    GoogleUpdateFrequency: 1
+    GoogleInEditorCheckFrequency: 1
+    GoogleUpdateSynchronization: 0
+    GoogleUpdateDelay: 0
+    Assets:
+    - {fileID: 11400000, guid: a867d1d97fcd08245b030de642f54098, type: 2}
+    - {fileID: 11400000, guid: df0097199a106fc44b36ea6e501387e8, type: 2}
+    - {fileID: 11400000, guid: 6a13a34c7a345334aac8b364baac461b, type: 2}
+    - {fileID: 21300000, guid: 5b3895f8bd09cff4381674ea784a186b, type: 3}
+    - {fileID: 21300000, guid: b0db0e81ffa0b5f4ab8bab0b6c7106a3, type: 3}
+    - {fileID: 21300000, guid: 809b39ed9b023c945a42dd5af6e06f6e, type: 3}
+    - {fileID: 21300000, guid: 63e2eb94810fadf47a10a4d538368e4c, type: 3}
+    - {fileID: 21300000, guid: 663edf676c3f3124ab9e0f3853befca2, type: 3}
+    - {fileID: 21300000, guid: 7b757c3d89b444648ac2c11dd4cf6cb9, type: 3}
+    - {fileID: 21300000, guid: 608a8c6f20c117347971e1174902a67c, type: 3}
+    - {fileID: 21300000, guid: 79bc77426ea02f344981c040ab17383e, type: 3}
+    - {fileID: 21300000, guid: c38151b1bf10a1c4c9732685b18cd7e9, type: 3}
+    - {fileID: 21300000, guid: 417be5c64b9f1b8499b1fa9bf8589276, type: 3}
+    - {fileID: 21300000, guid: 28d9888ce80d7f045b156c6bc28b65ad, type: 3}
+    - {fileID: 21300000, guid: ce9731a4bb9746d4ea0129b5e040b980, type: 3}
+    - {fileID: 21300000, guid: b45e90bcc69220a47bfbcbdc70f7a60d, type: 3}
+    - {fileID: 21300000, guid: 731f10500b789e74b88ee9cdb79debdd, type: 3}
+    - {fileID: 21300000, guid: b9d07e6573c911d4cadddf077031ea18, type: 3}
+    - {fileID: 21300000, guid: 0e652a9e555df4c4ebc6079dc676657a, type: 3}
+    - {fileID: 21300000, guid: 36b166f44a29992438ada49bc8dc6361, type: 3}
+    - {fileID: 21300000, guid: e94d216d73a21464f9223774489a25eb, type: 3}
+    - {fileID: 21300000, guid: 79e1b3ade3e80f1469b644d99c2711be, type: 3}
+    - {fileID: 21300000, guid: 160fc2f3b351c5147aca0f180b68e3d0, type: 3}
+    Spreadsheet_LocalFileName: 
+    Spreadsheet_LocalCSVSeparator: ','
+    Spreadsheet_LocalCSVEncoding: utf-8
+    Spreadsheet_SpecializationAsRows: 1
+    Spreadsheet_SortRows: 1

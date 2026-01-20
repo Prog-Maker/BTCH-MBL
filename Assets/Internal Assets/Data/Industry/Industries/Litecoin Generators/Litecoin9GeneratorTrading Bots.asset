@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4b05f699565c4946a08577eefcc2162, type: 3}
+  m_Name: Litecoin9GeneratorTrading Bots
+  m_EditorClassIdentifier: 
+  id: LitecoinTrading Bots
+  icon: {fileID: 21300000, guid: e319e40758edc574bb8ed5f38f4a6456, type: 3}
+  unlockRank: 67
+  resourceName: 112
+  generateResourceName: 111
+  buyCosts:
+  - currency: 14
+    cost:
+      _value: 5f6c9cb3480e11841bc152501b73119c
+  - currency: 2
+    cost:
+      _value: 0771ae3f9d1cc23813d258463b88e85c99755351892b1467a3db1ff2c350a06bf81211372bb0e3d32034ad0d31643e27b122095df7198a0bea8520101f6d6c55
+  - currency: 111
+    cost:
+      _value: 87cf33eaf06fb83a9cd7eca8f16a359b
+  productionCount: 10
+  productionTime: 768
+  card: {fileID: 11400000, guid: 8c9dfdc4cb833d14d9e61e4f08fc44cd, type: 2}
+  unlockResources:
+  - currency: 111
+    count:
+      _value: d2f1ce00187084fbc2162bc0e3d496c2

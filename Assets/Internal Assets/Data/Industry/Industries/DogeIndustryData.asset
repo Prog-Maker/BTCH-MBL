@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0be1f75458592d74dbdc1df832285ca3, type: 3}
+  m_Name: DogeIndustryData
+  m_EditorClassIdentifier: 
+  id: DogeIndustry
+  industryCurrency: 3
+  generators:
+  - {fileID: 11400000, guid: 76a2df064cf42b240abe0ee1495a26b7, type: 2}
+  - {fileID: 11400000, guid: fbd1c33a46f94104aac585fd65395e95, type: 2}
+  - {fileID: 11400000, guid: 2477c143e68891c42b5d2298a277d787, type: 2}
+  - {fileID: 11400000, guid: 5c2b5aed348c20f479e4f7d9cd95e536, type: 2}
+  - {fileID: 11400000, guid: 440590a5f1125b24d9e8702342310291, type: 2}
+  - {fileID: 11400000, guid: ecbf3227794a06542b0f9025e655a34c, type: 2}
+  - {fileID: 11400000, guid: e641acca75f5cdc4aa7de2272eb7ac68, type: 2}
+  - {fileID: 11400000, guid: b5b7215598f81c1408c95ed2c583167f, type: 2}
+  - {fileID: 11400000, guid: dabcd3d9194703b448fe912760ad182f, type: 2}
+  - {fileID: 11400000, guid: 1bba86e17fc28664eba590ab55477c34, type: 2}

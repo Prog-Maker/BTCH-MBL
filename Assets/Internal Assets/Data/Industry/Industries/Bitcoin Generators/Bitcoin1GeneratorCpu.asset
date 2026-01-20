@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4b05f699565c4946a08577eefcc2162, type: 3}
+  m_Name: Bitcoin1GeneratorCpu
+  m_EditorClassIdentifier: 
+  id: BitcoinCpu
+  icon: {fileID: 21300000, guid: fa2504f0510428342a2f9cb5590e9f0f, type: 3}
+  unlockRank: 1
+  resourceName: 4
+  generateResourceName: 1
+  buyCosts:
+  - currency: 1
+    cost:
+      _value: 3b73090aec4dac895d007450d02bcf2c
+  - currency: 14
+    cost:
+      _value: 17570066eba76a049741f38aaf57dd85
+  productionCount: 1
+  productionTime: 2
+  card: {fileID: 11400000, guid: 485f0fdbdb55cf84891659d79076bf90, type: 2}
+  unlockResources: []

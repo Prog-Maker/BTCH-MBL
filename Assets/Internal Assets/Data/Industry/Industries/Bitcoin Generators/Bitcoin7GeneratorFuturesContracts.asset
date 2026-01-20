@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4b05f699565c4946a08577eefcc2162, type: 3}
+  m_Name: Bitcoin7GeneratorFuturesContracts
+  m_EditorClassIdentifier: 
+  id: BitcoinFuturesContracts
+  icon: {fileID: 21300000, guid: fe990fb4ac3940d4688c3087ec0c087a, type: 3}
+  unlockRank: 27
+  resourceName: 10
+  generateResourceName: 9
+  buyCosts:
+  - currency: 1
+    cost:
+      _value: 958f2c75a24e74029d72d264dde46674dbb4a6aada8886e4c06156ad6fcceacd
+  - currency: 14
+    cost:
+      _value: 17570066eba76a049741f38aaf57dd85
+  - currency: 9
+    cost:
+      _value: 1afa90cf13cee06bcc57464690da8db3
+  productionCount: 7
+  productionTime: 128
+  card: {fileID: 11400000, guid: d312f7d550c41cf4a88c1147c29463ed, type: 2}
+  unlockResources:
+  - currency: 9
+    count:
+      _value: 1d3da895dd6c249d5b9aeaceab778d6e

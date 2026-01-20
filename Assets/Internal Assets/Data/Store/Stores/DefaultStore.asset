@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb4ba16acd5c5924da7e9ab44ac4e502, type: 3}
+  m_Name: DefaultStore
+  m_EditorClassIdentifier: 
+  storeId: default_store
+  categories:
+  - isActive: 1
+    categoryId: Chests
+    tabId: 
+    color: {r: 1, g: 1, b: 1, a: 1}
+    columnCount: 2
+    categoryPrefabName: Vaults
+    isActiveOffers: 0
+    products:
+    - {fileID: 11400000, guid: 59e0faca3c7d0b24e8d644ae492560d7, type: 2}
+    - {fileID: 11400000, guid: a0c84b06c2040914d9f69b98bf1b98c2, type: 2}
+  - isActive: 1
+    categoryId: Packs
+    tabId: 
+    color: {r: 1, g: 1, b: 1, a: 1}
+    columnCount: 2
+    categoryPrefabName: Packs
+    isActiveOffers: 0
+    products:
+    - {fileID: 11400000, guid: 6857ffce909d89d40a6dbe180df15673, type: 2}
+    - {fileID: 11400000, guid: ff018c7fedcc6a8489ceda1b859b8a5f, type: 2}
+  - isActive: 1
+    categoryId: Subscription
+    tabId: 
+    color: {r: 1, g: 1, b: 1, a: 1}
+    columnCount: 1
+    categoryPrefabName: Vertical1Row
+    isActiveOffers: 0
+    products:
+    - {fileID: 11400000, guid: 8b62971e9184bb5468cc06181f1eaba3, type: 2}
+  offers: []
+  tabNames:
+  - tabId: Vaults
+    tabTerm:
+      mTerm: Labels/VaultsTabTitle
+      mRTL_IgnoreArabicFix: 0
+      mRTL_MaxLineLength: 0
+      mRTL_ConvertNumbers: 0
+      m_DontLocalizeParameters: 0
+  - tabId: Packs
+    tabTerm:
+      mTerm: Labels/PacksTabTitle
+      mRTL_IgnoreArabicFix: 0
+      mRTL_MaxLineLength: 0
+      mRTL_ConvertNumbers: 0
+      m_DontLocalizeParameters: 0

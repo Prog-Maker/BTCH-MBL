@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4efcc1012457f4247827cc7b6bb6196d, type: 3}
+  m_Name: card_ton_as_chest_bronze
+  m_EditorClassIdentifier: 
+  id: AbeFlame
+  icon: {fileID: 0}
+  industry: {fileID: 11400000, guid: e482f38489b0f4841aa979c52d9b56fd, type: 2}
+  modifier: 2
+  resource: 4
+  chest: 2
+  cardRarity: 2
+  rankToUnlock: 78
+  upgradeData: {fileID: 11400000, guid: f34eef51759b43d4bace5a931b877c04, type: 2}
+  calculationsLibrary: {fileID: 11400000, guid: a1fb1976e5b549a42b28b9f4d2f455dd, type: 2}

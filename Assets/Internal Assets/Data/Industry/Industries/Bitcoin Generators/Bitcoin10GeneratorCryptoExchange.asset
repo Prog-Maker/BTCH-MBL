@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4b05f699565c4946a08577eefcc2162, type: 3}
+  m_Name: Bitcoin10GeneratorCryptoExchange
+  m_EditorClassIdentifier: 
+  id: BitcoinCryptoExchange
+  icon: {fileID: 21300000, guid: 0f6cc6534a5db794bb124e954e5517da, type: 3}
+  unlockRank: 79
+  resourceName: 13
+  generateResourceName: 12
+  buyCosts:
+  - currency: 1
+    cost:
+      _value: 0771ae3f9d1cc23813d258463b88e85c3b7d078b6d1d9eb3bd9cb2e007b34deb12e712878884afab816c6ab414f1b4aee2661cb7ca90a9d595f3d6ddd7abe2390eeff7d6a3a857024a02d49281528a80
+  - currency: 14
+    cost:
+      _value: 17570066eba76a049741f38aaf57dd85
+  - currency: 12
+    cost:
+      _value: 8429d4bbaf04fbb5f3c46d209d8f05d6
+  productionCount: 10
+  productionTime: 1024
+  card: {fileID: 11400000, guid: b6e59c3890c57ce42a8b7f0cb735d71a, type: 2}
+  unlockResources:
+  - currency: 12
+    count:
+      _value: 06a9063794b6dbb3d8f9c8f161cbf7f0

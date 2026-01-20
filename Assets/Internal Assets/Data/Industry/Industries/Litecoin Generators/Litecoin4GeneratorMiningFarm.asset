@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4b05f699565c4946a08577eefcc2162, type: 3}
+  m_Name: Litecoin4GeneratorMiningFarm
+  m_EditorClassIdentifier: 
+  id: LitecoinMiningFarm
+  icon: {fileID: 21300000, guid: 5f6a37f02d8b82a48a63cc361fb218cc, type: 3}
+  unlockRank: 5
+  resourceName: 107
+  generateResourceName: 106
+  buyCosts:
+  - currency: 14
+    cost:
+      _value: 5f6c9cb3480e11841bc152501b73119c
+  - currency: 2
+    cost:
+      _value: 38ce4e5598fd7daf0119003acb5b0dc8
+  - currency: 106
+    cost:
+      _value: 4df1e67a3b152119486e5cb7e2a0b2b7
+  productionCount: 5
+  productionTime: 24
+  card: {fileID: 11400000, guid: 0da1e17bdec7d674a8099520468a345d, type: 2}
+  unlockResources:
+  - currency: 106
+    count:
+      _value: 4df1e67a3b152119486e5cb7e2a0b2b7

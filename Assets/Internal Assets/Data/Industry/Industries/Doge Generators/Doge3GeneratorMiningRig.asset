@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4b05f699565c4946a08577eefcc2162, type: 3}
+  m_Name: Doge3GeneratorMiningRig
+  m_EditorClassIdentifier: 
+  id: DogeMiningRig
+  icon: {fileID: 21300000, guid: 1fa49f3320ba50541b58662603123ab0, type: 3}
+  unlockRank: 6
+  resourceName: 206
+  generateResourceName: 205
+  buyCosts:
+  - currency: 14
+    cost:
+      _value: d65791f57b1eb4e5bb00e30978a58e33
+  - currency: 3
+    cost:
+      _value: 1afa90cf13cee06bcc57464690da8db3
+  - currency: 205
+    cost:
+      _value: ad79834c9098298e1f3e3c41e9da62c3
+  productionCount: 5
+  productionTime: 16
+  card: {fileID: 11400000, guid: f48e34695ed9f3e4a8876a7f6ba9b743, type: 2}
+  unlockResources:
+  - currency: 205
+    count:
+      _value: ad79834c9098298e1f3e3c41e9da62c3

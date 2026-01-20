@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ecf26a977323e424daa155f72c02f68a, type: 3}
+  m_Name: TestData
+  m_EditorClassIdentifier: 
+  variable1:
+    _value: 17570066eba76a049741f38aaf57dd85
+  variable2:
+    _value: 5f6c9cb3480e11841bc152501b73119c
+  btc: {fileID: 11400000, guid: c63172c64d785b04bb026a7de1a44631, type: 2}
+  initialValue: 100000000
+  conts: 1000

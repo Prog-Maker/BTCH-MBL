@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7beff8b352ffabc438c832e98907c0eb, type: 3}
+  m_Name: OfferDataDoublePack03
+  m_EditorClassIdentifier: 
+  showInOfferBox: 1
+  addCondition: {fileID: 11400000, guid: 43a7eb1d22175844cbf5aa0dcf29b3c1, type: 2}
+  removeCondition: {fileID: 11400000, guid: 607ae89eb4a306d43a2b3e2273a21309, type: 2}
+  showCondition: {fileID: 11400000, guid: bdc0540b7e1dd584fbb778c920332ffa, type: 2}

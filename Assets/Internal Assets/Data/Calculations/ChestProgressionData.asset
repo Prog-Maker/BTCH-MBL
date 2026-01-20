@@ -1,0 +1,582 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fcc2e342ffd5b8540b354d01d6abdf31, type: 3}
+  m_Name: ChestProgressionData
+  m_EditorClassIdentifier: 
+  chestBaseValues:
+  - chestType: 1
+    cardsCount: 8
+    nodesCountRange: {x: 45, y: 55}
+    cardsDropChances:
+    - cardRarity: 1
+      chance: 1
+    - cardRarity: 2
+      chance: 0.02
+  - chestType: 2
+    cardsCount: 15
+    nodesCountRange: {x: 90, y: 110}
+    cardsDropChances:
+    - cardRarity: 1
+      chance: 3
+    - cardRarity: 2
+      chance: 0.075
+  - chestType: 3
+    cardsCount: 80
+    nodesCountRange: {x: 380, y: 420}
+    cardsDropChances:
+    - cardRarity: 1
+      chance: 16
+    - cardRarity: 2
+      chance: 1.6
+  - chestType: 4
+    cardsCount: 160
+    nodesCountRange: {x: 950, y: 1050}
+    cardsDropChances:
+    - cardRarity: 1
+      chance: 32
+    - cardRarity: 2
+      chance: 5.33
+  - chestType: 5
+    cardsCount: 240
+    nodesCountRange: {x: 2900, y: 3100}
+    cardsDropChances:
+    - cardRarity: 1
+      chance: 48
+    - cardRarity: 2
+      chance: 16
+  chestProgression:
+    chestsContent:
+    - rank: 1
+      nodesNormalMod: 0.5
+      nodesPremMod: 1
+      cardsNormalMod: 0.4
+      cardsPremMod: 1
+    - rank: 2
+      nodesNormalMod: 0.5
+      nodesPremMod: 1.01
+      cardsNormalMod: 0.4
+      cardsPremMod: 1.01
+    - rank: 3
+      nodesNormalMod: 0.5
+      nodesPremMod: 1.02
+      cardsNormalMod: 0.4
+      cardsPremMod: 1.02
+    - rank: 4
+      nodesNormalMod: 0.5
+      nodesPremMod: 1.03
+      cardsNormalMod: 0.4
+      cardsPremMod: 1.03
+    - rank: 5
+      nodesNormalMod: 0.55
+      nodesPremMod: 1.04
+      cardsNormalMod: 0.5
+      cardsPremMod: 1.04
+    - rank: 6
+      nodesNormalMod: 0.6
+      nodesPremMod: 1.05
+      cardsNormalMod: 0.6
+      cardsPremMod: 1.05
+    - rank: 7
+      nodesNormalMod: 0.65
+      nodesPremMod: 1.06
+      cardsNormalMod: 0.7
+      cardsPremMod: 1.06
+    - rank: 8
+      nodesNormalMod: 0.7
+      nodesPremMod: 1.07
+      cardsNormalMod: 0.8
+      cardsPremMod: 1.07
+    - rank: 9
+      nodesNormalMod: 0.75
+      nodesPremMod: 1.08
+      cardsNormalMod: 0.9
+      cardsPremMod: 1.08
+    - rank: 10
+      nodesNormalMod: 0.8
+      nodesPremMod: 1.09
+      cardsNormalMod: 0.9
+      cardsPremMod: 1.09
+    - rank: 11
+      nodesNormalMod: 0.9
+      nodesPremMod: 1.1
+      cardsNormalMod: 1.1
+      cardsPremMod: 1.1
+    - rank: 12
+      nodesNormalMod: 1
+      nodesPremMod: 1.11
+      cardsNormalMod: 1.2
+      cardsPremMod: 1.11
+    - rank: 13
+      nodesNormalMod: 1.1
+      nodesPremMod: 1.12
+      cardsNormalMod: 1.3
+      cardsPremMod: 1.12
+    - rank: 14
+      nodesNormalMod: 1.2
+      nodesPremMod: 1.13
+      cardsNormalMod: 1.4
+      cardsPremMod: 1.13
+    - rank: 15
+      nodesNormalMod: 1.3
+      nodesPremMod: 1.14
+      cardsNormalMod: 1.5
+      cardsPremMod: 1.14
+    - rank: 16
+      nodesNormalMod: 1.4
+      nodesPremMod: 1.15
+      cardsNormalMod: 1.6
+      cardsPremMod: 1.15
+    - rank: 17
+      nodesNormalMod: 1.5
+      nodesPremMod: 1.16
+      cardsNormalMod: 1.7
+      cardsPremMod: 1.16
+    - rank: 18
+      nodesNormalMod: 1.6
+      nodesPremMod: 1.17
+      cardsNormalMod: 1.8
+      cardsPremMod: 1.17
+    - rank: 19
+      nodesNormalMod: 1.7
+      nodesPremMod: 1.18
+      cardsNormalMod: 1.9
+      cardsPremMod: 1.18
+    - rank: 20
+      nodesNormalMod: 1.8
+      nodesPremMod: 1.18
+      cardsNormalMod: 2
+      cardsPremMod: 1.18
+    - rank: 21
+      nodesNormalMod: 1.85
+      nodesPremMod: 1.19
+      cardsNormalMod: 2.1
+      cardsPremMod: 1.19
+    - rank: 22
+      nodesNormalMod: 1.9
+      nodesPremMod: 1.2
+      cardsNormalMod: 2.2
+      cardsPremMod: 1.2
+    - rank: 23
+      nodesNormalMod: 1.95
+      nodesPremMod: 1.21
+      cardsNormalMod: 2.3
+      cardsPremMod: 1.21
+    - rank: 24
+      nodesNormalMod: 2
+      nodesPremMod: 1.22
+      cardsNormalMod: 2.4
+      cardsPremMod: 1.22
+    - rank: 25
+      nodesNormalMod: 2.05
+      nodesPremMod: 1.22
+      cardsNormalMod: 2.5
+      cardsPremMod: 1.22
+    - rank: 26
+      nodesNormalMod: 2.1
+      nodesPremMod: 1.23
+      cardsNormalMod: 2.6
+      cardsPremMod: 1.23
+    - rank: 27
+      nodesNormalMod: 2.15
+      nodesPremMod: 1.24
+      cardsNormalMod: 2.7
+      cardsPremMod: 1.24
+    - rank: 28
+      nodesNormalMod: 2.2
+      nodesPremMod: 1.25
+      cardsNormalMod: 2.8
+      cardsPremMod: 1.25
+    - rank: 29
+      nodesNormalMod: 2.25
+      nodesPremMod: 1.25
+      cardsNormalMod: 2.9
+      cardsPremMod: 1.25
+    - rank: 30
+      nodesNormalMod: 2.3
+      nodesPremMod: 1.26
+      cardsNormalMod: 3
+      cardsPremMod: 1.26
+    - rank: 31
+      nodesNormalMod: 2.35
+      nodesPremMod: 1.27
+      cardsNormalMod: 3.04
+      cardsPremMod: 1.27
+    - rank: 32
+      nodesNormalMod: 2.4
+      nodesPremMod: 1.28
+      cardsNormalMod: 3.08
+      cardsPremMod: 1.28
+    - rank: 33
+      nodesNormalMod: 2.45
+      nodesPremMod: 1.28
+      cardsNormalMod: 3.12
+      cardsPremMod: 1.28
+    - rank: 34
+      nodesNormalMod: 2.5
+      nodesPremMod: 1.29
+      cardsNormalMod: 3.16
+      cardsPremMod: 1.29
+    - rank: 35
+      nodesNormalMod: 2.55
+      nodesPremMod: 1.3
+      cardsNormalMod: 3.2
+      cardsPremMod: 1.3
+    - rank: 36
+      nodesNormalMod: 2.55
+      nodesPremMod: 1.3
+      cardsNormalMod: 3.2
+      cardsPremMod: 1.3
+    - rank: 36
+      nodesNormalMod: 2.6
+      nodesPremMod: 1.3
+      cardsNormalMod: 3.24
+      cardsPremMod: 1.3
+    - rank: 37
+      nodesNormalMod: 2.65
+      nodesPremMod: 1.31
+      cardsNormalMod: 3.28
+      cardsPremMod: 1.31
+    - rank: 38
+      nodesNormalMod: 2.7
+      nodesPremMod: 1.32
+      cardsNormalMod: 3.32
+      cardsPremMod: 1.32
+    - rank: 39
+      nodesNormalMod: 2.75
+      nodesPremMod: 1.32
+      cardsNormalMod: 3.36
+      cardsPremMod: 1.32
+    - rank: 40
+      nodesNormalMod: 2.8
+      nodesPremMod: 1.33
+      cardsNormalMod: 3.4
+      cardsPremMod: 1.33
+    - rank: 41
+      nodesNormalMod: 2.85
+      nodesPremMod: 1.34
+      cardsNormalMod: 3.44
+      cardsPremMod: 1.34
+    - rank: 42
+      nodesNormalMod: 2.9
+      nodesPremMod: 1.34
+      cardsNormalMod: 3.48
+      cardsPremMod: 1.34
+    - rank: 43
+      nodesNormalMod: 2.95
+      nodesPremMod: 1.35
+      cardsNormalMod: 3.52
+      cardsPremMod: 1.35
+    - rank: 44
+      nodesNormalMod: 3
+      nodesPremMod: 1.36
+      cardsNormalMod: 3.56
+      cardsPremMod: 1.36
+    - rank: 45
+      nodesNormalMod: 3.05
+      nodesPremMod: 1.36
+      cardsNormalMod: 3.6
+      cardsPremMod: 1.36
+    - rank: 46
+      nodesNormalMod: 3.1
+      nodesPremMod: 1.37
+      cardsNormalMod: 3.64
+      cardsPremMod: 1.37
+    - rank: 47
+      nodesNormalMod: 3.15
+      nodesPremMod: 1.37
+      cardsNormalMod: 3.68
+      cardsPremMod: 1.37
+    - rank: 48
+      nodesNormalMod: 3.2
+      nodesPremMod: 1.38
+      cardsNormalMod: 3.72
+      cardsPremMod: 1.38
+    - rank: 49
+      nodesNormalMod: 3.25
+      nodesPremMod: 1.38
+      cardsNormalMod: 3.76
+      cardsPremMod: 1.38
+    - rank: 50
+      nodesNormalMod: 3.3
+      nodesPremMod: 1.39
+      cardsNormalMod: 3.8
+      cardsPremMod: 1.39
+    - rank: 51
+      nodesNormalMod: 3.35
+      nodesPremMod: 1.4
+      cardsNormalMod: 3.84
+      cardsPremMod: 1.4
+    - rank: 52
+      nodesNormalMod: 3.4
+      nodesPremMod: 1.4
+      cardsNormalMod: 3.88
+      cardsPremMod: 1.4
+    - rank: 53
+      nodesNormalMod: 3.45
+      nodesPremMod: 1.41
+      cardsNormalMod: 3.92
+      cardsPremMod: 1.41
+    - rank: 54
+      nodesNormalMod: 3.5
+      nodesPremMod: 1.41
+      cardsNormalMod: 3.96
+      cardsPremMod: 1.41
+    - rank: 55
+      nodesNormalMod: 3.55
+      nodesPremMod: 1.42
+      cardsNormalMod: 4
+      cardsPremMod: 1.42
+    - rank: 56
+      nodesNormalMod: 3.6
+      nodesPremMod: 1.42
+      cardsNormalMod: 4.04
+      cardsPremMod: 1.42
+    - rank: 57
+      nodesNormalMod: 3.65
+      nodesPremMod: 1.43
+      cardsNormalMod: 4.08
+      cardsPremMod: 1.43
+    - rank: 58
+      nodesNormalMod: 3.7
+      nodesPremMod: 1.43
+      cardsNormalMod: 4.12
+      cardsPremMod: 1.43
+    - rank: 59
+      nodesNormalMod: 3.75
+      nodesPremMod: 1.44
+      cardsNormalMod: 4.16
+      cardsPremMod: 1.44
+    - rank: 60
+      nodesNormalMod: 3.8
+      nodesPremMod: 1.44
+      cardsNormalMod: 4.2
+      cardsPremMod: 1.44
+    - rank: 61
+      nodesNormalMod: 3.85
+      nodesPremMod: 1.45
+      cardsNormalMod: 4.24
+      cardsPremMod: 1.45
+    - rank: 62
+      nodesNormalMod: 3.9
+      nodesPremMod: 1.45
+      cardsNormalMod: 4.28
+      cardsPremMod: 1.45
+    - rank: 63
+      nodesNormalMod: 3.95
+      nodesPremMod: 1.46
+      cardsNormalMod: 4.32
+      cardsPremMod: 1.46
+    - rank: 64
+      nodesNormalMod: 4
+      nodesPremMod: 1.46
+      cardsNormalMod: 4.36
+      cardsPremMod: 1.46
+    - rank: 65
+      nodesNormalMod: 4.05
+      nodesPremMod: 1.47
+      cardsNormalMod: 4.4
+      cardsPremMod: 1.47
+    - rank: 66
+      nodesNormalMod: 4.1
+      nodesPremMod: 1.47
+      cardsNormalMod: 4.44
+      cardsPremMod: 1.47
+    - rank: 67
+      nodesNormalMod: 4.15
+      nodesPremMod: 1.47
+      cardsNormalMod: 4.48
+      cardsPremMod: 1.47
+    - rank: 68
+      nodesNormalMod: 4.2
+      nodesPremMod: 1.48
+      cardsNormalMod: 4.52
+      cardsPremMod: 1.48
+    - rank: 69
+      nodesNormalMod: 4.25
+      nodesPremMod: 1.48
+      cardsNormalMod: 4.56
+      cardsPremMod: 1.48
+    - rank: 70
+      nodesNormalMod: 4.3
+      nodesPremMod: 1.49
+      cardsNormalMod: 4.6
+      cardsPremMod: 1.49
+    - rank: 71
+      nodesNormalMod: 4.35
+      nodesPremMod: 1.49
+      cardsNormalMod: 4.64
+      cardsPremMod: 1.49
+    - rank: 72
+      nodesNormalMod: 4.4
+      nodesPremMod: 1.5
+      cardsNormalMod: 4.68
+      cardsPremMod: 1.5
+    - rank: 73
+      nodesNormalMod: 4.45
+      nodesPremMod: 1.5
+      cardsNormalMod: 4.72
+      cardsPremMod: 1.5
+    - rank: 74
+      nodesNormalMod: 4.5
+      nodesPremMod: 1.5
+      cardsNormalMod: 4.76
+      cardsPremMod: 1.5
+    - rank: 75
+      nodesNormalMod: 4.55
+      nodesPremMod: 1.51
+      cardsNormalMod: 4.8
+      cardsPremMod: 1.51
+    - rank: 76
+      nodesNormalMod: 4.6
+      nodesPremMod: 1.51
+      cardsNormalMod: 4.84
+      cardsPremMod: 1.51
+    - rank: 77
+      nodesNormalMod: 4.65
+      nodesPremMod: 1.51
+      cardsNormalMod: 4.88
+      cardsPremMod: 1.51
+    - rank: 78
+      nodesNormalMod: 4.7
+      nodesPremMod: 1.52
+      cardsNormalMod: 4.92
+      cardsPremMod: 1.52
+    - rank: 79
+      nodesNormalMod: 4.75
+      nodesPremMod: 1.52
+      cardsNormalMod: 4.96
+      cardsPremMod: 1.52
+    - rank: 80
+      nodesNormalMod: 4.8
+      nodesPremMod: 1.53
+      cardsNormalMod: 5
+      cardsPremMod: 1.53
+    - rank: 81
+      nodesNormalMod: 4.85
+      nodesPremMod: 1.53
+      cardsNormalMod: 5.04
+      cardsPremMod: 1.53
+    - rank: 82
+      nodesNormalMod: 4.9
+      nodesPremMod: 1.53
+      cardsNormalMod: 5.08
+      cardsPremMod: 1.53
+    - rank: 83
+      nodesNormalMod: 4.95
+      nodesPremMod: 1.54
+      cardsNormalMod: 5.12
+      cardsPremMod: 1.54
+    - rank: 84
+      nodesNormalMod: 5
+      nodesPremMod: 1.54
+      cardsNormalMod: 5.16
+      cardsPremMod: 1.54
+    - rank: 85
+      nodesNormalMod: 5.05
+      nodesPremMod: 1.54
+      cardsNormalMod: 5.2
+      cardsPremMod: 1.54
+    - rank: 86
+      nodesNormalMod: 5.1
+      nodesPremMod: 1.55
+      cardsNormalMod: 5.24
+      cardsPremMod: 1.55
+    - rank: 87
+      nodesNormalMod: 5.15
+      nodesPremMod: 1.55
+      cardsNormalMod: 5.28
+      cardsPremMod: 1.55
+    - rank: 88
+      nodesNormalMod: 5.2
+      nodesPremMod: 1.55
+      cardsNormalMod: 5.32
+      cardsPremMod: 1.55
+    - rank: 89
+      nodesNormalMod: 5.25
+      nodesPremMod: 1.56
+      cardsNormalMod: 5.36
+      cardsPremMod: 1.56
+    - rank: 90
+      nodesNormalMod: 5.3
+      nodesPremMod: 1.56
+      cardsNormalMod: 5.4
+      cardsPremMod: 1.56
+    - rank: 91
+      nodesNormalMod: 5.35
+      nodesPremMod: 1.56
+      cardsNormalMod: 5.44
+      cardsPremMod: 1.56
+    - rank: 92
+      nodesNormalMod: 5.4
+      nodesPremMod: 1.57
+      cardsNormalMod: 5.48
+      cardsPremMod: 1.57
+    - rank: 93
+      nodesNormalMod: 5.45
+      nodesPremMod: 1.57
+      cardsNormalMod: 5.52
+      cardsPremMod: 1.57
+    - rank: 94
+      nodesNormalMod: 5.5
+      nodesPremMod: 1.57
+      cardsNormalMod: 5.56
+      cardsPremMod: 1.57
+    - rank: 95
+      nodesNormalMod: 5.55
+      nodesPremMod: 1.58
+      cardsNormalMod: 5.6
+      cardsPremMod: 1.58
+    - rank: 96
+      nodesNormalMod: 5.6
+      nodesPremMod: 1.58
+      cardsNormalMod: 5.64
+      cardsPremMod: 1.58
+    - rank: 97
+      nodesNormalMod: 5.65
+      nodesPremMod: 1.58
+      cardsNormalMod: 5.68
+      cardsPremMod: 1.58
+    - rank: 98
+      nodesNormalMod: 5.7
+      nodesPremMod: 1.58
+      cardsNormalMod: 5.72
+      cardsPremMod: 1.58
+    - rank: 99
+      nodesNormalMod: 5.75
+      nodesPremMod: 1.59
+      cardsNormalMod: 5.76
+      cardsPremMod: 1.59
+    - rank: 100
+      nodesNormalMod: 5.8
+      nodesPremMod: 1.59
+      cardsNormalMod: 5.8
+      cardsPremMod: 1.59
+  chestCopyCounts:
+    chestCopyCounts:
+    - rarity: 0
+      cardsCount: 8
+      maxCopies: 2
+    - rarity: 0
+      cardsCount: 80
+      maxCopies: 3
+    - rarity: 1
+      cardsCount: 5
+      maxCopies: 2
+    - rarity: 1
+      cardsCount: 30
+      maxCopies: 3
+    - rarity: 2
+      cardsCount: 3
+      maxCopies: 2
+    - rarity: 2
+      cardsCount: 15
+      maxCopies: 3

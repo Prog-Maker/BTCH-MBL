@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37154c23665fc78468a58791b9448471, type: 3}
+  m_Name: FreeIronChest
+  m_EditorClassIdentifier: 
+  storeProductId: FreeIronChest
+  background: {fileID: 21300000, guid: 23ffef77dccde394faac54d310812872, type: 3}
+  icon: {fileID: 21300000, guid: 327c96eaf0c1e2c4292e11a852965148, type: 3}
+  purchaseSource: 0
+  gameProduct:
+    priceType: 4
+    currency: 0
+    priceCalc: {fileID: 0}
+    price: 0
+  inAppProduct:
+    productId: 
+    hideIfPremium: 0
+    canBuyOneTime: 0
+  productProperties:
+  - propertyName: 7
+    labelText: Store/FreeIronVault
+    needLocalizeLabelText: 1
+    duration: 0
+    discountValue: 0
+    claimCount: 0
+  - propertyName: 3
+    labelText: 
+    needLocalizeLabelText: 0
+    duration: 1
+    discountValue: 0
+    claimCount: 0
+  - propertyName: 10
+    labelText: 
+    needLocalizeLabelText: 0
+    duration: 240
+    discountValue: 0
+    claimCount: 2
+  - propertyName: 12
+    labelText: 
+    needLocalizeLabelText: 0
+    duration: 240
+    discountValue: 0
+    claimCount: 2
+  content: {fileID: 11400000, guid: 26bf2b98fbe45084287923ce2178d5f3, type: 2}
+  overrideProductPrefab: 1
+  productPrefab: FreeChest
+  hideInResourceShop: 0
+  showViewOnClick: 1
+  isOffer: 0
+  offerData: {fileID: 0}

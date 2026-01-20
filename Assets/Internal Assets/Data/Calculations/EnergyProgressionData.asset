@@ -1,0 +1,135 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9d8f905ed7b1424aaed2b1915864c22, type: 3}
+  m_Name: EnergyProgressionData
+  m_EditorClassIdentifier: 
+  energyProgressions:
+  - rank: 1
+    amount: 1000
+    regenTime: 3
+    regenInSecond: 1
+  - rank: 2
+    amount: 5000
+    regenTime: 4
+    regenInSecond: 1
+  - rank: 3
+    amount: 10000
+    regenTime: 4
+    regenInSecond: 1
+  - rank: 4
+    amount: 15000
+    regenTime: 5
+    regenInSecond: 50
+  - rank: 5
+    amount: 20000
+    regenTime: 5
+    regenInSecond: 65
+  - rank: 6
+    amount: 20000
+    regenTime: 5
+    regenInSecond: 65
+  - rank: 7
+    amount: 20000
+    regenTime: 5
+    regenInSecond: 65
+  - rank: 8
+    amount: 20000
+    regenTime: 5
+    regenInSecond: 65
+  - rank: 9
+    amount: 20000
+    regenTime: 5
+    regenInSecond: 65
+  - rank: 10
+    amount: 20000
+    regenTime: 5
+    regenInSecond: 65
+  - rank: 11
+    amount: 20000
+    regenTime: 5
+    regenInSecond: 65
+  - rank: 12
+    amount: 20000
+    regenTime: 5
+    regenInSecond: 65
+  - rank: 13
+    amount: 20000
+    regenTime: 5
+    regenInSecond: 65
+  - rank: 14
+    amount: 20000
+    regenTime: 5
+    regenInSecond: 65
+  - rank: 15
+    amount: 20000
+    regenTime: 5
+    regenInSecond: 65
+  - rank: 16
+    amount: 20000
+    regenTime: 5
+    regenInSecond: 65
+  - rank: 17
+    amount: 20000
+    regenTime: 5
+    regenInSecond: 65
+  - rank: 18
+    amount: 20000
+    regenTime: 5
+    regenInSecond: 65
+  - rank: 19
+    amount: 20000
+    regenTime: 5
+    regenInSecond: 65
+  - rank: 20
+    amount: 20000
+    regenTime: 5
+    regenInSecond: 65
+  - rank: 21
+    amount: 20000
+    regenTime: 5
+    regenInSecond: 65
+  - rank: 22
+    amount: 20000
+    regenTime: 5
+    regenInSecond: 65
+  - rank: 23
+    amount: 20000
+    regenTime: 5
+    regenInSecond: 65
+  - rank: 24
+    amount: 20000
+    regenTime: 5
+    regenInSecond: 65
+  - rank: 25
+    amount: 20000
+    regenTime: 5
+    regenInSecond: 65
+  - rank: 26
+    amount: 20000
+    regenTime: 5
+    regenInSecond: 65
+  - rank: 27
+    amount: 20000
+    regenTime: 5
+    regenInSecond: 65
+  - rank: 28
+    amount: 20000
+    regenTime: 5
+    regenInSecond: 65
+  - rank: 29
+    amount: 20000
+    regenTime: 5
+    regenInSecond: 65
+  - rank: 30
+    amount: 20000
+    regenTime: 5
+    regenInSecond: 65

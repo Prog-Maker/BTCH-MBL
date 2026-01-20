@@ -1,0 +1,672 @@
+id: cs.temp.dll
+language: CSharp
+name:
+  Default: cs.temp.dll
+qualifiedName:
+  Default: cs.temp.dll
+type: Assembly
+modifiers: {}
+items:
+- id: OPS.Obfuscator.Attribute
+  commentId: N:OPS.Obfuscator.Attribute
+  language: CSharp
+  name:
+    CSharp: OPS.Obfuscator.Attribute
+    VB: OPS.Obfuscator.Attribute
+  nameWithType:
+    CSharp: OPS.Obfuscator.Attribute
+    VB: OPS.Obfuscator.Attribute
+  qualifiedName:
+    CSharp: OPS.Obfuscator.Attribute
+    VB: OPS.Obfuscator.Attribute
+  type: Namespace
+  assemblies:
+  - cs.temp.dll
+  modifiers: {}
+  items:
+  - id: OPS.Obfuscator.Attribute.DoNotRenameAttribute
+    commentId: T:OPS.Obfuscator.Attribute.DoNotRenameAttribute
+    language: CSharp
+    name:
+      CSharp: DoNotRenameAttribute
+      VB: DoNotRenameAttribute
+    nameWithType:
+      CSharp: DoNotRenameAttribute
+      VB: DoNotRenameAttribute
+    qualifiedName:
+      CSharp: OPS.Obfuscator.Attribute.DoNotRenameAttribute
+      VB: OPS.Obfuscator.Attribute.DoNotRenameAttribute
+    type: Class
+    assemblies:
+    - cs.temp.dll
+    namespace: OPS.Obfuscator.Attribute
+    source:
+      id: DoNotRenameAttribute
+      path: ''
+      startLine: 10
+    summary: "\nAdd this to an Class, Field, Method, whatever and its name will not get renamed (obfuscated)!\n"
+    example: []
+    syntax:
+      content:
+        CSharp: >-
+          [AttributeUsage(AttributeTargets.All)]
+
+          public class DoNotRenameAttribute : Attribute, _Attribute
+        VB: >-
+          <AttributeUsage(AttributeTargets.All)>
+
+          Public Class DoNotRenameAttribute
+
+              Inherits Attribute
+
+              Implements _Attribute
+    inheritance:
+    - System.Object
+    - System.Attribute
+    attributes:
+    - type: System.AttributeUsageAttribute
+      ctor: System.AttributeUsageAttribute.#ctor(System.AttributeTargets)
+      arguments:
+      - type: System.AttributeTargets
+        value: 32767
+    modifiers:
+      CSharp:
+      - public
+      - class
+      VB:
+      - Public
+      - Class
+    items: []
+  - id: OPS.Obfuscator.Attribute.NotObfuscatedCauseAttribute
+    commentId: T:OPS.Obfuscator.Attribute.NotObfuscatedCauseAttribute
+    language: CSharp
+    name:
+      CSharp: NotObfuscatedCauseAttribute
+      VB: NotObfuscatedCauseAttribute
+    nameWithType:
+      CSharp: NotObfuscatedCauseAttribute
+      VB: NotObfuscatedCauseAttribute
+    qualifiedName:
+      CSharp: OPS.Obfuscator.Attribute.NotObfuscatedCauseAttribute
+      VB: OPS.Obfuscator.Attribute.NotObfuscatedCauseAttribute
+    type: Class
+    assemblies:
+    - cs.temp.dll
+    namespace: OPS.Obfuscator.Attribute
+    source:
+      id: NotObfuscatedCauseAttribute
+      path: ''
+      startLine: 26
+    summary: "\nDo not use! Gets attached to not obfuscated members in developments builds.\n"
+    example: []
+    syntax:
+      content:
+        CSharp: >-
+          [AttributeUsage(AttributeTargets.All)]
+
+          public class NotObfuscatedCauseAttribute : Attribute, _Attribute
+        VB: >-
+          <AttributeUsage(AttributeTargets.All)>
+
+          Public Class NotObfuscatedCauseAttribute
+
+              Inherits Attribute
+
+              Implements _Attribute
+    inheritance:
+    - System.Object
+    - System.Attribute
+    attributes:
+    - type: System.AttributeUsageAttribute
+      ctor: System.AttributeUsageAttribute.#ctor(System.AttributeTargets)
+      arguments:
+      - type: System.AttributeTargets
+        value: 32767
+    modifiers:
+      CSharp:
+      - public
+      - class
+      VB:
+      - Public
+      - Class
+    items:
+    - id: OPS.Obfuscator.Attribute.NotObfuscatedCauseAttribute.#ctor(System.String)
+      commentId: M:OPS.Obfuscator.Attribute.NotObfuscatedCauseAttribute.#ctor(System.String)
+      language: CSharp
+      name:
+        CSharp: NotObfuscatedCauseAttribute(String)
+        VB: NotObfuscatedCauseAttribute(String)
+      nameWithType:
+        CSharp: NotObfuscatedCauseAttribute.NotObfuscatedCauseAttribute(String)
+        VB: NotObfuscatedCauseAttribute.NotObfuscatedCauseAttribute(String)
+      qualifiedName:
+        CSharp: OPS.Obfuscator.Attribute.NotObfuscatedCauseAttribute.NotObfuscatedCauseAttribute(System.String)
+        VB: OPS.Obfuscator.Attribute.NotObfuscatedCauseAttribute.NotObfuscatedCauseAttribute(System.String)
+      type: Constructor
+      assemblies:
+      - cs.temp.dll
+      namespace: OPS.Obfuscator.Attribute
+      source:
+        id: .ctor
+        path: ''
+        startLine: 30
+      syntax:
+        content:
+          CSharp: public NotObfuscatedCauseAttribute(string _Cause)
+          VB: Public Sub New(_Cause As String)
+        parameters:
+        - id: _Cause
+          type: System.String
+      overload: OPS.Obfuscator.Attribute.NotObfuscatedCauseAttribute.#ctor*
+      modifiers:
+        CSharp:
+        - public
+        VB:
+        - Public
+  - id: OPS.Obfuscator.Attribute.ObfuscateAnywayAttribute
+    commentId: T:OPS.Obfuscator.Attribute.ObfuscateAnywayAttribute
+    language: CSharp
+    name:
+      CSharp: ObfuscateAnywayAttribute
+      VB: ObfuscateAnywayAttribute
+    nameWithType:
+      CSharp: ObfuscateAnywayAttribute
+      VB: ObfuscateAnywayAttribute
+    qualifiedName:
+      CSharp: OPS.Obfuscator.Attribute.ObfuscateAnywayAttribute
+      VB: OPS.Obfuscator.Attribute.ObfuscateAnywayAttribute
+    type: Class
+    assemblies:
+    - cs.temp.dll
+    namespace: OPS.Obfuscator.Attribute
+    source:
+      id: ObfuscateAnywayAttribute
+      path: ''
+      startLine: 48
+    summary: "\nAdd this to class members to obfuscate them anyway with a new name &apos;_ObfuscateTo&apos;, although the settings did not allow to.\nFor example if you do not want to obfuscate all public methods beside some specific.\n"
+    example: []
+    syntax:
+      content:
+        CSharp: >-
+          [AttributeUsage(AttributeTargets.Method | AttributeTargets.Property | AttributeTargets.Field | AttributeTargets.Event)]
+
+          public class ObfuscateAnywayAttribute : Attribute, _Attribute
+        VB: >-
+          <AttributeUsage(AttributeTargets.Method Or AttributeTargets.Property Or AttributeTargets.Field Or AttributeTargets.Event)>
+
+          Public Class ObfuscateAnywayAttribute
+
+              Inherits Attribute
+
+              Implements _Attribute
+    inheritance:
+    - System.Object
+    - System.Attribute
+    attributes:
+    - type: System.AttributeUsageAttribute
+      ctor: System.AttributeUsageAttribute.#ctor(System.AttributeTargets)
+      arguments:
+      - type: System.AttributeTargets
+        value: 960
+    modifiers:
+      CSharp:
+      - public
+      - class
+      VB:
+      - Public
+      - Class
+    items:
+    - id: OPS.Obfuscator.Attribute.ObfuscateAnywayAttribute.#ctor(System.String)
+      commentId: M:OPS.Obfuscator.Attribute.ObfuscateAnywayAttribute.#ctor(System.String)
+      language: CSharp
+      name:
+        CSharp: ObfuscateAnywayAttribute(String)
+        VB: ObfuscateAnywayAttribute(String)
+      nameWithType:
+        CSharp: ObfuscateAnywayAttribute.ObfuscateAnywayAttribute(String)
+        VB: ObfuscateAnywayAttribute.ObfuscateAnywayAttribute(String)
+      qualifiedName:
+        CSharp: OPS.Obfuscator.Attribute.ObfuscateAnywayAttribute.ObfuscateAnywayAttribute(System.String)
+        VB: OPS.Obfuscator.Attribute.ObfuscateAnywayAttribute.ObfuscateAnywayAttribute(System.String)
+      type: Constructor
+      assemblies:
+      - cs.temp.dll
+      namespace: OPS.Obfuscator.Attribute
+      source:
+        id: .ctor
+        path: ''
+        startLine: 54
+      syntax:
+        content:
+          CSharp: public ObfuscateAnywayAttribute(string _ObfuscateTo)
+          VB: Public Sub New(_ObfuscateTo As String)
+        parameters:
+        - id: _ObfuscateTo
+          type: System.String
+      overload: OPS.Obfuscator.Attribute.ObfuscateAnywayAttribute.#ctor*
+      modifiers:
+        CSharp:
+        - public
+        VB:
+        - Public
+  - id: OPS.Obfuscator.Attribute.DoNotObfuscateClassAttribute
+    commentId: T:OPS.Obfuscator.Attribute.DoNotObfuscateClassAttribute
+    language: CSharp
+    name:
+      CSharp: DoNotObfuscateClassAttribute
+      VB: DoNotObfuscateClassAttribute
+    nameWithType:
+      CSharp: DoNotObfuscateClassAttribute
+      VB: DoNotObfuscateClassAttribute
+    qualifiedName:
+      CSharp: OPS.Obfuscator.Attribute.DoNotObfuscateClassAttribute
+      VB: OPS.Obfuscator.Attribute.DoNotObfuscateClassAttribute
+    type: Class
+    assemblies:
+    - cs.temp.dll
+    namespace: OPS.Obfuscator.Attribute
+    source:
+      id: DoNotObfuscateClassAttribute
+      path: ''
+      startLine: 73
+    summary: "\nAdd this to a Class, so the whole class with all its content will not get obfuscated! \nBut still its Method Bodys (String Obfuscation, Random Code generation ...)\nTo not obfuscate Method Bodys too, add an additional Attribute: DoNotObfuscateMethodBodyAttribute to the classes or the specific methods.\n"
+    example: []
+    syntax:
+      content:
+        CSharp: >-
+          [AttributeUsage(AttributeTargets.Class | AttributeTargets.Struct | AttributeTargets.Interface)]
+
+          public class DoNotObfuscateClassAttribute : Attribute, _Attribute
+        VB: >-
+          <AttributeUsage(AttributeTargets.Class Or AttributeTargets.Struct Or AttributeTargets.Interface)>
+
+          Public Class DoNotObfuscateClassAttribute
+
+              Inherits Attribute
+
+              Implements _Attribute
+    inheritance:
+    - System.Object
+    - System.Attribute
+    attributes:
+    - type: System.AttributeUsageAttribute
+      ctor: System.AttributeUsageAttribute.#ctor(System.AttributeTargets)
+      arguments:
+      - type: System.AttributeTargets
+        value: 1036
+    modifiers:
+      CSharp:
+      - public
+      - class
+      VB:
+      - Public
+      - Class
+    items: []
+  - id: OPS.Obfuscator.Attribute.DoNotUseClassForFakeCodeAttribute
+    commentId: T:OPS.Obfuscator.Attribute.DoNotUseClassForFakeCodeAttribute
+    language: CSharp
+    name:
+      CSharp: DoNotUseClassForFakeCodeAttribute
+      VB: DoNotUseClassForFakeCodeAttribute
+    nameWithType:
+      CSharp: DoNotUseClassForFakeCodeAttribute
+      VB: DoNotUseClassForFakeCodeAttribute
+    qualifiedName:
+      CSharp: OPS.Obfuscator.Attribute.DoNotUseClassForFakeCodeAttribute
+      VB: OPS.Obfuscator.Attribute.DoNotUseClassForFakeCodeAttribute
+    type: Class
+    assemblies:
+    - cs.temp.dll
+    namespace: OPS.Obfuscator.Attribute
+    source:
+      id: DoNotUseClassForFakeCodeAttribute
+      path: ''
+      startLine: 91
+    summary: "\nAdd this to an Class, to disallow fake code adding! Or to disallow using the class to create new fake classes basing on it!\n"
+    example: []
+    syntax:
+      content:
+        CSharp: >-
+          [AttributeUsage(AttributeTargets.Class | AttributeTargets.Struct | AttributeTargets.Interface)]
+
+          public class DoNotUseClassForFakeCodeAttribute : Attribute, _Attribute
+        VB: >-
+          <AttributeUsage(AttributeTargets.Class Or AttributeTargets.Struct Or AttributeTargets.Interface)>
+
+          Public Class DoNotUseClassForFakeCodeAttribute
+
+              Inherits Attribute
+
+              Implements _Attribute
+    inheritance:
+    - System.Object
+    - System.Attribute
+    attributes:
+    - type: System.AttributeUsageAttribute
+      ctor: System.AttributeUsageAttribute.#ctor(System.AttributeTargets)
+      arguments:
+      - type: System.AttributeTargets
+        value: 1036
+    modifiers:
+      CSharp:
+      - public
+      - class
+      VB:
+      - Public
+      - Class
+    items: []
+  - id: OPS.Obfuscator.Attribute.DoNotObfuscateMethodBodyAttribute
+    commentId: T:OPS.Obfuscator.Attribute.DoNotObfuscateMethodBodyAttribute
+    language: CSharp
+    name:
+      CSharp: DoNotObfuscateMethodBodyAttribute
+      VB: DoNotObfuscateMethodBodyAttribute
+    nameWithType:
+      CSharp: DoNotObfuscateMethodBodyAttribute
+      VB: DoNotObfuscateMethodBodyAttribute
+    qualifiedName:
+      CSharp: OPS.Obfuscator.Attribute.DoNotObfuscateMethodBodyAttribute
+      VB: OPS.Obfuscator.Attribute.DoNotObfuscateMethodBodyAttribute
+    type: Class
+    assemblies:
+    - cs.temp.dll
+    namespace: OPS.Obfuscator.Attribute
+    source:
+      id: DoNotObfuscateMethodBodyAttribute
+      path: ''
+      startLine: 110
+    summary: "\nAdd this to an Class to skip obfuscation of all Method Bodys, or to an specific Method to skip its Method Body.\nString Obfuscation, Random Code generation, ... are part of the Method Body obfuscation.\n"
+    example: []
+    syntax:
+      content:
+        CSharp: >-
+          [AttributeUsage(AttributeTargets.Class | AttributeTargets.Method)]
+
+          public class DoNotObfuscateMethodBodyAttribute : Attribute, _Attribute
+        VB: >-
+          <AttributeUsage(AttributeTargets.Class Or AttributeTargets.Method)>
+
+          Public Class DoNotObfuscateMethodBodyAttribute
+
+              Inherits Attribute
+
+              Implements _Attribute
+    inheritance:
+    - System.Object
+    - System.Attribute
+    attributes:
+    - type: System.AttributeUsageAttribute
+      ctor: System.AttributeUsageAttribute.#ctor(System.AttributeTargets)
+      arguments:
+      - type: System.AttributeTargets
+        value: 68
+    modifiers:
+      CSharp:
+      - public
+      - class
+      VB:
+      - Public
+      - Class
+    items: []
+references:
+  System:
+    name:
+      CSharp:
+      - name: System
+        nameWithType: System
+        qualifiedName: System
+        isExternal: true
+      VB:
+      - name: System
+        nameWithType: System
+        qualifiedName: System
+    isDefinition: true
+    commentId: N:System
+  System.Attribute:
+    name:
+      CSharp:
+      - id: System.Attribute
+        name: Attribute
+        nameWithType: Attribute
+        qualifiedName: System.Attribute
+        isExternal: true
+      VB:
+      - id: System.Attribute
+        name: Attribute
+        nameWithType: Attribute
+        qualifiedName: System.Attribute
+        isExternal: true
+    isDefinition: true
+    parent: System
+    commentId: T:System.Attribute
+  System.Object:
+    name:
+      CSharp:
+      - id: System.Object
+        name: Object
+        nameWithType: Object
+        qualifiedName: System.Object
+        isExternal: true
+      VB:
+      - id: System.Object
+        name: Object
+        nameWithType: Object
+        qualifiedName: System.Object
+        isExternal: true
+    isDefinition: true
+    parent: System
+    commentId: T:System.Object
+  OPS.Obfuscator.Attribute.DoNotRenameAttribute:
+    name:
+      CSharp:
+      - id: OPS.Obfuscator.Attribute.DoNotRenameAttribute
+        name: DoNotRenameAttribute
+        nameWithType: DoNotRenameAttribute
+        qualifiedName: OPS.Obfuscator.Attribute.DoNotRenameAttribute
+      VB:
+      - id: OPS.Obfuscator.Attribute.DoNotRenameAttribute
+        name: DoNotRenameAttribute
+        nameWithType: DoNotRenameAttribute
+        qualifiedName: OPS.Obfuscator.Attribute.DoNotRenameAttribute
+    isDefinition: true
+    commentId: T:OPS.Obfuscator.Attribute.DoNotRenameAttribute
+  System.AttributeUsageAttribute:
+    name:
+      CSharp:
+      - id: System.AttributeUsageAttribute
+        name: AttributeUsageAttribute
+        nameWithType: AttributeUsageAttribute
+        qualifiedName: System.AttributeUsageAttribute
+        isExternal: true
+      VB:
+      - id: System.AttributeUsageAttribute
+        name: AttributeUsageAttribute
+        nameWithType: AttributeUsageAttribute
+        qualifiedName: System.AttributeUsageAttribute
+        isExternal: true
+    isDefinition: true
+    parent: System
+    commentId: T:System.AttributeUsageAttribute
+  System.AttributeUsageAttribute.#ctor(System.AttributeTargets):
+    name:
+      CSharp:
+      - id: System.AttributeUsageAttribute.#ctor(System.AttributeTargets)
+        name: AttributeUsageAttribute
+        nameWithType: AttributeUsageAttribute.AttributeUsageAttribute
+        qualifiedName: System.AttributeUsageAttribute.AttributeUsageAttribute
+        isExternal: true
+      - name: (
+        nameWithType: (
+        qualifiedName: (
+      - id: System.AttributeTargets
+        name: AttributeTargets
+        nameWithType: AttributeTargets
+        qualifiedName: System.AttributeTargets
+        isExternal: true
+      - name: )
+        nameWithType: )
+        qualifiedName: )
+      VB:
+      - id: System.AttributeUsageAttribute.#ctor(System.AttributeTargets)
+        name: AttributeUsageAttribute
+        nameWithType: AttributeUsageAttribute.AttributeUsageAttribute
+        qualifiedName: System.AttributeUsageAttribute.AttributeUsageAttribute
+        isExternal: true
+      - name: (
+        nameWithType: (
+        qualifiedName: (
+      - id: System.AttributeTargets
+        name: AttributeTargets
+        nameWithType: AttributeTargets
+        qualifiedName: System.AttributeTargets
+        isExternal: true
+      - name: )
+        nameWithType: )
+        qualifiedName: )
+    isDefinition: true
+    parent: System.AttributeUsageAttribute
+    commentId: M:System.AttributeUsageAttribute.#ctor(System.AttributeTargets)
+  System.AttributeTargets:
+    name:
+      CSharp:
+      - id: System.AttributeTargets
+        name: AttributeTargets
+        nameWithType: AttributeTargets
+        qualifiedName: System.AttributeTargets
+        isExternal: true
+      VB:
+      - id: System.AttributeTargets
+        name: AttributeTargets
+        nameWithType: AttributeTargets
+        qualifiedName: System.AttributeTargets
+        isExternal: true
+    isDefinition: true
+    parent: System
+    commentId: T:System.AttributeTargets
+  System.String:
+    name:
+      CSharp:
+      - id: System.String
+        name: String
+        nameWithType: String
+        qualifiedName: System.String
+        isExternal: true
+      VB:
+      - id: System.String
+        name: String
+        nameWithType: String
+        qualifiedName: System.String
+        isExternal: true
+    isDefinition: true
+    parent: System
+    commentId: T:System.String
+  OPS.Obfuscator.Attribute.NotObfuscatedCauseAttribute.#ctor*:
+    name:
+      CSharp:
+      - id: OPS.Obfuscator.Attribute.NotObfuscatedCauseAttribute.#ctor*
+        name: NotObfuscatedCauseAttribute
+        nameWithType: NotObfuscatedCauseAttribute.NotObfuscatedCauseAttribute
+        qualifiedName: OPS.Obfuscator.Attribute.NotObfuscatedCauseAttribute.NotObfuscatedCauseAttribute
+      VB:
+      - id: OPS.Obfuscator.Attribute.NotObfuscatedCauseAttribute.#ctor*
+        name: NotObfuscatedCauseAttribute
+        nameWithType: NotObfuscatedCauseAttribute.NotObfuscatedCauseAttribute
+        qualifiedName: OPS.Obfuscator.Attribute.NotObfuscatedCauseAttribute.NotObfuscatedCauseAttribute
+    isDefinition: true
+    commentId: Overload:OPS.Obfuscator.Attribute.NotObfuscatedCauseAttribute.#ctor
+  OPS.Obfuscator.Attribute.NotObfuscatedCauseAttribute:
+    name:
+      CSharp:
+      - id: OPS.Obfuscator.Attribute.NotObfuscatedCauseAttribute
+        name: NotObfuscatedCauseAttribute
+        nameWithType: NotObfuscatedCauseAttribute
+        qualifiedName: OPS.Obfuscator.Attribute.NotObfuscatedCauseAttribute
+      VB:
+      - id: OPS.Obfuscator.Attribute.NotObfuscatedCauseAttribute
+        name: NotObfuscatedCauseAttribute
+        nameWithType: NotObfuscatedCauseAttribute
+        qualifiedName: OPS.Obfuscator.Attribute.NotObfuscatedCauseAttribute
+    isDefinition: true
+    commentId: T:OPS.Obfuscator.Attribute.NotObfuscatedCauseAttribute
+  OPS.Obfuscator.Attribute.ObfuscateAnywayAttribute.#ctor*:
+    name:
+      CSharp:
+      - id: OPS.Obfuscator.Attribute.ObfuscateAnywayAttribute.#ctor*
+        name: ObfuscateAnywayAttribute
+        nameWithType: ObfuscateAnywayAttribute.ObfuscateAnywayAttribute
+        qualifiedName: OPS.Obfuscator.Attribute.ObfuscateAnywayAttribute.ObfuscateAnywayAttribute
+      VB:
+      - id: OPS.Obfuscator.Attribute.ObfuscateAnywayAttribute.#ctor*
+        name: ObfuscateAnywayAttribute
+        nameWithType: ObfuscateAnywayAttribute.ObfuscateAnywayAttribute
+        qualifiedName: OPS.Obfuscator.Attribute.ObfuscateAnywayAttribute.ObfuscateAnywayAttribute
+    isDefinition: true
+    commentId: Overload:OPS.Obfuscator.Attribute.ObfuscateAnywayAttribute.#ctor
+  OPS.Obfuscator.Attribute.ObfuscateAnywayAttribute:
+    name:
+      CSharp:
+      - id: OPS.Obfuscator.Attribute.ObfuscateAnywayAttribute
+        name: ObfuscateAnywayAttribute
+        nameWithType: ObfuscateAnywayAttribute
+        qualifiedName: OPS.Obfuscator.Attribute.ObfuscateAnywayAttribute
+      VB:
+      - id: OPS.Obfuscator.Attribute.ObfuscateAnywayAttribute
+        name: ObfuscateAnywayAttribute
+        nameWithType: ObfuscateAnywayAttribute
+        qualifiedName: OPS.Obfuscator.Attribute.ObfuscateAnywayAttribute
+    isDefinition: true
+    commentId: T:OPS.Obfuscator.Attribute.ObfuscateAnywayAttribute
+  OPS.Obfuscator.Attribute.DoNotObfuscateClassAttribute:
+    name:
+      CSharp:
+      - id: OPS.Obfuscator.Attribute.DoNotObfuscateClassAttribute
+        name: DoNotObfuscateClassAttribute
+        nameWithType: DoNotObfuscateClassAttribute
+        qualifiedName: OPS.Obfuscator.Attribute.DoNotObfuscateClassAttribute
+      VB:
+      - id: OPS.Obfuscator.Attribute.DoNotObfuscateClassAttribute
+        name: DoNotObfuscateClassAttribute
+        nameWithType: DoNotObfuscateClassAttribute
+        qualifiedName: OPS.Obfuscator.Attribute.DoNotObfuscateClassAttribute
+    isDefinition: true
+    commentId: T:OPS.Obfuscator.Attribute.DoNotObfuscateClassAttribute
+  OPS.Obfuscator.Attribute.DoNotUseClassForFakeCodeAttribute:
+    name:
+      CSharp:
+      - id: OPS.Obfuscator.Attribute.DoNotUseClassForFakeCodeAttribute
+        name: DoNotUseClassForFakeCodeAttribute
+        nameWithType: DoNotUseClassForFakeCodeAttribute
+        qualifiedName: OPS.Obfuscator.Attribute.DoNotUseClassForFakeCodeAttribute
+      VB:
+      - id: OPS.Obfuscator.Attribute.DoNotUseClassForFakeCodeAttribute
+        name: DoNotUseClassForFakeCodeAttribute
+        nameWithType: DoNotUseClassForFakeCodeAttribute
+        qualifiedName: OPS.Obfuscator.Attribute.DoNotUseClassForFakeCodeAttribute
+    isDefinition: true
+    commentId: T:OPS.Obfuscator.Attribute.DoNotUseClassForFakeCodeAttribute
+  OPS.Obfuscator.Attribute.DoNotObfuscateMethodBodyAttribute:
+    name:
+      CSharp:
+      - id: OPS.Obfuscator.Attribute.DoNotObfuscateMethodBodyAttribute
+        name: DoNotObfuscateMethodBodyAttribute
+        nameWithType: DoNotObfuscateMethodBodyAttribute
+        qualifiedName: OPS.Obfuscator.Attribute.DoNotObfuscateMethodBodyAttribute
+      VB:
+      - id: OPS.Obfuscator.Attribute.DoNotObfuscateMethodBodyAttribute
+        name: DoNotObfuscateMethodBodyAttribute
+        nameWithType: DoNotObfuscateMethodBodyAttribute
+        qualifiedName: OPS.Obfuscator.Attribute.DoNotObfuscateMethodBodyAttribute
+    isDefinition: true
+    commentId: T:OPS.Obfuscator.Attribute.DoNotObfuscateMethodBodyAttribute
+  OPS.Obfuscator.Attribute:
+    name:
+      CSharp:
+      - name: OPS.Obfuscator.Attribute
+        nameWithType: OPS.Obfuscator.Attribute
+        qualifiedName: OPS.Obfuscator.Attribute
+      VB:
+      - name: OPS.Obfuscator.Attribute
+        nameWithType: OPS.Obfuscator.Attribute
+        qualifiedName: OPS.Obfuscator.Attribute
+    isDefinition: true
+    commentId: N:OPS.Obfuscator.Attribute

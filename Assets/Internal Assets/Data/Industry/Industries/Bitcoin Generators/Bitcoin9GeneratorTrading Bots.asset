@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e4b05f699565c4946a08577eefcc2162, type: 3}
+  m_Name: Bitcoin9GeneratorTrading Bots
+  m_EditorClassIdentifier: 
+  id: BitcoinTrading Bots
+  icon: {fileID: 21300000, guid: e319e40758edc574bb8ed5f38f4a6456, type: 3}
+  unlockRank: 56
+  resourceName: 12
+  generateResourceName: 11
+  buyCosts:
+  - currency: 1
+    cost:
+      _value: 347d02a1968a1029f7ace3ef6ca47fd477c56c30c19d825085a33ff885387520a975dbc3c45a4cf27f96ff6ad8aa3f7b674abd05883c911190d6cc3f02a2f321
+  - currency: 14
+    cost:
+      _value: 17570066eba76a049741f38aaf57dd85
+  - currency: 11
+    cost:
+      _value: 30509cee428506818733f982df9d1200
+  productionCount: 9
+  productionTime: 512
+  card: {fileID: 11400000, guid: 562277b19c8c5e444a6767dc8214d1e8, type: 2}
+  unlockResources:
+  - currency: 11
+    count:
+      _value: 696d8869967cdf48d7baa79cddf91c45

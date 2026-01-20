@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 43c105001bcc3f84bbcf7836a555e4aa, type: 3}
+  m_Name: PlayerData
+  m_EditorClassIdentifier: 
+  maxRank: 100
+  ligues:
+  - ligueName: 1
+    rankRange: {x: 0, y: 9}
+    icon: {fileID: 21300000, guid: 2a78b72823e60f34bb4c73f39934fbbc, type: 3}
+    iconSmall: {fileID: 21300000, guid: e9070f514ad5b494fb8e6bca3f087e17, type: 3}
+    glowColor: {r: 0.9764706, g: 0.6509804, b: 0.30980393, a: 1}
+  - ligueName: 2
+    rankRange: {x: 10, y: 19}
+    icon: {fileID: 21300000, guid: 1cd709e60cab8d140b7ff14612063ee0, type: 3}
+    iconSmall: {fileID: 21300000, guid: f6d6524caef1ec6448456b2768509468, type: 3}
+    glowColor: {r: 0.47843137, g: 0.58431375, b: 0.7372549, a: 1}
+  - ligueName: 3
+    rankRange: {x: 20, y: 29}
+    icon: {fileID: 21300000, guid: 418080eb6fb218f449a91a0408d559fc, type: 3}
+    iconSmall: {fileID: 21300000, guid: d70769f8bc36c9843b83a0621cd7c6c8, type: 3}
+    glowColor: {r: 1, g: 0.68235296, b: 0.2, a: 1}
+  - ligueName: 4
+    rankRange: {x: 30, y: 39}
+    icon: {fileID: 21300000, guid: 8ce6e2cee86dd7e4782eb6d0049d7c5b, type: 3}
+    iconSmall: {fileID: 21300000, guid: 3cb803d1701aea24fb2ca8c7a05956ba, type: 3}
+    glowColor: {r: 0.49019608, g: 0.64705884, b: 0.7294118, a: 1}
+  - ligueName: 5
+    rankRange: {x: 40, y: 49}
+    icon: {fileID: 21300000, guid: 5f318141241a0fe49a0559c9ec5b167a, type: 3}
+    iconSmall: {fileID: 21300000, guid: f783fb6d7f280b640b038bd78442b3ad, type: 3}
+    glowColor: {r: 0.16470589, g: 0.87058824, b: 1, a: 1}
+  - ligueName: 6
+    rankRange: {x: 50, y: 59}
+    icon: {fileID: 21300000, guid: a2fe208a9a6f57a479b40b5fcdbeb62a, type: 3}
+    iconSmall: {fileID: 21300000, guid: 5cbc27fc50865f740a3fd4a4d07423de, type: 3}
+    glowColor: {r: 0.42745098, g: 0.40392157, b: 1, a: 1}
+  - ligueName: 7
+    rankRange: {x: 60, y: 69}
+    icon: {fileID: 21300000, guid: 9af89d10592cef94ebf4bc03a94f8b7a, type: 3}
+    iconSmall: {fileID: 21300000, guid: 1025e5b5bc2bb8c43987d595eb0aa556, type: 3}
+    glowColor: {r: 0.39607844, g: 0.9137255, b: 0.9490196, a: 1}
+  - ligueName: 8
+    rankRange: {x: 70, y: 79}
+    icon: {fileID: 21300000, guid: e767754322194fc41be431f6a40745f6, type: 3}
+    iconSmall: {fileID: 21300000, guid: 78dbf86ff6c1faa41aae70cce180baae, type: 3}
+    glowColor: {r: 0.0627451, g: 0.34117648, b: 0.9843137, a: 1}
+  - ligueName: 9
+    rankRange: {x: 80, y: 89}
+    icon: {fileID: 21300000, guid: a7be789707a61b544b27500cf2b9bc45, type: 3}
+    iconSmall: {fileID: 21300000, guid: e106a5a8773464b4fb9036bb9079e3b6, type: 3}
+    glowColor: {r: 0.38431373, g: 0.50980395, b: 1, a: 1}
+  - ligueName: 10
+    rankRange: {x: 90, y: 99}
+    icon: {fileID: 21300000, guid: 06e1618ed6eaa624cb583535d35a328e, type: 3}
+    iconSmall: {fileID: 21300000, guid: 43a4d9f58715f6749b61868c7c429e5a, type: 3}
+    glowColor: {r: 0.38431373, g: 0.50980395, b: 1, a: 1}
+  - ligueName: 11
+    rankRange: {x: 100, y: 100}
+    icon: {fileID: 21300000, guid: ec726e708972d1241bcc7d2a77a7382b, type: 3}
+    iconSmall: {fileID: 21300000, guid: b7140453641d8e14d8f50e5def75fa10, type: 3}
+    glowColor: {r: 0.38431373, g: 0.50980395, b: 1, a: 1}
